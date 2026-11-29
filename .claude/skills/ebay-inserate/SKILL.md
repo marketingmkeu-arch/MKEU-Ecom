@@ -61,7 +61,12 @@ Antworte auf Deutsch, kurz und ohne Fachjargon.
 - **Konvolute/Lots**: `type` = `single`, `ship_profile` = `sealed` (DHL Paket statt Einschreiben), `condition` = `EX`,
   in der Beschreibung sagen, dass nicht jede Karte einzeln geprüft ist. Foto nicht freistellen.
 - Kartenzustand-Codes (eBay 40001): NM 400010, EX 400015, VG 400016, PO 400017 (stehen in `config.json`).
-- eBays REST-APIs (Taxonomy, Media) brauchen OAuth am Keyset; das ist aus. Trading API reicht fürs Einstellen.
+- eBays REST-APIs (Taxonomy, Media) brauchen OAuth am Keyset; Stand 29.11.2026 noch nicht freigeschaltet. Die alten
+  Trading-Aufrufe GetSuggestedCategories, GetCategories und UploadSiteHostedPictures sind abgeschaltet (HTTP 410/404).
+- **Kategorie für neue Produkttypen**: Artikelnummer eines Vergleichsangebots nehmen (vom Nutzer oder aus seinem Screenshot)
+  und `{ "mode": "item_lookup", "item_ids": ["…"] }` ausführen. Das liefert Kategorie-ID, Zustand und Merkmale.
+  Bekannt: Sammelkarten einzeln 183454, Sealed TCG 261044, HeroQuest/Tabletop Fantasy 166566.
+  Andere Kategorie im Inserat über das Feld `category` setzen.
 
 - Fotos gehen als öffentlicher GitHub-Link an eBay (das Repo ist öffentlich). eBays Media API verweigert dem Token den Zugriff, das ist normal.
 - Bestehendes Inserat ändern (Fotos, Preis, Menge, Titel): Batch `{ "mode": "revise", "revisions": [{"item_id": "…", "price": 12}] }`. Item-IDs stehen in `ebay-agent/inserate.csv`.
