@@ -297,6 +297,26 @@ def run_category_tree(parent, levels, keywords):
     return {"ack": ack, "errors": errors, "anzahl": len(cats), "treffer": hits[:80]}
 
 
+def run_item_lookup(item_ids):
+    """Liest Kategorie, Zustand und Artikelmerkmale fremder Angebote (GetItem), um sie als Vorlage zu nutzen."""
+    out = {}
+    for iid in item_ids:
+        root, ack, errors = call("GetItem", f"<ItemID>{x(iid)}</ItemID><IncludeItemSpecifics>true</IncludeItemSpecifics>")
+        it = root.find("e:Item", NS)
+        if it is None:
+            out[iid] = {"ack": ack, "errors": errors}; continue
+        out[iid] = {
+            "titel": it.findtext("e:Title", "", NS),
+            "kategorie_id": it.findtext("e:PrimaryCategory/e:CategoryID", "", NS),
+            "kategorie": it.findtext("e:PrimaryCategory/e:CategoryName", "", NS),
+            "zustand_id": it.findtext("e:ConditionID", "", NS),
+            "zustand": it.findtext("e:ConditionDisplayName", "", NS),
+            "merkmale": {n.findtext("e:Name", "", NS): [v.text for v in n.findall("e:Value", NS)]
+                         for n in it.findall("e:ItemSpecifics/e:NameValueList", NS)},
+        }
+    return out
+
+
 def run_shipping_list():
     root, ack, errors = call("GeteBayDetails", "<DetailName>ShippingServiceDetails</DetailName>")
     out = []
@@ -383,7 +403,13 @@ def main():
         mode = data.get("mode", "verify")
         print(f"== {b.name} ({mode})")
         out = {"batch": b.stem, "mode": mode, "time": datetime.now(timezone.utc).isoformat(timespec="seconds")}
-        if mode == "category_tree":
+        if mode == "item_lookup":
+            try:
+                out["items"] = run_item_lookup(data.get("item_ids", []))
+            except Exception as e:  # noqa: BLE001
+                out["items"] = {"fehler": str(e)}; failed = True
+            print(json.dumps(out["items"], ensure_ascii=False)[:3000])
+        elif mode == "category_tree":
             try:
                 out["tree"] = run_category_tree(data["parent"], data.get("levels", 4), data.get("keywords", []))
             except Exception as e:  # noqa: BLE001
