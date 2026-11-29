@@ -274,6 +274,28 @@ def run_category_search(queries):
     return out
 
 
+def run_category_tree(parent, levels, keywords):
+    """Durchsucht eBays Kategoriebaum (Trading API GetCategories) unterhalb von `parent` nach Stichwörtern."""
+    root, ack, errors = call("GetCategories",
+        f"<CategorySiteID>{CFG['site_id']}</CategorySiteID><CategoryParent>{x(parent)}</CategoryParent>"
+        f"<LevelLimit>{int(levels)}</LevelLimit><DetailLevel>ReturnAll</DetailLevel>")
+    cats = {c.findtext("e:CategoryID", "", NS): c for c in root.findall("e:CategoryArray/e:Category", NS)}
+    def path(cid):
+        names, seen = [], set()
+        while cid in cats and cid not in seen:
+            seen.add(cid); c = cats[cid]; names.append(c.findtext("e:CategoryName", "", NS))
+            pid = c.findtext("e:CategoryParentID", "", NS)
+            if pid == cid: break
+            cid = pid
+        return " > ".join(reversed(names))
+    hits = []
+    for cid, c in cats.items():
+        p = path(cid)
+        if any(k.lower() in p.lower() for k in keywords):
+            hits.append({"id": cid, "pfad": p, "blatt": c.findtext("e:LeafCategory", "false", NS) == "true"})
+    return {"ack": ack, "errors": errors, "anzahl": len(cats), "treffer": hits[:80]}
+
+
 def run_shipping_list():
     root, ack, errors = call("GeteBayDetails", "<DetailName>ShippingServiceDetails</DetailName>")
     out = []
@@ -360,7 +382,13 @@ def main():
         mode = data.get("mode", "verify")
         print(f"== {b.name} ({mode})")
         out = {"batch": b.stem, "mode": mode, "time": datetime.now(timezone.utc).isoformat(timespec="seconds")}
-        if mode == "categories":
+        if mode == "category_tree":
+            try:
+                out["tree"] = run_category_tree(data["parent"], data.get("levels", 4), data.get("keywords", []))
+            except Exception as e:  # noqa: BLE001
+                out["tree"] = {"fehler": str(e)}; failed = True
+            print(json.dumps(out["tree"], ensure_ascii=False)[:3000])
+        elif mode == "categories":
             try:
                 out["categories"] = run_category_search(data.get("queries", []))
             except Exception as e:  # noqa: BLE001
