@@ -254,7 +254,8 @@ def app_token():
     r = requests.post("https://api.ebay.com/identity/v1/oauth2/token",
                       headers={"Authorization": f"Basic {basic}", "Content-Type": "application/x-www-form-urlencoded"},
                       data={"grant_type": "client_credentials", "scope": "https://api.ebay.com/oauth/api_scope"}, timeout=60)
-    r.raise_for_status()
+    if not r.ok:
+        raise RuntimeError(f"App-Token: HTTP {r.status_code} {r.text[:300]}")
     return r.json()["access_token"]
 
 
