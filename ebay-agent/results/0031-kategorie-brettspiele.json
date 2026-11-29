@@ -1,0 +1,8 @@
+{
+  "batch": "0031-kategorie-brettspiele",
+  "mode": "category_tree",
+  "time": "2026-11-29T00:09:25+00:00",
+  "tree": {
+    "fehler": "eBay-Antwort nicht lesbar: HTTP 410, Header {'x-ebay-pop-id': 'UFES2-LVSAZ04-api'}, Inhalt ''"
+  }
+}
