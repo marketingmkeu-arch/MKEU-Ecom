@@ -1,0 +1,35 @@
+{
+  "batch": "0035-heroquest-first-light-promo",
+  "mode": "verify",
+  "time": "2026-11-29T15:39:25+00:00",
+  "listings": [
+    {
+      "sku": "HQ-FIRST-LIGHT-PROMO",
+      "title": "HeroQuest First Light Promo Box Hasbro Avalon Hill Neu OVP",
+      "price": 39.99,
+      "pictures": [
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/fd8254c5baef19a144d4b858b40651fac50388f4/ebay-agent/queue/0035-heroquest-first-light-promo/1.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        }
+      ],
+      "ack": "Warning",
+      "errors": [
+        {
+          "severity": "Warning",
+          "code": "21920376",
+          "message": "Verkaufsprovision erlassen."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920377",
+          "message": "Internationale Gebühren fallen ggf. an."
+        }
+      ],
+      "fees": {
+        "InsertionFee": 0.5,
+        "ListingFee": 0.5
+      }
+    }
+  ]
+}
