@@ -1,0 +1,93 @@
+{
+  "batch": "0039-status-mewtu-rayquaza",
+  "mode": "item_lookup",
+  "time": "2026-12-01T13:20:32+00:00",
+  "items": {
+    "366841826677": {
+      "titel": "Pokémon Mewtu ex SAR 128/103 30th Celebration Chinesisch Simplified Near Mint",
+      "kategorie_id": "183454",
+      "kategorie": "Sammeln & Seltenes:Sammelkartenspiele/TCGs:TCG Einzelkarten",
+      "zustand_id": "4000",
+      "status": "Completed",
+      "verkauft": "0",
+      "menge": "1",
+      "preis": "15.0",
+      "zustand": "Nicht bewertet",
+      "merkmale": {
+        "Spiel": [
+          "Pokémon TCG"
+        ],
+        "Edition": [
+          "30th Celebration"
+        ],
+        "Hersteller": [
+          "The Pokémon Company"
+        ],
+        "Sprache": [
+          "Chinesisch"
+        ],
+        "Kartenname": [
+          "Mewtu ex"
+        ],
+        "Kartennummer": [
+          "128/103"
+        ],
+        "Seltenheit": [
+          "Special Art Rare (SAR)"
+        ],
+        "Charakter": [
+          "Mewtu"
+        ],
+        "Illustrator": [
+          "Yano Keiji"
+        ],
+        "Herstellungsjahr": [
+          "2026"
+        ]
+      }
+    },
+    "366841989160": {
+      "titel": "Pokémon Rayquaza EX 154/103 Secret 30th Celebration Chinesisch Near Mint",
+      "kategorie_id": "183454",
+      "kategorie": "Sammeln & Seltenes:Sammelkartenspiele/TCGs:TCG Einzelkarten",
+      "zustand_id": "4000",
+      "status": "Completed",
+      "verkauft": "0",
+      "menge": "1",
+      "preis": "15.0",
+      "zustand": "Nicht bewertet",
+      "merkmale": {
+        "Spiel": [
+          "Pokémon TCG"
+        ],
+        "Edition": [
+          "30th Celebration"
+        ],
+        "Hersteller": [
+          "The Pokémon Company"
+        ],
+        "Sprache": [
+          "Chinesisch"
+        ],
+        "Herstellungsjahr": [
+          "2026"
+        ],
+        "Kartenname": [
+          "Rayquaza EX"
+        ],
+        "Kartennummer": [
+          "154/103"
+        ],
+        "Seltenheit": [
+          "Secret Rare"
+        ],
+        "Charakter": [
+          "Rayquaza"
+        ],
+        "Illustrator": [
+          "Eske Yoshinob"
+        ]
+      }
+    }
+  }
+}

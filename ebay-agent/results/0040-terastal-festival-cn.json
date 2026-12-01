@@ -1,0 +1,35 @@
+{
+  "batch": "0040-terastal-festival-cn",
+  "mode": "verify",
+  "time": "2026-12-01T13:20:34+00:00",
+  "listings": [
+    {
+      "sku": "PKM-TERASTAL-FESTIVAL-CN",
+      "title": "Pokémon Terastal Festival 太晶盛聚 Display csv9.5C Chinesisch Simplified Neu OVP",
+      "price": 60,
+      "pictures": [
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/28771681b05fcfb4ca8ec5fc070c3e6013b82aea/ebay-agent/queue/0040-terastal-festival-cn/1.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        }
+      ],
+      "ack": "Warning",
+      "errors": [
+        {
+          "severity": "Warning",
+          "code": "21920376",
+          "message": "Verkaufsprovision erlassen."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920377",
+          "message": "Internationale Gebühren fallen ggf. an."
+        }
+      ],
+      "fees": {
+        "InsertionFee": 0.5,
+        "ListingFee": 0.5
+      }
+    }
+  ]
+}
