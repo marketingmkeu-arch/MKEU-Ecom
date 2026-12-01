@@ -310,6 +310,10 @@ def run_item_lookup(item_ids):
             "kategorie_id": it.findtext("e:PrimaryCategory/e:CategoryID", "", NS),
             "kategorie": it.findtext("e:PrimaryCategory/e:CategoryName", "", NS),
             "zustand_id": it.findtext("e:ConditionID", "", NS),
+            "status": it.findtext("e:SellingStatus/e:ListingStatus", "", NS),
+            "verkauft": it.findtext("e:SellingStatus/e:QuantitySold", "", NS),
+            "menge": it.findtext("e:Quantity", "", NS),
+            "preis": it.findtext("e:SellingStatus/e:CurrentPrice", "", NS),
             "zustand": it.findtext("e:ConditionDisplayName", "", NS),
             "merkmale": {n.findtext("e:Name", "", NS): [v.text for v in n.findall("e:Value", NS)]
                          for n in it.findall("e:ItemSpecifics/e:NameValueList", NS)},
