@@ -1,0 +1,33 @@
+{
+  "mode": "live",
+  "listings": [
+    {
+      "sku": "MTG-SLD-CMD-ODDS-AND-ENDS",
+      "type": "sealed",
+      "title": "MTG Secret Lair Commander Deck Odds and Ends Yennett Rainbow Foil Englisch OVP",
+      "price": 200,
+      "quantity": 1,
+      "specifics": {
+        "Spiel": "Magic: The Gathering",
+        "Edition": "Secret Lair",
+        "Hersteller": "Wizards of the Coast",
+        "Sprache": "Englisch",
+        "Produktart": "Commander Deck",
+        "Herstellungsjahr": "2025",
+        "Besonderheiten": "Rainbow Foil, versiegelt"
+      },
+      "intro": "Verkauft wird das Secret Lair Commander Deck „Odds and Ends“ von Wizards of the Coast, englische Version, originalverschlossen mit Siegel.",
+      "bullets": [
+        "Zustand: neu, ungeöffnet, Original-Hologramm-Siegel intakt",
+        "Inhalt laut Verpackung: 100-Karten-Deck mit 12 neuen Rainbow-Foil-Karten, Rainbow-Foil-Display-Commander, 10 doppelseitige Token, Deckbox, Life Wheel, Strategie-Beileger, Referenzkarte",
+        "Commander: Yennett, Cryptic Sovereign",
+        "Sprache: Englisch"
+      ],
+      "images": [
+        "ebay-agent/done/0044-mtg-sld-odds-and-ends/1.jpg",
+        "ebay-agent/done/0044-mtg-sld-odds-and-ends/2.jpg",
+        "ebay-agent/done/0044-mtg-sld-odds-and-ends/3.jpg"
+      ]
+    }
+  ]
+}
