@@ -1,0 +1,43 @@
+{
+  "batch": "0044-mtg-sld-odds-and-ends",
+  "mode": "verify",
+  "time": "2026-12-02T13:11:29+00:00",
+  "listings": [
+    {
+      "sku": "MTG-SLD-CMD-ODDS-AND-ENDS",
+      "title": "MTG Secret Lair Commander Deck Odds and Ends Yennett Rainbow Foil Englisch OVP",
+      "price": 200,
+      "pictures": [
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/4c25eff6a870000ae08c48b71d79b405948c30b2/ebay-agent/queue/0044-mtg-sld-odds-and-ends/1.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/4c25eff6a870000ae08c48b71d79b405948c30b2/ebay-agent/queue/0044-mtg-sld-odds-and-ends/2.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/4c25eff6a870000ae08c48b71d79b405948c30b2/ebay-agent/queue/0044-mtg-sld-odds-and-ends/3.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        }
+      ],
+      "ack": "Warning",
+      "errors": [
+        {
+          "severity": "Warning",
+          "code": "21920376",
+          "message": "Verkaufsprovision erlassen."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920377",
+          "message": "Internationale Gebühren fallen ggf. an."
+        }
+      ],
+      "fees": {
+        "InsertionFee": 0.5,
+        "ListingFee": 0.5
+      }
+    }
+  ]
+}
