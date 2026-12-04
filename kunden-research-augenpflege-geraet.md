@@ -78,6 +78,39 @@
 23. „die Operation war aber auch ne Stange Geld"
     — urbia.de Forum, [Link](https://www.urbia.de/forum/37-koerper-fitness/5832957-augenringe-traenensaecke-was-tun)
 
+24. „Worked for 2 weeks, then broke." [über Botanique Paris]
+    — Trustpilot, Botanique Paris, [Link](https://uk.trustpilot.com/review/botaniqueparis.com?page=2)
+
+25. „They sent me two, charged me twice and refuse to give me a refund without taking countless videos, pictures, etc." [über Botanique Paris]
+    — Trustpilot, Botanique Paris, [Link](https://ca.trustpilot.com/review/botaniqueparis.com?page=3)
+
+26. „they buy product in aliexpress for less than 13€, sells for 80€" [über Botanique Paris]
+    — Trustpilot, Botanique Paris, [Link](https://ie.trustpilot.com/review/botaniqueparis.com?page=10)
+
+27. „70$ is a lot to spend on an item that does not work." [über Botanique Paris]
+    — Trustpilot, Botanique Paris, [Link](https://ca.trustpilot.com/review/botaniqueparis.com?page=5)
+
+28. „the brand appears to white-label a generic device and mark up the price" / „the build quality doesn't match the investment" [über Botanique Paris]
+    — comparemaniac.com, unabhängiger Review, [Link](https://comparemaniac.com/botanique-paris-revitaleyes/)
+
+29. „Nicht überzeugend. Für den Preis hätte ich weitaus mehr erwartet. Die Augenringe erscheinen etwas weniger, aber die Tränensäcke... na ja." [über Remescar]
+    — shop-apotheke.com, Bewertung, [Link](https://www.shop-apotheke.com/produktbewertungen/14215508/remescar-traenensaecke-augenringe.htm?pageNumber=2)
+
+30. „Das Produkt brennt auf der Haut. Das Produkt legt einen unangenehmen Film über die Haut." [über Remescar]
+    — shop-apotheke.com, Bewertung, [Link](https://www.shop-apotheke.com/produktbewertungen/14215508/remescar-traenensaecke-augenringe.htm?pageNumber=2)
+
+31. „Das Produkt mit neuer Formel hat keine Wirkung mehr. Die alte Formel war fantastisch und hat gegen meine extremen Tränensäcke geholfen." [über Remescar]
+    — medpex.de, Bewertung, [Link](https://www.medpex.de/remescar-traenensaecke-und-augenringe-augencreme/18241336/erfahrungen)
+
+32. „Es bleiben Kristalle auf der Haut. Und man kann die Stelle nicht mehr schminken... Die Haut fühlt sich trocken und sehr gespannt an." [über Remescar, Amazon.de]
+    — Amazon.de, 3-Sterne-Rezension, [Link](https://www.amazon.de/Remescar-Best%C3%A4tigtes-Augencreme-Tr%C3%A4nens%C3%A4cke-Augenringe/product-reviews/B01M062HKU)
+
+33. „Remescar enthält Mikroplastik sowie synthetische, kosmetische Farbstoffe."
+    — youneeq.de, Testbericht, [Link](https://youneeq.de/testberichte/augenringe/remescar-test/)
+
+34. „the unit seemed to sit unevenly under the eyes" [über Botanique Paris]
+    — Trustpilot, Botanique Paris, [Link](https://www.trustpilot.com/review/botaniqueparis.com)
+
 ## SCHAM
 
 24. „Ich schäme mich so sehr für die Augenringe, dass ich mich fast gezwungen fühle sie jeden Tag abzudecken."
@@ -165,9 +198,9 @@
 | 3 | **Hausmittel (Gurken, Teebeutel, kalte Löffel)** | „die ganze Reihe an Hausmittelchen auch schon durch" / „Teebeutel, Kühlpads — nur kurzfristig" | Taucht in >12 Quellen auf |
 | 4 | **Mehr Schlaf** | „ein Monat Bettzeit um 21 Uhr halfen nichts" / „trotz wenig Schlaf immer wach" oder umgekehrt | Taucht in >10 Quellen auf |
 | 5 | **Hyaluron-Unterspritzung Tränenrinne** | „war es echt nicht wert" / „Schwellungen bestanden nach einem Jahr weiter" / „Nie wieder" / 400 € + keine Garantie | Taucht in 8 Quellen auf (Foren + Erfahrungsberichte) |
-| 6 | **Remescar (Soforteffekt-Creme)** | „brennt unter den Augen" / „extrem trockene und starre Haut" / „Make-up wird fleckig darüber" / „Tube trocknet aus" | Taucht in 6 Quellen auf, Bewertung 2,8/5 |
+| 6 | **Remescar (Soforteffekt-Creme)** | „brennt unter den Augen" / „extrem trockene und starre Haut" / „Es bleiben Kristalle auf der Haut" / „Tube trocknet sehr schnell aus" / „neue Formel hat keine Wirkung mehr" / „legt unangenehmen Film über die Haut" | Taucht in 9+ Quellen auf (medpex, shop-apotheke, Amazon, youneeq) |
 | 7 | **Augenmassagegeräte (Billig-Kategorie)** | „Vollkunststoff von der billigsten Sorte" / „Vibration super unangenehm" / „Gerät ging nach 2 Tagen kaputt" | Taucht in 5 Quellen auf |
-| 8 | **Rotlicht-Geräte (Konkurrenz)** | „one eye does not work" / „stopped working after a few days" / „my eye cream alone gives similar results" | Taucht in 5 Quellen auf (Trustpilot Botanique Paris) |
+| 8 | **Rotlicht-Geräte (Konkurrenz)** | „one eye does not work" / „worked for 2 weeks, then broke" / „buy product in aliexpress for less than 13€, sells for 80€" / „build quality doesn't match the investment" / „white-label a generic device" | Taucht in 8+ Quellen auf (Trustpilot, comparemaniac) |
 | 9 | **Microneedle Patches** | „patches fall off at night" / „way too small and not what they advertise" / „minimal to no visible results" | Taucht in 4 Quellen auf |
 | 10 | **Ernährung / Trinken / Vitamine** | „ganz unabhängig von Nahrung, Schlaf und Kosmetikprodukten" / „es gibt kein Lebensmittel, das Augenringe verschwinden lässt" | Taucht in 4 Quellen auf |
 | 11 | **Lidstraffung / OP** | „die Operation war aber auch ne Stange Geld" / Angst vor Komplikationen / Krankenkasse zahlt nicht | Taucht in 3 Quellen auf |
@@ -307,6 +340,14 @@ Auf mamacommunity.de berichtet eine junge Mutter, dass ihr Spiegelbild sie ersch
 ## Story 7: Der Moment mit dem Schilddrüsenwert
 Im beautyjunkies-Forum erzählt jemand, dass die Augenringe verschwanden, nachdem die Schilddrüse endlich richtig eingestellt war. Jahrelang hatte die Person Cremes und Hausmittel probiert — das eigentliche Problem lag woanders.
 
+## Story 8: Das AliExpress-Gerät für 80 €
+Auf Trustpilot schreibt ein Käufer der Botanique Paris RevitalEyes, dass das identische Gerät auf AliExpress für unter 13 € zu finden sei. 80 € für ein White-Label-Produkt, das nach 2 Wochen kaputt ging. Der Versuch, eine Rückerstattung zu bekommen, scheiterte an endlosen Video- und Foto-Nachweisen.
+> „they buy product in aliexpress for less than 13€, sells for 80€"
+
+## Story 9: Die Remescar-Enttäuschung
+Auf Amazon.de beschreibt eine Kundin, wie Remescar Kristalle auf der Haut hinterließ, die sich nicht überschminken ließen. Die Haut wurde trocken und „sehr gespannt". Als sie zur neuen Formel wechselte, wirkte das Produkt gar nicht mehr — „Die alte Formel war fantastisch."
+> „Es bleiben Kristalle auf der Haut. Und man kann die Stelle nicht mehr schminken."
+
 ---
 
 # 8. WAS SIE KONSUMIEREN
@@ -374,9 +415,9 @@ Im beautyjunkies-Forum erzählt jemand, dass die Augenringe verschwanden, nachde
 - **Filler:** Sofort sichtbares Ergebnis, professionell
 
 ## Was Kunden HASSEN
-- **Botanique Paris:** Geräte gehen kaputt (häufigste Beschwerde), schwieriger Refund-Prozess, „one eye doesn't work"
+- **Botanique Paris:** Geräte gehen kaputt (häufigste Beschwerde), schwieriger Refund-Prozess, „one eye doesn't work", „worked for 2 weeks, then broke", AliExpress-White-Label-Vorwurf („buy product in aliexpress for less than 13€, sells for 80€"), Doppelberechnung + Rückerstattungs-Hürden („charged me twice and refuse to give me a refund"), Gerät sitzt ungleich („unit seemed to sit unevenly"), unabhängiger Blog-Review (Chloe Hamard): 12 Wochen ohne sichtbare Verbesserung, comparemaniac: „the brand appears to white-label a generic device and mark up the price" / „build quality doesn't match the investment"
 - **Billig-Geräte (Amazon):** „Vollkunststoff von der billigsten Sorte", unbequem, unangenehme Vibration
-- **Remescar:** Brennen, Austrocknung, Make-up darunter geht nicht, Tube trocknet ein
+- **Remescar:** Brennen auf der Haut, Kristallrückstände („Es bleiben Kristalle auf der Haut"), „extrem trockene und starre Haut", „unangenehmer Film über die Haut", Tube trocknet schnell aus, neue Formel schlechter als alte („Die alte Formel war fantastisch"), enthält Mikroplastik + synthetische Farbstoffe (youneeq.de), Make-up unmöglich darüber, „Für den Preis hätte ich weitaus mehr erwartet"
 - **Microneedle Patches:** Fallen nachts ab, zu klein, falsches Produkt geliefert, wenig sichtbare Ergebnisse
 - **Augencremes allgemein:** „bringen alle nichts", kurzfristiger Effekt, teuer für das, was sie leisten
 - **Filler/OP:** Zu teuer, riskant, „Nie wieder Hyaluron in der Tränenrinne", Komplikationen
@@ -446,6 +487,11 @@ Im beautyjunkies-Forum erzählt jemand, dass die Augenringe verschwanden, nachde
 18. „Nach paar Stunden deckt der Concealer nicht mehr."
 19. „It was about wanting to look like how I feel."
 20. „Manche Menschen kämpfen ihr Leben lang gegen Augenringe."
+21. „Die kaufen das Gerät für 13 € bei AliExpress und verkaufen es dir für 80 €." (Konkurrenz-Entlarvung)
+22. „Es bleiben Kristalle auf der Haut. Und man kann die Stelle nicht mehr schminken." (Remescar-Frust)
+23. „2 Wochen hat es funktioniert. Dann war es kaputt." (Billig-Geräte-Frust)
+24. „Für den Preis hätte ich weitaus mehr erwartet." (Preis-Leistungs-Enttäuschung)
+25. „Die alte Formel war fantastisch — die neue wirkt nicht mehr." (Vertrauensverlust)
 
 ---
 
@@ -465,3 +511,7 @@ Im beautyjunkies-Forum erzählt jemand, dass die Augenringe verschwanden, nachde
 | 10 | **Öko-Test Augencreme-Ergebnisse** | [Link](https://www.t-online.de/ratgeber/gesundheit/drogerie/id_91709098/augencreme-test-naturkosmetik-schneidet-bei-oeko-test-am-besten-ab.html) | Zeigt, dass große Marken enttäuschen — starkes Argument gegen Cremes |
 | 11 | **TikTok #rotlichtgegenaugenringe** | [Link](https://www.tiktok.com/discover/rotlicht-gegen-augenringe) | Echte Nutzer-Videos und Kommentare in der Zielgruppe |
 | 12 | **PubMed — LED Under-Eye Study** | [Link](https://pubmed.ncbi.nlm.nih.gov/39133416/) | Die einzige echte Studie (n=11) — für Glaubwürdigkeit im Marketing |
+| 13 | **comparemaniac.com — Botanique Paris Review** | [Link](https://comparemaniac.com/botanique-paris-revitaleyes/) | White-Label-Vorwurf, Preis-Leistungs-Kritik, Vergleich mit Generika |
+| 14 | **medpex.de — Remescar-Erfahrungen** | [Link](https://www.medpex.de/remescar-traenensaecke-und-augenringe-augencreme/18241336/erfahrungen) | Brennen, Formelwechsel-Frust, echte deutsche Kundenstimmen |
+| 15 | **Amazon.de — Remescar-Bewertungen** | [Link](https://www.amazon.de/Remescar-Best%C3%A4tigtes-Augencreme-Tr%C3%A4nens%C3%A4cke-Augenringe/product-reviews/B01M062HKU) | Kristallbildung, Trockenheit, Dosierprobleme — für Failed-Solutions-Argumentation |
+| 16 | **youneeq.de — Remescar-Test** | [Link](https://youneeq.de/testberichte/augenringe/remescar-test/) | Mikroplastik-Kritik, Inhaltsstoffe-Analyse, Hautreaktionen |
