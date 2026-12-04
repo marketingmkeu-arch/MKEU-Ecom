@@ -1,0 +1,414 @@
+{
+  "batch": "0048-bestellungen-2026",
+  "mode": "orders",
+  "time": "2026-12-04T17:40:32+00:00",
+  "orders": {
+    "trading_fenster": [
+      {
+        "von": "2026-01-01",
+        "bis": "2026-01-31",
+        "seite": 1,
+        "ack": "Failure",
+        "bestellungen": 0,
+        "fehler": [
+          "Ungültige Datumsangaben in CreateTimeFrom-Filtern. Bestellungen, die älter als 90 Tage sind, können nicht abgerufen werden."
+        ]
+      },
+      {
+        "von": "2026-01-31",
+        "bis": "2026-03-02",
+        "seite": 1,
+        "ack": "Failure",
+        "bestellungen": 0,
+        "fehler": [
+          "Ungültige Datumsangaben in CreateTimeFrom-Filtern. Bestellungen, die älter als 90 Tage sind, können nicht abgerufen werden."
+        ]
+      },
+      {
+        "von": "2026-03-02",
+        "bis": "2026-04-01",
+        "seite": 1,
+        "ack": "Failure",
+        "bestellungen": 0,
+        "fehler": [
+          "Ungültige Datumsangaben in CreateTimeFrom-Filtern. Bestellungen, die älter als 90 Tage sind, können nicht abgerufen werden."
+        ]
+      },
+      {
+        "von": "2026-04-01",
+        "bis": "2026-05-01",
+        "seite": 1,
+        "ack": "Failure",
+        "bestellungen": 0,
+        "fehler": [
+          "Ungültige Datumsangaben in CreateTimeFrom-Filtern. Bestellungen, die älter als 90 Tage sind, können nicht abgerufen werden."
+        ]
+      },
+      {
+        "von": "2026-05-01",
+        "bis": "2026-05-31",
+        "seite": 1,
+        "ack": "Failure",
+        "bestellungen": 0,
+        "fehler": [
+          "Ungültige Datumsangaben in CreateTimeFrom-Filtern. Bestellungen, die älter als 90 Tage sind, können nicht abgerufen werden."
+        ]
+      },
+      {
+        "von": "2026-05-31",
+        "bis": "2026-06-30",
+        "seite": 1,
+        "ack": "Failure",
+        "bestellungen": 0,
+        "fehler": [
+          "Ungültige Datumsangaben in CreateTimeFrom-Filtern. Bestellungen, die älter als 90 Tage sind, können nicht abgerufen werden."
+        ]
+      },
+      {
+        "von": "2026-06-30",
+        "bis": "2026-07-30",
+        "seite": 1,
+        "ack": "Failure",
+        "bestellungen": 0,
+        "fehler": [
+          "Ungültige Datumsangaben in CreateTimeFrom-Filtern. Bestellungen, die älter als 90 Tage sind, können nicht abgerufen werden."
+        ]
+      },
+      {
+        "von": "2026-07-30",
+        "bis": "2026-08-29",
+        "seite": 1,
+        "ack": "Failure",
+        "bestellungen": 0,
+        "fehler": [
+          "Ungültige Datumsangaben in CreateTimeFrom-Filtern. Bestellungen, die älter als 90 Tage sind, können nicht abgerufen werden."
+        ]
+      },
+      {
+        "von": "2026-08-29",
+        "bis": "2026-09-28",
+        "seite": 1,
+        "ack": "Failure",
+        "bestellungen": 0,
+        "fehler": [
+          "Ungültige Datumsangaben in CreateTimeFrom-Filtern. Bestellungen, die älter als 90 Tage sind, können nicht abgerufen werden."
+        ]
+      },
+      {
+        "von": "2026-09-28",
+        "bis": "2026-10-28",
+        "seite": 1,
+        "ack": "Success",
+        "bestellungen": 8,
+        "fehler": []
+      },
+      {
+        "von": "2026-10-28",
+        "bis": "2026-11-27",
+        "seite": 1,
+        "ack": "Success",
+        "bestellungen": 11,
+        "fehler": []
+      },
+      {
+        "von": "2026-11-27",
+        "bis": "2026-12-04",
+        "seite": 1,
+        "ack": "Success",
+        "bestellungen": 5,
+        "fehler": []
+      }
+    ],
+    "fulfillment_fehler": "HTTP 500 {\n  \"errors\": [\n    {\n      \"errorId\": 1004,\n      \"domain\": \"OAuth\",\n      \"category\": \"REQUEST\",\n      \"message\": \"Internal error\",\n      \"longMessage\": \"Error processing the access token.\"\n    }\n  ]\n}",
+    "bestellungen": [
+      {
+        "order_id": "366725340081-10085691114215",
+        "datum": "2026-10-17",
+        "status": "Cancelled",
+        "artikel": "~350 Riftbound TCG Vendetta Bulk Sammlung | Inkl. Bonus | Viel glitzernde Karten",
+        "menge": 1,
+        "zwischensumme": "15.0",
+        "versand": "8.0",
+        "versandart": "DE_DHLPaket",
+        "gesamt": "23.0",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "22-15287-86909",
+        "datum": "2026-10-18",
+        "status": "Completed",
+        "artikel": "Yugioh Sammelauflösung Über 500 Karten | Glitzernd",
+        "menge": 1,
+        "zwischensumme": "10.0",
+        "versand": "5.19",
+        "versandart": "DE_DHLPackchen",
+        "gesamt": "15.19",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "12-15327-06025",
+        "datum": "2026-10-22",
+        "status": "Completed",
+        "artikel": "Naruto Chakra Promo",
+        "menge": 1,
+        "zwischensumme": "80.0",
+        "versand": "6.0",
+        "versandart": "DE_SonstigeDomestic",
+        "gesamt": "86.0",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "20-15314-65572",
+        "datum": "2026-10-23",
+        "status": "Cancelled",
+        "artikel": "Cyberpunk Welcome To Night City Display 36 Booster",
+        "menge": 1,
+        "zwischensumme": "213.0",
+        "versand": "6.19",
+        "versandart": "DE_DHLPaket",
+        "gesamt": "0.0",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "25-15309-37970",
+        "datum": "2026-10-24",
+        "status": "Completed",
+        "artikel": "Cyberpunk Welcome To Night City - 36 Booster + 2 Beta Starter Decks",
+        "menge": 1,
+        "zwischensumme": "320.0",
+        "versand": "15.0",
+        "versandart": "DE_SonstigerVersandInternational",
+        "gesamt": "335.0",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "25-15311-77401",
+        "datum": "2026-10-25",
+        "status": "Cancelled",
+        "artikel": "4 x Chakra Promo Naruto Bandai TCG EN",
+        "menge": 1,
+        "zwischensumme": "310.0",
+        "versand": "15.0",
+        "versandart": "DE_SonstigerVersandInternational",
+        "gesamt": "0.0",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "22-15327-03949",
+        "datum": "2026-10-27",
+        "status": "Completed",
+        "artikel": "Cyberpunk TCG Welcome To Night City 36 Booster + Rebecca Promo PRM001 Sealed",
+        "menge": 1,
+        "zwischensumme": "400.0",
+        "versand": "20.0",
+        "versandart": "DE_SonstigerVersandInternational",
+        "gesamt": "420.0",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "07-15357-54870",
+        "datum": "2026-10-27",
+        "status": "Completed",
+        "artikel": "Cyberpunk Welcome To Night City 36 Booster",
+        "menge": 1,
+        "zwischensumme": "280.0",
+        "versand": "20.0",
+        "versandart": "DE_SonstigerVersandInternational",
+        "gesamt": "300.0",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "16-15341-84982",
+        "datum": "2026-10-28",
+        "status": "Completed",
+        "artikel": "4 x Chakra Promo Naruto Bandai TCG EN",
+        "menge": 1,
+        "zwischensumme": "310.0",
+        "versand": "15.0",
+        "versandart": "DE_SonstigerVersandInternational",
+        "gesamt": "325.0",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "18-15343-59642",
+        "datum": "2026-10-29",
+        "status": "Completed",
+        "artikel": "Cyberpunk TCG Welcome To Night City 36 Booster + Rebecca Promo PRM001 Sealed",
+        "menge": 1,
+        "zwischensumme": "470.0",
+        "versand": "20.0",
+        "versandart": "DE_SonstigerVersandInternational",
+        "gesamt": "490.0",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "15-15387-73895",
+        "datum": "2026-11-07",
+        "status": "Completed",
+        "artikel": "Pokemon - 30th Anniversary Celebration Display Box (20 Booster) - Chinese 30thC",
+        "menge": 1,
+        "zwischensumme": "80.0",
+        "versand": "6.19",
+        "versandart": "DE_DHLPaket",
+        "gesamt": "86.19",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "07-15407-30177",
+        "datum": "2026-11-08",
+        "status": "Completed",
+        "artikel": "Pokemon - 30th Anniversary Celebration Display Box (20 Booster) - Chinese 30thC",
+        "menge": 1,
+        "zwischensumme": "89.9",
+        "versand": "6.19",
+        "versandart": "DE_DHLPaket",
+        "gesamt": "96.09",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "26-15376-65307",
+        "datum": "2026-11-09",
+        "status": "Completed",
+        "artikel": "Pokemon - 30th Anniversary Celebration Display Box (20 Booster) - Chinese 30thC",
+        "menge": 1,
+        "zwischensumme": "85.0",
+        "versand": "6.19",
+        "versandart": "DE_DHLPaket",
+        "gesamt": "91.19",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "23-15382-43268",
+        "datum": "2026-11-09",
+        "status": "Completed",
+        "artikel": "Pokemon - 30th Anniversary Celebration Display Box (20 Booster) - Chinese 30thC",
+        "menge": 1,
+        "zwischensumme": "85.0",
+        "versand": "6.19",
+        "versandart": "DE_DHLPaket",
+        "gesamt": "91.19",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "12-15407-72134",
+        "datum": "2026-11-10",
+        "status": "Completed",
+        "artikel": "Pokemon - 30th Anniversary Celebration Display Box (20 Booster) - Chinese 30thC",
+        "menge": 1,
+        "zwischensumme": "85.0",
+        "versand": "6.19",
+        "versandart": "DE_DHLPaket",
+        "gesamt": "91.19",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "25-15391-27343",
+        "datum": "2026-11-12",
+        "status": "Completed",
+        "artikel": "Pokemon - 30th Anniversary Celebration Display Box (20 Booster) - Chinese 30thC",
+        "menge": 1,
+        "zwischensumme": "85.0",
+        "versand": "6.19",
+        "versandart": "DE_DHLPaket",
+        "gesamt": "91.19",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "14-15447-03016",
+        "datum": "2026-11-20",
+        "status": "Completed",
+        "artikel": "Pokémon CBB7C Gem Pack Vol. 7 Display - Chinese OVP Sealed",
+        "menge": 1,
+        "zwischensumme": "39.0",
+        "versand": "6.19",
+        "versandart": "DE_DHLPaket",
+        "gesamt": "45.19",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "22-15449-46940",
+        "datum": "2026-11-24",
+        "status": "Completed",
+        "artikel": "Pokemon - 30th Anniversary Celebration Display Box (20 Booster) - Chinese 30thC",
+        "menge": 1,
+        "zwischensumme": "80.0",
+        "versand": "6.19",
+        "versandart": "DE_DHLPaket",
+        "gesamt": "86.19",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "08-15480-23967",
+        "datum": "2026-11-25",
+        "status": "Completed",
+        "artikel": "Riftbound League of Legends TCG Secret Garden Bundle Set Englisch Sealed",
+        "menge": 1,
+        "zwischensumme": "160.0",
+        "versand": "6.19",
+        "versandart": "DE_DHLPaket",
+        "gesamt": "166.19",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "08-15488-86781",
+        "datum": "2026-11-27",
+        "status": "Cancelled",
+        "artikel": "Cyberpunk TCG Rebecca Having a Moment Legend Promo 005 Foil versiegelt OVP",
+        "menge": 1,
+        "zwischensumme": "140.0",
+        "versand": "20.0",
+        "versandart": "DE_DeutschePostBriefInternational",
+        "gesamt": "0.0",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "366844580236-10086723833217",
+        "datum": "2026-11-28",
+        "status": "Cancelled",
+        "artikel": "Cyberpunk TCG Rebecca Having a Moment Legend Promo 005 Foil versiegelt OVP",
+        "menge": 1,
+        "zwischensumme": "140.0",
+        "versand": "4.0",
+        "versandart": "DE_Einschreiben",
+        "gesamt": "144.0",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "03-15507-34522",
+        "datum": "2026-11-29",
+        "status": "Cancelled",
+        "artikel": "Pokémon Pikachu 136/103 Secret Classic 30th Celebration Chinesisch Near Mint",
+        "menge": 1,
+        "zwischensumme": "15.0",
+        "versand": "4.0",
+        "versandart": "DE_Einschreiben",
+        "gesamt": "0.0",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "23-15491-54768",
+        "datum": "2026-12-03",
+        "status": "Completed",
+        "artikel": "Cyberpunk TCG Rebecca Having a Moment Legend Promo 005 Foil versiegelt OVP",
+        "menge": 1,
+        "zwischensumme": "170.0",
+        "versand": "20.0",
+        "versandart": "DE_DeutschePostBriefInternational",
+        "gesamt": "190.0",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "04-15530-19603",
+        "datum": "2026-12-04",
+        "status": "Completed",
+        "artikel": "Pokémon Rayquaza EX 154/103 Secret 30th Celebration Chinesisch Near Mint",
+        "menge": 1,
+        "zwischensumme": "10.0",
+        "versand": "4.0",
+        "versandart": "DE_Einschreiben",
+        "gesamt": "14.0",
+        "quelle": "trading"
+      }
+    ]
+  }
+}
