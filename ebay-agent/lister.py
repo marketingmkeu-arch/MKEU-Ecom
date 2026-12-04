@@ -321,6 +321,73 @@ def run_item_lookup(item_ids):
     return out
 
 
+def run_orders(date_from, date_to):
+    """Holt Verkäufe (ohne Käuferdaten!) über Trading GetOrders (30-Tage-Fenster) und die Fulfillment API."""
+    from datetime import timedelta
+    f = datetime.fromisoformat(date_from).replace(tzinfo=timezone.utc)
+    t = datetime.fromisoformat(date_to).replace(tzinfo=timezone.utc) if date_to else datetime.now(timezone.utc)
+    trading, windows = {}, []
+    cur = f
+    while cur < t:
+        end = min(cur + timedelta(days=30), t); page = 1
+        while True:
+            root, ack, errors = call("GetOrders",
+                f"<CreateTimeFrom>{cur.strftime('%Y-%m-%dT%H:%M:%S.000Z')}</CreateTimeFrom>"
+                f"<CreateTimeTo>{end.strftime('%Y-%m-%dT%H:%M:%S.000Z')}</CreateTimeTo><OrderRole>Seller</OrderRole>"
+                f"<Pagination><EntriesPerPage>100</EntriesPerPage><PageNumber>{page}</PageNumber></Pagination>")
+            n = 0
+            for o in root.findall("e:OrderArray/e:Order", NS):
+                n += 1
+                oid = o.findtext("e:OrderID", "", NS)
+                trading[oid] = {
+                    "order_id": oid, "datum": o.findtext("e:CreatedTime", "", NS)[:10],
+                    "status": o.findtext("e:OrderStatus", "", NS),
+                    "artikel": " | ".join(tx.findtext("e:Item/e:Title", "", NS) for tx in o.findall("e:TransactionArray/e:Transaction", NS)),
+                    "menge": sum(int(tx.findtext("e:QuantityPurchased", "0", NS) or 0) for tx in o.findall("e:TransactionArray/e:Transaction", NS)),
+                    "zwischensumme": o.findtext("e:Subtotal", "", NS),
+                    "versand": o.findtext("e:ShippingServiceSelected/e:ShippingServiceCost", "", NS),
+                    "versandart": o.findtext("e:ShippingServiceSelected/e:ShippingService", "", NS),
+                    "gesamt": o.findtext("e:Total", "", NS),
+                    "quelle": "trading",
+                }
+            windows.append({"von": cur.date().isoformat(), "bis": end.date().isoformat(), "seite": page, "ack": ack, "bestellungen": n,
+                            "fehler": [e["message"] for e in errors if e["severity"] == "Error"]})
+            if root.findtext("e:HasMoreOrders", "false", NS) != "true":
+                break
+            page += 1
+        cur = end
+    fulfill, ferr = {}, None
+    try:
+        url = "https://api.ebay.com/sell/fulfillment/v1/order"
+        params = {"filter": f"creationdate:[{f.strftime('%Y-%m-%dT%H:%M:%S.000Z')}..]", "limit": 200, "offset": 0}
+        while True:
+            r = requests.get(url, params=params, headers={"Authorization": f"Bearer {TOKEN}"}, timeout=60)
+            if not r.ok:
+                ferr = f"HTTP {r.status_code} {r.text[:300]}"; break
+            d = r.json()
+            for o in d.get("orders", []):
+                ps = o.get("pricingSummary", {})
+                fulfill[o["orderId"]] = {
+                    "order_id": o["orderId"], "datum": o.get("creationDate", "")[:10],
+                    "status": o.get("orderFulfillmentStatus", ""),
+                    "artikel": " | ".join(li.get("title", "") for li in o.get("lineItems", [])),
+                    "menge": sum(li.get("quantity", 0) for li in o.get("lineItems", [])),
+                    "zwischensumme": ps.get("priceSubtotal", {}).get("value", ""),
+                    "versand": ps.get("deliveryCost", {}).get("value", ""),
+                    "gesamt": ps.get("total", {}).get("value", ""),
+                    "storniert": o.get("cancelStatus", {}).get("cancelState", ""),
+                    "quelle": "fulfillment",
+                }
+            if d.get("next") and len(d.get("orders", [])) > 0:
+                params["offset"] += params["limit"]
+            else:
+                break
+    except Exception as e:  # noqa: BLE001
+        ferr = str(e)
+    return {"trading_fenster": windows, "fulfillment_fehler": ferr,
+            "bestellungen": sorted({**trading, **fulfill}.values(), key=lambda o: o["datum"])}
+
+
 def run_shipping_list():
     root, ack, errors = call("GeteBayDetails", "<DetailName>ShippingServiceDetails</DetailName>")
     out = []
@@ -407,7 +474,13 @@ def main():
         mode = data.get("mode", "verify")
         print(f"== {b.name} ({mode})")
         out = {"batch": b.stem, "mode": mode, "time": datetime.now(timezone.utc).isoformat(timespec="seconds")}
-        if mode == "item_lookup":
+        if mode == "orders":
+            try:
+                out["orders"] = run_orders(data.get("from", "2026-01-01"), data.get("to"))
+            except Exception as e:  # noqa: BLE001
+                out["orders"] = {"fehler": str(e)}; failed = True
+            print(json.dumps({k: v for k, v in out["orders"].items() if k != "bestellungen"}, ensure_ascii=False)[:3000])
+        elif mode == "item_lookup":
             try:
                 out["items"] = run_item_lookup(data.get("item_ids", []))
             except Exception as e:  # noqa: BLE001
