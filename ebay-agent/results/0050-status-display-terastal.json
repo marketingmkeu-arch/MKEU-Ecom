@@ -1,0 +1,69 @@
+{
+  "batch": "0050-status-display-terastal",
+  "mode": "item_lookup",
+  "time": "2026-12-07T08:26:46+00:00",
+  "items": {
+    "366840773285": {
+      "titel": "Pokémon 30th Celebration Booster Display Box Chinesisch Simplified Neu OVP",
+      "kategorie_id": "261044",
+      "kategorie": "Sammeln & Seltenes:Sammelkartenspiele/TCGs:TCG OVP Displays",
+      "zustand_id": "1000",
+      "status": "Active",
+      "verkauft": "0",
+      "menge": "6",
+      "preis": "80.0",
+      "zustand": "Neu/Fabrikversiegelt",
+      "merkmale": {
+        "Spiel": [
+          "Pokémon TCG"
+        ],
+        "Edition": [
+          "30th Celebration"
+        ],
+        "Hersteller": [
+          "The Pokémon Company"
+        ],
+        "Sprache": [
+          "Chinesisch"
+        ],
+        "Produktart": [
+          "Booster-Display"
+        ],
+        "Herstellungsjahr": [
+          "2026"
+        ]
+      }
+    },
+    "366851812369": {
+      "titel": "Pokémon Terastal Festival 太晶盛聚 Display csv9.5C Chinesisch Simplified Neu OVP",
+      "kategorie_id": "261044",
+      "kategorie": "Sammeln & Seltenes:Sammelkartenspiele/TCGs:TCG OVP Displays",
+      "zustand_id": "1000",
+      "status": "Completed",
+      "verkauft": "1",
+      "menge": "1",
+      "preis": "60.0",
+      "zustand": "Neu/Fabrikversiegelt",
+      "merkmale": {
+        "Spiel": [
+          "Pokémon TCG"
+        ],
+        "Edition": [
+          "Terastal Festival (太晶盛聚)"
+        ],
+        "Hersteller": [
+          "The Pokémon Company"
+        ],
+        "Sprache": [
+          "Chinesisch"
+        ],
+        "Produktart": [
+          "Booster-Display"
+        ],
+        "Herstellungsjahr": [
+          "2026"
+        ]
+      }
+    }
+  }
+}
