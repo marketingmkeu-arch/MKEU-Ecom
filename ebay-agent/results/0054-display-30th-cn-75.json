@@ -1,0 +1,40 @@
+{
+  "batch": "0054-display-30th-cn-75",
+  "mode": "verify",
+  "time": "2026-12-08T17:58:56+00:00",
+  "listings": [
+    {
+      "sku": "PKM-30TH-DISPLAY-CN-3",
+      "title": "Pokémon 30th Celebration Booster Display Box Chinesisch Simplified Neu OVP",
+      "price": 75,
+      "pictures": [
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/e12ad0f2d325710d828abee354267237d013420f/ebay-agent/done/0008-pkm-30th-cn/1.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        }
+      ],
+      "ack": "Warning",
+      "errors": [
+        {
+          "severity": "Warning",
+          "code": "21920376",
+          "message": "Verkaufsprovision erlassen."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920377",
+          "message": "Internationale Gebühren fallen ggf. an."
+        },
+        {
+          "severity": "Warning",
+          "code": "21918013",
+          "message": "Dieses Angebot scheint identisch mit dem folgenden Angebot zu sein: Pokémon 30th Celebration Booster Display Box Chinesisch Simplified Neu OVP (366840773285). Sie können dieses Angebot bearbeiten oder identische Artikel im Rahmen von Festpreisangeboten mit mehreren Artikeln einstellen."
+        }
+      ],
+      "fees": {
+        "InsertionFee": 0.5,
+        "ListingFee": 0.5
+      }
+    }
+  ]
+}
