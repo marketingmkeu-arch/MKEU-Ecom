@@ -1,0 +1,35 @@
+{
+  "batch": "0037-cp-rebecca-promo-3",
+  "mode": "verify",
+  "time": "2026-12-01T13:16:17+00:00",
+  "listings": [
+    {
+      "sku": "CP-REBECCA-HAM-LEGEND-005-3",
+      "title": "Cyberpunk TCG Rebecca Having a Moment Legend Promo 005 Foil versiegelt OVP",
+      "price": 180,
+      "pictures": [
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/b2b0cfc9aecf5ddc13b77cfbbe86976a0249368a/ebay-agent/done/0019-cp-rebecca-promo/1.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        }
+      ],
+      "ack": "Warning",
+      "errors": [
+        {
+          "severity": "Warning",
+          "code": "21920376",
+          "message": "Verkaufsprovision erlassen."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920377",
+          "message": "Internationale Gebühren fallen ggf. an."
+        }
+      ],
+      "fees": {
+        "InsertionFee": 0.5,
+        "ListingFee": 0.5
+      }
+    }
+  ]
+}

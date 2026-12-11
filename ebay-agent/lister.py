@@ -152,7 +152,7 @@ def description(L):
 
 def item_xml(L, picture_urls):
     kind = "single" if L.get("type") == "single" else "sealed"
-    ship = CFG["shipping"][kind]
+    ship = CFG["shipping"][L.get("ship_profile") or kind]  # z. B. Konvolut als "sealed" (Paket) versenden
     title = L["title"].strip()
     if len(title) > 80:
         raise ValueError(f"Titel zu lang ({len(title)} Zeichen): {title}")
@@ -247,6 +247,177 @@ def run_check():
     }
 
 
+def app_token():
+    """Anwendungs-Token (Client Credentials) für eBays REST-Schnittstellen wie die Taxonomy API."""
+    import base64
+    basic = base64.b64encode(f"{env('EBAY_APP_ID')}:{env('EBAY_CERT_ID')}".encode()).decode()
+    r = requests.post("https://api.ebay.com/identity/v1/oauth2/token",
+                      headers={"Authorization": f"Basic {basic}", "Content-Type": "application/x-www-form-urlencoded"},
+                      data={"grant_type": "client_credentials", "scope": "https://api.ebay.com/oauth/api_scope"}, timeout=60)
+    if not r.ok:
+        raise RuntimeError(f"App-Token: HTTP {r.status_code} {r.text[:300]}")
+    return r.json()["access_token"]
+
+
+def run_category_search(queries):
+    tok = app_token()
+    out = {}
+    for q in queries:
+        r = requests.get("https://api.ebay.com/commerce/taxonomy/v1/category_tree/77/get_category_suggestions",
+                         params={"q": q}, headers={"Authorization": f"Bearer {tok}", "Accept-Language": "de-DE"}, timeout=60)
+        if not r.ok:
+            out[q] = {"fehler": f"HTTP {r.status_code} {r.text[:300]}"}
+            continue
+        out[q] = [{
+            "id": c["category"]["categoryId"],
+            "pfad": " > ".join([a["categoryName"] for a in reversed(c.get("categoryTreeNodeAncestors", []))] + [c["category"]["categoryName"]]),
+        } for c in r.json().get("categorySuggestions", [])][:8]
+    return out
+
+
+def run_category_tree(parent, levels, keywords):
+    """Durchsucht eBays Kategoriebaum (Trading API GetCategories) unterhalb von `parent` nach Stichwörtern."""
+    root, ack, errors = call("GetCategories",
+        f"<CategorySiteID>{CFG['site_id']}</CategorySiteID><CategoryParent>{x(parent)}</CategoryParent>"
+        f"<LevelLimit>{int(levels)}</LevelLimit><DetailLevel>ReturnAll</DetailLevel>")
+    cats = {c.findtext("e:CategoryID", "", NS): c for c in root.findall("e:CategoryArray/e:Category", NS)}
+    def path(cid):
+        names, seen = [], set()
+        while cid in cats and cid not in seen:
+            seen.add(cid); c = cats[cid]; names.append(c.findtext("e:CategoryName", "", NS))
+            pid = c.findtext("e:CategoryParentID", "", NS)
+            if pid == cid: break
+            cid = pid
+        return " > ".join(reversed(names))
+    hits = []
+    for cid, c in cats.items():
+        p = path(cid)
+        if any(k.lower() in p.lower() for k in keywords):
+            hits.append({"id": cid, "pfad": p, "blatt": c.findtext("e:LeafCategory", "false", NS) == "true"})
+    return {"ack": ack, "errors": errors, "anzahl": len(cats), "treffer": hits[:80]}
+
+
+def run_item_lookup(item_ids):
+    """Liest Kategorie, Zustand und Artikelmerkmale fremder Angebote (GetItem), um sie als Vorlage zu nutzen."""
+    out = {}
+    for iid in item_ids:
+        root, ack, errors = call("GetItem", f"<ItemID>{x(iid)}</ItemID><IncludeItemSpecifics>true</IncludeItemSpecifics>")
+        it = root.find("e:Item", NS)
+        if it is None:
+            out[iid] = {"ack": ack, "errors": errors}; continue
+        out[iid] = {
+            "titel": it.findtext("e:Title", "", NS),
+            "kategorie_id": it.findtext("e:PrimaryCategory/e:CategoryID", "", NS),
+            "kategorie": it.findtext("e:PrimaryCategory/e:CategoryName", "", NS),
+            "zustand_id": it.findtext("e:ConditionID", "", NS),
+            "status": it.findtext("e:SellingStatus/e:ListingStatus", "", NS),
+            "verkauft": it.findtext("e:SellingStatus/e:QuantitySold", "", NS),
+            "menge": it.findtext("e:Quantity", "", NS),
+            "preis": it.findtext("e:SellingStatus/e:CurrentPrice", "", NS),
+            "zustand": it.findtext("e:ConditionDisplayName", "", NS),
+            "bilder": [u.text for u in it.findall("e:PictureDetails/e:PictureURL", NS)],
+            "beschreibung": (it.findtext("e:Description", "", NS) or "")[:3000],
+            "merkmale": {n.findtext("e:Name", "", NS): [v.text for v in n.findall("e:Value", NS)]
+                         for n in it.findall("e:ItemSpecifics/e:NameValueList", NS)},
+        }
+    return out
+
+
+def run_orders(date_from, date_to):
+    """Holt Verkäufe (ohne Käuferdaten!) über Trading GetOrders (30-Tage-Fenster) und die Fulfillment API."""
+    from datetime import timedelta
+    f = datetime.fromisoformat(date_from).replace(tzinfo=timezone.utc)
+    t = datetime.fromisoformat(date_to).replace(tzinfo=timezone.utc) if date_to else datetime.now(timezone.utc)
+    trading, windows = {}, []
+    cur = f
+    while cur < t:
+        end = min(cur + timedelta(days=30), t); page = 1
+        while True:
+            root, ack, errors = call("GetOrders",
+                f"<CreateTimeFrom>{cur.strftime('%Y-%m-%dT%H:%M:%S.000Z')}</CreateTimeFrom>"
+                f"<CreateTimeTo>{end.strftime('%Y-%m-%dT%H:%M:%S.000Z')}</CreateTimeTo><OrderRole>Seller</OrderRole>"
+                f"<Pagination><EntriesPerPage>100</EntriesPerPage><PageNumber>{page}</PageNumber></Pagination>")
+            n = 0
+            for o in root.findall("e:OrderArray/e:Order", NS):
+                n += 1
+                oid = o.findtext("e:OrderID", "", NS)
+                trading[oid] = {
+                    "order_id": oid, "datum": o.findtext("e:CreatedTime", "", NS)[:10],
+                    "status": o.findtext("e:OrderStatus", "", NS),
+                    "artikel": " | ".join(tx.findtext("e:Item/e:Title", "", NS) for tx in o.findall("e:TransactionArray/e:Transaction", NS)),
+                    "menge": sum(int(tx.findtext("e:QuantityPurchased", "0", NS) or 0) for tx in o.findall("e:TransactionArray/e:Transaction", NS)),
+                    "zwischensumme": o.findtext("e:Subtotal", "", NS),
+                    "versand": o.findtext("e:ShippingServiceSelected/e:ShippingServiceCost", "", NS),
+                    "versandart": o.findtext("e:ShippingServiceSelected/e:ShippingService", "", NS),
+                    "gesamt": o.findtext("e:Total", "", NS),
+                    "quelle": "trading",
+                }
+            windows.append({"von": cur.date().isoformat(), "bis": end.date().isoformat(), "seite": page, "ack": ack, "bestellungen": n,
+                            "fehler": [e["message"] for e in errors if e["severity"] == "Error"]})
+            if root.findtext("e:HasMoreOrders", "false", NS) != "true":
+                break
+            page += 1
+        cur = end
+    fulfill, ferr = {}, None
+    try:
+        url = "https://api.ebay.com/sell/fulfillment/v1/order"
+        params = {"filter": f"creationdate:[{f.strftime('%Y-%m-%dT%H:%M:%S.000Z')}..]", "limit": 200, "offset": 0}
+        while True:
+            r = requests.get(url, params=params, headers={"Authorization": f"Bearer {TOKEN}"}, timeout=60)
+            if not r.ok:
+                ferr = f"HTTP {r.status_code} {r.text[:300]}"; break
+            d = r.json()
+            for o in d.get("orders", []):
+                ps = o.get("pricingSummary", {})
+                fulfill[o["orderId"]] = {
+                    "order_id": o["orderId"], "datum": o.get("creationDate", "")[:10],
+                    "status": o.get("orderFulfillmentStatus", ""),
+                    "artikel": " | ".join(li.get("title", "") for li in o.get("lineItems", [])),
+                    "menge": sum(li.get("quantity", 0) for li in o.get("lineItems", [])),
+                    "zwischensumme": ps.get("priceSubtotal", {}).get("value", ""),
+                    "versand": ps.get("deliveryCost", {}).get("value", ""),
+                    "gesamt": ps.get("total", {}).get("value", ""),
+                    "storniert": o.get("cancelStatus", {}).get("cancelState", ""),
+                    "quelle": "fulfillment",
+                }
+            if d.get("next") and len(d.get("orders", [])) > 0:
+                params["offset"] += params["limit"]
+            else:
+                break
+    except Exception as e:  # noqa: BLE001
+        ferr = str(e)
+    return {"trading_fenster": windows, "fulfillment_fehler": ferr,
+            "bestellungen": sorted({**trading, **fulfill}.values(), key=lambda o: o["datum"])}
+
+
+def run_my_listings(days=60):
+    """Eigene Inserate: aktiv, verkauft und unverkauft (letzte `days` Tage, max. 60)."""
+    lists = {}
+    for name, extra in (("ActiveList", ""), ("SoldList", f"<DurationInDays>{days}</DurationInDays>"),
+                        ("UnsoldList", f"<DurationInDays>{days}</DurationInDays>")):
+        root, ack, errors = call("GetMyeBaySelling",
+            f"<{name}><Include>true</Include>{extra}<Pagination><EntriesPerPage>200</EntriesPerPage><PageNumber>1</PageNumber></Pagination></{name}>")
+        items, seen = [], set()
+        for it in root.iter("{urn:ebay:apis:eBLBaseComponents}Item"):
+            iid = it.findtext("e:ItemID", "", NS)
+            if not iid or iid in seen:
+                continue
+            seen.add(iid)
+            items.append({"item_id": iid, "titel": it.findtext("e:Title", "", NS),
+                          "preis": it.findtext("e:SellingStatus/e:CurrentPrice", "", NS) or it.findtext("e:BuyItNowPrice", "", NS),
+                          "menge": it.findtext("e:Quantity", "", NS), "verfuegbar": it.findtext("e:QuantityAvailable", "", NS)})
+        lists[name] = {"ack": ack, "fehler": [e["message"] for e in errors if e["severity"] == "Error"], "items": items}
+    return lists
+
+
+def run_end(item_ids):
+    out = {}
+    for iid in item_ids:
+        root, ack, errors = call("EndFixedPriceItem", f"<ItemID>{x(iid)}</ItemID><EndingReason>NotAvailable</EndingReason>")
+        out[iid] = {"ack": ack, "beendet": root.findtext("e:EndTime", "", NS), "errors": errors}
+    return out
+
+
 def run_shipping_list():
     root, ack, errors = call("GeteBayDetails", "<DetailName>ShippingServiceDetails</DetailName>")
     out = []
@@ -303,7 +474,7 @@ def run_revise(R):
 def run_listing(L, mode):
     res = {"sku": L.get("sku"), "title": L.get("title"), "price": L.get("price")}
     try:
-        up = [upload_picture(p) for p in L.get("images", [])]
+        up = [(p, "bestehendes eBay-Bild") if p.startswith("https://") else upload_picture(p) for p in L.get("images", [])]
         pics = [u for u, _ in up]
         res["pictures"] = [{"url": u, "weg": w} for u, w in up]
         callname = "AddFixedPriceItem" if mode == "live" else "VerifyAddFixedPriceItem"
@@ -319,7 +490,47 @@ def run_listing(L, mode):
     return res
 
 
+def run_watch():
+    """Gruppen aus gruppen.json: Inserate derselben Ware. Ist der Bestand verkauft, werden die übrigen beendet."""
+    gfile = ROOT / "gruppen.json"
+    if not gfile.exists():
+        return
+    groups = json.loads(gfile.read_text(encoding="utf-8"))
+    log_file = ROOT / "ueberwachung.json"
+    log = json.loads(log_file.read_text(encoding="utf-8")) if log_file.exists() else []
+    changed = False
+    for g in groups:
+        if g.get("erledigt"):
+            continue
+        state = {}
+        for iid in g["item_ids"]:
+            root, ack, errors = call("GetItem", f"<ItemID>{x(iid)}</ItemID>")
+            it = root.find("e:Item", NS)
+            if it is None:
+                continue
+            state[iid] = {"status": it.findtext("e:SellingStatus/e:ListingStatus", "", NS),
+                          "verkauft": int(it.findtext("e:SellingStatus/e:QuantitySold", "0", NS) or 0)}
+        sold = sum(v["verkauft"] for v in state.values())
+        print(f"Gruppe {g['name']}: {sold}/{g['bestand']} verkauft, {state}")
+        if sold >= g["bestand"]:
+            ended = []
+            for iid, v in state.items():
+                if v["status"] == "Active":
+                    r = run_end([iid])[iid]
+                    ended.append({"item_id": iid, "ack": r["ack"],
+                                  "fehler": [e["message"] for e in r["errors"] if e["severity"] == "Error"]})
+            log.append({"zeit": datetime.now(timezone.utc).isoformat(timespec="seconds"), "gruppe": g["name"],
+                        "verkauft": sold, "beendet": ended})
+            g["erledigt"] = True
+            changed = True
+    if changed:
+        gfile.write_text(json.dumps(groups, ensure_ascii=False, indent=2), encoding="utf-8")
+        log_file.write_text(json.dumps(log, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
 def main():
+    if len(sys.argv) > 1 and sys.argv[1] == "watch":
+        return run_watch()
     batches = sorted(QUEUE.glob("*.json"))
     if not batches:
         print("Keine Batches in der Warteschlange.")
@@ -333,7 +544,41 @@ def main():
         mode = data.get("mode", "verify")
         print(f"== {b.name} ({mode})")
         out = {"batch": b.stem, "mode": mode, "time": datetime.now(timezone.utc).isoformat(timespec="seconds")}
-        if mode == "revise":
+        if mode == "my_listings":
+            try:
+                out["listings_overview"] = run_my_listings(int(data.get("days", 60)))
+            except Exception as e:  # noqa: BLE001
+                out["listings_overview"] = {"fehler": str(e)}; failed = True
+            print("my_listings ok")
+        elif mode == "end":
+            out["end"] = run_end(data.get("item_ids", []))
+            print(json.dumps(out["end"], ensure_ascii=False)[:2000])
+        elif mode == "orders":
+            try:
+                out["orders"] = run_orders(data.get("from", "2026-01-01"), data.get("to"))
+            except Exception as e:  # noqa: BLE001
+                out["orders"] = {"fehler": str(e)}; failed = True
+            print(json.dumps({k: v for k, v in out["orders"].items() if k != "bestellungen"}, ensure_ascii=False)[:3000])
+        elif mode == "item_lookup":
+            try:
+                out["items"] = run_item_lookup(data.get("item_ids", []))
+            except Exception as e:  # noqa: BLE001
+                out["items"] = {"fehler": str(e)}; failed = True
+            print(json.dumps(out["items"], ensure_ascii=False)[:3000])
+        elif mode == "category_tree":
+            try:
+                out["tree"] = run_category_tree(data["parent"], data.get("levels", 4), data.get("keywords", []))
+            except Exception as e:  # noqa: BLE001
+                out["tree"] = {"fehler": str(e)}; failed = True
+            print(json.dumps(out["tree"], ensure_ascii=False)[:3000])
+        elif mode == "categories":
+            try:
+                out["categories"] = run_category_search(data.get("queries", []))
+            except Exception as e:  # noqa: BLE001
+                out["categories"] = {"fehler": str(e)}
+                failed = True
+            print(json.dumps(out["categories"], ensure_ascii=False, indent=1))
+        elif mode == "revise":
             out["revisions"] = []
             for R in data.get("revisions", []):
                 r = run_revise(R)

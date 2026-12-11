@@ -1,0 +1,63 @@
+{
+  "batch": "0041-relist-mewtu-rayquaza",
+  "mode": "verify",
+  "time": "2026-12-01T13:21:18+00:00",
+  "listings": [
+    {
+      "sku": "PKM-30TH-MEWTU-EX-SAR-128-CN-2",
+      "title": "Pokémon Mewtu ex SAR 128/103 30th Celebration Chinesisch Simplified Near Mint",
+      "price": 15,
+      "pictures": [
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/dd42597e683bbd237bf30786be83eb5740b46d80/ebay-agent/done/0014-mewtu-ex-sar-cn/1.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        }
+      ],
+      "ack": "Warning",
+      "errors": [
+        {
+          "severity": "Warning",
+          "code": "21920376",
+          "message": "Verkaufsprovision erlassen."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920377",
+          "message": "Internationale Gebühren fallen ggf. an."
+        }
+      ],
+      "fees": {
+        "InsertionFee": 0.5,
+        "ListingFee": 0.5
+      }
+    },
+    {
+      "sku": "PKM-30TH-RAYQUAZA-EX-154-CN-2",
+      "title": "Pokémon Rayquaza EX 154/103 Secret 30th Celebration Chinesisch Near Mint",
+      "price": 10,
+      "pictures": [
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/dd42597e683bbd237bf30786be83eb5740b46d80/ebay-agent/done/0017-30th-cn-singles/rayquaza.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        }
+      ],
+      "ack": "Warning",
+      "errors": [
+        {
+          "severity": "Warning",
+          "code": "21920376",
+          "message": "Verkaufsprovision erlassen."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920377",
+          "message": "Internationale Gebühren fallen ggf. an."
+        }
+      ],
+      "fees": {
+        "InsertionFee": 0.5,
+        "ListingFee": 0.5
+      }
+    }
+  ]
+}

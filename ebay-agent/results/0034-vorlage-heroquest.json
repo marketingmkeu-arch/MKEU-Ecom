@@ -1,0 +1,22 @@
+{
+  "batch": "0034-vorlage-heroquest",
+  "mode": "item_lookup",
+  "time": "2026-11-29T15:38:57+00:00",
+  "items": {
+    "206534181345": {
+      "titel": "Hasbro HERO QUEST / HeroQuest First Light Promo",
+      "kategorie_id": "166566",
+      "kategorie": "Spielzeug:Spiele:Rollenspiele & Tabletops:Fantasy",
+      "zustand_id": "1000",
+      "zustand": "Neu",
+      "merkmale": {
+        "Spieleranzahl": [
+          "Ab 2"
+        ],
+        "Spiel des Jahres": [
+          "Nein"
+        ]
+      }
+    }
+  }
+}

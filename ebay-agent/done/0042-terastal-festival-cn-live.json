@@ -1,0 +1,30 @@
+{
+  "mode": "live",
+  "listings": [
+    {
+      "sku": "PKM-TERASTAL-FESTIVAL-CN",
+      "type": "sealed",
+      "title": "Pokémon Terastal Festival 太晶盛聚 Display csv9.5C Chinesisch Simplified Neu OVP",
+      "price": 60,
+      "quantity": 1,
+      "specifics": {
+        "Spiel": "Pokémon TCG",
+        "Edition": "Terastal Festival (太晶盛聚)",
+        "Hersteller": "The Pokémon Company",
+        "Sprache": "Chinesisch",
+        "Produktart": "Booster-Display",
+        "Herstellungsjahr": "2026"
+      },
+      "intro": "Verkauft wird ein originalverschweißtes Display Terastal Festival (太晶盛聚, csv9.5C) in vereinfachtem Chinesisch.",
+      "bullets": [
+        "Zustand: neu, originalverschweißt (OVP)",
+        "Sprache: vereinfachtes Chinesisch (Festland-China-Version)",
+        "Laut Verpackung 10 Karten pro Booster",
+        "Set rund um Evoli und seine Entwicklungen"
+      ],
+      "images": [
+        "ebay-agent/done/0040-terastal-festival-cn/1.jpg"
+      ]
+    }
+  ]
+}

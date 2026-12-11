@@ -1,0 +1,65 @@
+{
+  "mode": "live",
+  "listings": [
+    {
+      "sku": "PKM-30TH-MEWTU-EX-SAR-128-CN-2",
+      "type": "single",
+      "title": "Pokémon Mewtu ex SAR 128/103 30th Celebration Chinesisch Simplified Near Mint",
+      "price": 15,
+      "quantity": 1,
+      "condition": "NM",
+      "specifics": {
+        "Spiel": "Pokémon TCG",
+        "Edition": "30th Celebration",
+        "Hersteller": "The Pokémon Company",
+        "Sprache": "Chinesisch",
+        "Kartenname": "Mewtu ex",
+        "Kartennummer": "128/103",
+        "Seltenheit": "Special Art Rare (SAR)",
+        "Charakter": "Mewtu",
+        "Illustrator": "Yano Keiji",
+        "Herstellungsjahr": "2026"
+      },
+      "intro": "Verkauft wird die Karte Mewtu ex (超梦ex) als Special Art Rare 128/103 aus dem Set 30th Celebration in vereinfachtem Chinesisch.",
+      "bullets": [
+        "Zustand: Near Mint, direkt aus dem Booster",
+        "Sprache: vereinfachtes Chinesisch (Festland-China-Version)",
+        "Illustration: Yano Keiji",
+        "Versand geschützt in Sleeve und Toploader per Einschreiben"
+      ],
+      "images": [
+        "ebay-agent/done/0014-mewtu-ex-sar-cn/1.jpg"
+      ]
+    },
+    {
+      "sku": "PKM-30TH-RAYQUAZA-EX-154-CN-2",
+      "title": "Pokémon Rayquaza EX 154/103 Secret 30th Celebration Chinesisch Near Mint",
+      "price": 10,
+      "specifics": {
+        "Spiel": "Pokémon TCG",
+        "Edition": "30th Celebration",
+        "Hersteller": "The Pokémon Company",
+        "Sprache": "Chinesisch",
+        "Herstellungsjahr": "2026",
+        "Kartenname": "Rayquaza EX",
+        "Kartennummer": "154/103",
+        "Seltenheit": "Secret Rare",
+        "Charakter": "Rayquaza",
+        "Illustrator": "Eske Yoshinob"
+      },
+      "intro": "Verkauft wird die Karte Rayquaza EX (烈空坐EX), Secret-Nummer 154/103, aus dem Set 30th Celebration in vereinfachtem Chinesisch.",
+      "bullets": [
+        "Zustand: Near Mint",
+        "Goldener Glitzer-Rahmen mit goldener Pikachu-Prägung, wie auf dem Foto zu sehen",
+        "Sprache: vereinfachtes Chinesisch (Festland-China-Version)",
+        "Versand geschützt in Sleeve und Toploader per Einschreiben"
+      ],
+      "images": [
+        "ebay-agent/done/0017-30th-cn-singles/rayquaza.jpg"
+      ],
+      "type": "single",
+      "quantity": 1,
+      "condition": "NM"
+    }
+  ]
+}

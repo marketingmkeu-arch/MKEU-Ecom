@@ -1,0 +1,142 @@
+{
+  "batch": "0057-vorlagen-gempack-riftbound",
+  "mode": "item_lookup",
+  "time": "2026-12-11T09:44:06+00:00",
+  "items": {
+    "366819133667": {
+      "titel": "Pokémon CBB7C Gem Pack Vol. 7 Display - Chinese OVP Sealed",
+      "kategorie_id": "261035",
+      "kategorie": "Sammeln & Seltenes:Trading Cards:Non-Sport Trading Cards:OVP Trading Card Displays",
+      "zustand_id": "1000",
+      "status": "Completed",
+      "verkauft": "1",
+      "menge": "1",
+      "preis": "44.9",
+      "zustand": "Neu/Fabrikversiegelt",
+      "bilder": [
+        "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/fV4AAeSwMAFq8poV/$_1.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/ftwAAeSweCBq8poV/$_1.JPG?set_id=8800005007"
+      ],
+      "beschreibung": "",
+      "merkmale": {
+        "Card Size": [
+          "Standard"
+        ],
+        "Produktart": [
+          "Non-Sport Trading Card"
+        ],
+        "Set": [
+          "Gem Pack Vol. 7"
+        ],
+        "Configuration": [
+          "Box"
+        ],
+        "Character": [
+          "Pikachu"
+        ],
+        "Altersempfehlung": [
+          "6+"
+        ],
+        "Number of Cards": [
+          "72"
+        ],
+        "Number of Boxes": [
+          "1"
+        ],
+        "Material": [
+          "Paper"
+        ],
+        "Age Level": [
+          "6+"
+        ],
+        "Sprache": [
+          "Chinesisch"
+        ],
+        "Franchise": [
+          "Pokémon"
+        ],
+        "Edition": [
+          "Standard"
+        ],
+        "Charakter": [
+          "Box"
+        ],
+        "Anzahl der Displays": [
+          "1"
+        ],
+        "Hersteller": [
+          "Nintendo"
+        ],
+        "Game": [
+          "Pokémon TCG"
+        ],
+        "Konfiguration": [
+          "Display"
+        ],
+        "Language": [
+          "Chinese"
+        ],
+        "Manufacturer": [
+          "Nintendo"
+        ],
+        "Genre": [
+          "Abenteuer"
+        ],
+        "Country of Origin": [
+          "China"
+        ]
+      }
+    },
+    "366819137923": {
+      "titel": "Riftbound League of Legends TCG Secret Garden Bundle Set Englisch Sealed",
+      "kategorie_id": "261044",
+      "kategorie": "Sammeln & Seltenes:Sammelkartenspiele/TCGs:TCG OVP Displays",
+      "zustand_id": "1000",
+      "status": "Completed",
+      "verkauft": "1",
+      "menge": "1",
+      "preis": "160.0",
+      "zustand": "Neu/Fabrikversiegelt",
+      "bilder": [
+        "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/ldsAAeSwyttq~YS5/$_1.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/mjYAAeSwFjFq~YS5/$_1.JPG?set_id=8800005007"
+      ],
+      "beschreibung": "",
+      "merkmale": {
+        "Charakter": [
+          "Box"
+        ],
+        "Anzahl der Displays": [
+          "1"
+        ],
+        "Kartengröße": [
+          "Standard"
+        ],
+        "Mit Autogramm": [
+          "Nein"
+        ],
+        "Konfiguration": [
+          "Display"
+        ],
+        "Besonderheiten": [
+          "Booster"
+        ],
+        "Spiel": [
+          "riftbound"
+        ],
+        "Sprache": [
+          "Englisch"
+        ],
+        "Edition": [
+          "Legends"
+        ],
+        "Herstellungsjahr": [
+          "2026"
+        ],
+        "Vintage": [
+          "Nein"
+        ]
+      }
+    }
+  }
+}

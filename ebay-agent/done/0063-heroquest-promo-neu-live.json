@@ -1,0 +1,30 @@
+{
+  "mode": "live",
+  "listings": [
+    {
+      "sku": "HQ-FIRST-LIGHT-PROMO-2",
+      "type": "sealed",
+      "category": "166566",
+      "title": "HeroQuest First Light Promo Box Hasbro Avalon Hill Neu OVP",
+      "price": 39.9,
+      "quantity": 1,
+      "specifics": {
+        "Marke": "Hasbro",
+        "Hersteller": "Avalon Hill",
+        "Spielname": "HeroQuest",
+        "Produktart": "Promo-Box",
+        "Spieleranzahl": "Ab 2",
+        "Spiel des Jahres": "Nein"
+      },
+      "intro": "Verkauft wird eine HeroQuest First Light Promo-Box von Hasbro / Avalon Hill.",
+      "bullets": [
+        "Zustand: neu, originalverpackt",
+        "Promo-Box zur HeroQuest-Edition First Light",
+        "Ideal als Ergänzung für HeroQuest-Sammler und -Spieler"
+      ],
+      "images": [
+        "ebay-agent/done/0062-heroquest-promo-neu/1.jpg"
+      ]
+    }
+  ]
+}

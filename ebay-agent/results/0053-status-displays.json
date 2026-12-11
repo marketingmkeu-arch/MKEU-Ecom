@@ -1,0 +1,69 @@
+{
+  "batch": "0053-status-displays",
+  "mode": "item_lookup",
+  "time": "2026-12-08T17:58:55+00:00",
+  "items": {
+    "366840773285": {
+      "titel": "Pokémon 30th Celebration Booster Display Box Chinesisch Simplified Neu OVP",
+      "kategorie_id": "261044",
+      "kategorie": "Sammeln & Seltenes:Sammelkartenspiele/TCGs:TCG OVP Displays",
+      "zustand_id": "1000",
+      "status": "Active",
+      "verkauft": "0",
+      "menge": "6",
+      "preis": "80.0",
+      "zustand": "Neu/Fabrikversiegelt",
+      "merkmale": {
+        "Spiel": [
+          "Pokémon TCG"
+        ],
+        "Edition": [
+          "30th Celebration"
+        ],
+        "Hersteller": [
+          "The Pokémon Company"
+        ],
+        "Sprache": [
+          "Chinesisch"
+        ],
+        "Produktart": [
+          "Booster-Display"
+        ],
+        "Herstellungsjahr": [
+          "2026"
+        ]
+      }
+    },
+    "366865285089": {
+      "titel": "Pokémon 30th Celebration Booster Display Box Chinesisch Simplified Neu OVP",
+      "kategorie_id": "261044",
+      "kategorie": "Sammeln & Seltenes:Sammelkartenspiele/TCGs:TCG OVP Displays",
+      "zustand_id": "1000",
+      "status": "Completed",
+      "verkauft": "1",
+      "menge": "1",
+      "preis": "70.0",
+      "zustand": "Neu/Fabrikversiegelt",
+      "merkmale": {
+        "Spiel": [
+          "Pokémon TCG"
+        ],
+        "Edition": [
+          "30th Celebration"
+        ],
+        "Hersteller": [
+          "The Pokémon Company"
+        ],
+        "Sprache": [
+          "Chinesisch"
+        ],
+        "Produktart": [
+          "Booster-Display"
+        ],
+        "Herstellungsjahr": [
+          "2026"
+        ]
+      }
+    }
+  }
+}

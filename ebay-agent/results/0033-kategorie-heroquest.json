@@ -1,0 +1,8 @@
+{
+  "batch": "0033-kategorie-heroquest",
+  "mode": "categories",
+  "time": "2026-11-29T15:37:42+00:00",
+  "categories": {
+    "fehler": "App-Token: HTTP 401 {\"error\":\"unauthorized_client\",\"error_description\":\"client is not authorized to use this authorization grant type\"}"
+  }
+}

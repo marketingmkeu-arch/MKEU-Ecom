@@ -1,0 +1,61 @@
+{
+  "batch": "0043-relist-mewtu-rayquaza-live",
+  "mode": "live",
+  "time": "2026-12-01T13:21:41+00:00",
+  "listings": [
+    {
+      "sku": "PKM-30TH-MEWTU-EX-SAR-128-CN-2",
+      "title": "Pokémon Mewtu ex SAR 128/103 30th Celebration Chinesisch Simplified Near Mint",
+      "price": 15,
+      "pictures": [
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/2d39dcc6c16efb7b15445d8cc96761338a7e8a83/ebay-agent/done/0014-mewtu-ex-sar-cn/1.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        }
+      ],
+      "ack": "Warning",
+      "errors": [
+        {
+          "severity": "Warning",
+          "code": "21920376",
+          "message": "Verkaufsprovision erlassen."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920377",
+          "message": "Internationale Gebühren fallen ggf. an."
+        }
+      ],
+      "fees": {},
+      "item_id": "366851813077",
+      "url": "https://www.ebay.de/itm/366851813077"
+    },
+    {
+      "sku": "PKM-30TH-RAYQUAZA-EX-154-CN-2",
+      "title": "Pokémon Rayquaza EX 154/103 Secret 30th Celebration Chinesisch Near Mint",
+      "price": 10,
+      "pictures": [
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/2d39dcc6c16efb7b15445d8cc96761338a7e8a83/ebay-agent/done/0017-30th-cn-singles/rayquaza.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        }
+      ],
+      "ack": "Warning",
+      "errors": [
+        {
+          "severity": "Warning",
+          "code": "21920376",
+          "message": "Verkaufsprovision erlassen."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920377",
+          "message": "Internationale Gebühren fallen ggf. an."
+        }
+      ],
+      "fees": {},
+      "item_id": "366851813142",
+      "url": "https://www.ebay.de/itm/366851813142"
+    }
+  ]
+}

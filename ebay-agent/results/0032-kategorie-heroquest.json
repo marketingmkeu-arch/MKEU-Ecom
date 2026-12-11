@@ -1,0 +1,8 @@
+{
+  "batch": "0032-kategorie-heroquest",
+  "mode": "categories",
+  "time": "2026-11-29T15:37:16+00:00",
+  "categories": {
+    "fehler": "401 Client Error: Unauthorized for url: https://api.ebay.com/identity/v1/oauth2/token"
+  }
+}

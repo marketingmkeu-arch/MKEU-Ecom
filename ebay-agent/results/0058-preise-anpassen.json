@@ -1,0 +1,82 @@
+{
+  "batch": "0058-preise-anpassen",
+  "mode": "revise",
+  "time": "2026-12-11T09:44:08+00:00",
+  "revisions": [
+    {
+      "item_id": "366865284942",
+      "aenderung": [
+        "price"
+      ],
+      "ack": "Warning",
+      "errors": [
+        {
+          "severity": "Warning",
+          "code": "21920376",
+          "message": "Verkaufsprovision erlassen."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920377",
+          "message": "Internationale Gebühren fallen ggf. an."
+        }
+      ],
+      "url": "https://www.ebay.de/itm/366865284942"
+    },
+    {
+      "item_id": "366834570835",
+      "aenderung": [
+        "price"
+      ],
+      "ack": "Warning",
+      "errors": [
+        {
+          "severity": "Warning",
+          "code": "21920376",
+          "message": "Verkaufsprovision erlassen."
+        }
+      ],
+      "url": "https://www.ebay.de/itm/366834570835"
+    },
+    {
+      "item_id": "366868591209",
+      "aenderung": [
+        "price"
+      ],
+      "ack": "Warning",
+      "errors": [
+        {
+          "severity": "Warning",
+          "code": "21920376",
+          "message": "Verkaufsprovision erlassen."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920377",
+          "message": "Internationale Gebühren fallen ggf. an."
+        }
+      ],
+      "url": "https://www.ebay.de/itm/366868591209"
+    },
+    {
+      "item_id": "366712873679",
+      "aenderung": [
+        "price"
+      ],
+      "ack": "Warning",
+      "errors": [
+        {
+          "severity": "Warning",
+          "code": "21920376",
+          "message": "Verkaufsprovision erlassen."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920377",
+          "message": "Internationale Gebühren fallen ggf. an."
+        }
+      ],
+      "url": "https://www.ebay.de/itm/366712873679"
+    }
+  ]
+}
