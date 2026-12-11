@@ -490,7 +490,47 @@ def run_listing(L, mode):
     return res
 
 
+def run_watch():
+    """Gruppen aus gruppen.json: Inserate derselben Ware. Ist der Bestand verkauft, werden die übrigen beendet."""
+    gfile = ROOT / "gruppen.json"
+    if not gfile.exists():
+        return
+    groups = json.loads(gfile.read_text(encoding="utf-8"))
+    log_file = ROOT / "ueberwachung.json"
+    log = json.loads(log_file.read_text(encoding="utf-8")) if log_file.exists() else []
+    changed = False
+    for g in groups:
+        if g.get("erledigt"):
+            continue
+        state = {}
+        for iid in g["item_ids"]:
+            root, ack, errors = call("GetItem", f"<ItemID>{x(iid)}</ItemID>")
+            it = root.find("e:Item", NS)
+            if it is None:
+                continue
+            state[iid] = {"status": it.findtext("e:SellingStatus/e:ListingStatus", "", NS),
+                          "verkauft": int(it.findtext("e:SellingStatus/e:QuantitySold", "0", NS) or 0)}
+        sold = sum(v["verkauft"] for v in state.values())
+        print(f"Gruppe {g['name']}: {sold}/{g['bestand']} verkauft, {state}")
+        if sold >= g["bestand"]:
+            ended = []
+            for iid, v in state.items():
+                if v["status"] == "Active":
+                    r = run_end([iid])[iid]
+                    ended.append({"item_id": iid, "ack": r["ack"],
+                                  "fehler": [e["message"] for e in r["errors"] if e["severity"] == "Error"]})
+            log.append({"zeit": datetime.now(timezone.utc).isoformat(timespec="seconds"), "gruppe": g["name"],
+                        "verkauft": sold, "beendet": ended})
+            g["erledigt"] = True
+            changed = True
+    if changed:
+        gfile.write_text(json.dumps(groups, ensure_ascii=False, indent=2), encoding="utf-8")
+        log_file.write_text(json.dumps(log, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
 def main():
+    if len(sys.argv) > 1 and sys.argv[1] == "watch":
+        return run_watch()
     batches = sorted(QUEUE.glob("*.json"))
     if not batches:
         print("Keine Batches in der Warteschlange.")

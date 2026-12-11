@@ -71,6 +71,8 @@ Antworte auf Deutsch, kurz und ohne Fachjargon.
 - Fotos gehen als öffentlicher GitHub-Link an eBay (das Repo ist öffentlich). eBays Media API verweigert dem Token den Zugriff, das ist normal.
 - Bestehendes Inserat ändern (Fotos, Preis, Menge, Titel): Batch `{ "mode": "revise", "revisions": [{"item_id": "…", "price": 12}] }`. Item-IDs stehen in `ebay-agent/inserate.csv`.
 - Eigene Inserate (aktiv, verkauft, unverkauft der letzten 60 Tage): `{ "mode": "my_listings" }`. Vor jedem Neu-Einstellen prüfen, ob dasselbe Produkt schon aktiv ist, und Doppelangebote ansprechen.
+- **Überwachung (täglich 07:17 Uhr)**: `ebay-agent/gruppen.json` listet Inserate derselben Ware mit `bestand`. Ist so viel verkauft,
+  beendet die Action die übrigen aktiven Inserate der Gruppe und schreibt `ebay-agent/ueberwachung.json`. Neue Doppelangebote dort eintragen.
 - Inserat beenden (nur wenn der Nutzer es ausdrücklich will): `{ "mode": "end", "item_ids": ["…"] }`.
 - Neu einstellen nach Vorlage: `item_lookup` auf das alte Inserat liefert `bilder` (eBay-URLs, direkt in `images` nutzbar), Kategorie und Merkmale.
   Kategorie 261035 (z. B. Gem Pack Display) verlangt das Merkmal `Franchise`.
