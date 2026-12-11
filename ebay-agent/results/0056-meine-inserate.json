@@ -1,0 +1,480 @@
+{
+  "batch": "0056-meine-inserate",
+  "mode": "my_listings",
+  "time": "2026-12-11T09:43:31+00:00",
+  "listings_overview": {
+    "ActiveList": {
+      "ack": "Success",
+      "fehler": [],
+      "items": [
+        {
+          "item_id": "364951183721",
+          "titel": "YuGiOhxHello Kitty Sanrio McDonalds Collab Slifer Sky Dragon &Dark Magician Girl",
+          "preis": "5.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366757086273",
+          "titel": "MTG Benjamin Sisko, Besieged P 0007 Promo Card Star Trek Day(60th) Exclusive",
+          "preis": "45.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366834570835",
+          "titel": "Pokemon - 30th Anniversary Celebration Display Box (20 Booster) - Chinese 30thC",
+          "preis": "85.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366837003308",
+          "titel": "Pokémon TCG Mew EX FUR 135/103 Chinesisch 30th Anniversary Edition Pokemon Karte",
+          "preis": "19.9",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366762340456",
+          "titel": "MTG Benjamin Sisko, Besieged P 0007 Promo Card Star Trek Day(60th) Exclusive",
+          "preis": "10.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366841989101",
+          "titel": "Pokémon Mew ex FUR 135/103 30th Celebration Chinesisch Simplified Near Mint",
+          "preis": "19.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366842988275",
+          "titel": "Pokémon Solgaleo GX 158/103 Secret 30th Celebration Chinesisch Near Mint",
+          "preis": "5.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366844861382",
+          "titel": "Pokémon Karten Konvolut 300 Stück Sammlung Chinesisch Deutsch mit ex Holo Rare",
+          "preis": "15.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366847638211",
+          "titel": "HeroQuest First Light Promo Box Hasbro Avalon Hill Neu OVP",
+          "preis": "39.99",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "364980303642",
+          "titel": "National 2023 WCQ Protectcode Talker Spielmatte/Playmat OVP/Sealed NEU",
+          "preis": "9.99",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366851813077",
+          "titel": "Pokémon Mewtu ex SAR 128/103 30th Celebration Chinesisch Simplified Near Mint",
+          "preis": "15.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366854297013",
+          "titel": "MTG Secret Lair Commander Deck Odds and Ends Yennett Rainbow Foil Englisch OVP",
+          "preis": "200.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366859690311",
+          "titel": "Cyberpunk TCG Rebecca Having a Moment Legend Promo 005 Foil versiegelt OVP",
+          "preis": "180.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366712873679",
+          "titel": "Destined Rivals ETB | Original | English | Pokemon",
+          "preis": "160.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366865284942",
+          "titel": "Pokémon Terastal Festival 太晶盛聚 Display csv9.5C Chinesisch Simplified Neu OVP",
+          "preis": "60.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366868591209",
+          "titel": "Pokémon 30th Celebration Booster Display Box Chinesisch Simplified Neu OVP",
+          "preis": "75.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        }
+      ]
+    },
+    "SoldList": {
+      "ack": "Success",
+      "fehler": [],
+      "items": [
+        {
+          "item_id": "366865285089",
+          "titel": "Pokémon 30th Celebration Booster Display Box Chinesisch Simplified Neu OVP",
+          "preis": "70.0",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366851812369",
+          "titel": "Pokémon Terastal Festival 太晶盛聚 Display csv9.5C Chinesisch Simplified Neu OVP",
+          "preis": "60.0",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366851813142",
+          "titel": "Pokémon Rayquaza EX 154/103 Secret 30th Celebration Chinesisch Near Mint",
+          "preis": "10.0",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366851806942",
+          "titel": "Cyberpunk TCG Rebecca Having a Moment Legend Promo 005 Foil versiegelt OVP",
+          "preis": "180.0",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366841989418",
+          "titel": "Pokémon Pikachu 136/103 Secret Classic 30th Celebration Chinesisch Near Mint",
+          "preis": "15.0",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366844580236",
+          "titel": "Cyberpunk TCG Rebecca Having a Moment Legend Promo 005 Foil versiegelt OVP",
+          "preis": "140.0",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366842472714",
+          "titel": "Cyberpunk TCG Rebecca Having a Moment Legend Promo 005 Foil versiegelt OVP",
+          "preis": "140.0",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366819137923",
+          "titel": "Riftbound League of Legends TCG Secret Garden Bundle Set Englisch Sealed",
+          "preis": "160.0",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366830307443",
+          "titel": "Pokemon - 30th Anniversary Celebration Display Box (20 Booster) - Chinese 30thC",
+          "preis": "85.0",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366819133667",
+          "titel": "Pokémon CBB7C Gem Pack Vol. 7 Display - Chinese OVP Sealed",
+          "preis": "44.9",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366801127269",
+          "titel": "Pokemon - 30th Anniversary Celebration Display Box (20 Booster) - Chinese 30thC",
+          "preis": "89.9",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366797052461",
+          "titel": "Pokemon - 30th Anniversary Celebration Display Box (20 Booster) - Chinese 30thC",
+          "preis": "89.9",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366797031943",
+          "titel": "Pokemon - 30th Anniversary Celebration Display Box (20 Booster) - Chinese 30thC",
+          "preis": "85.0",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366794695413",
+          "titel": "Pokemon - 30th Anniversary Celebration Display Box (20 Booster) - Chinese 30thC",
+          "preis": "89.9",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366792922265",
+          "titel": "Pokemon - 30th Anniversary Celebration Display Box (20 Booster) - Chinese 30thC",
+          "preis": "89.9",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366791406208",
+          "titel": "Pokemon - 30th Anniversary Celebration Display Box (20 Booster) - Chinese 30thC",
+          "preis": "89.9",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366766327396",
+          "titel": "Cyberpunk TCG Welcome To Night City 36 Booster + Rebecca Promo PRM001 Sealed",
+          "preis": "500.0",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366763735588",
+          "titel": "4 x Chakra Promo Naruto Bandai TCG EN",
+          "preis": "310.0",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366760071929",
+          "titel": "Cyberpunk Welcome To Night City 36 Booster",
+          "preis": "280.0",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366760974176",
+          "titel": "Cyberpunk TCG Welcome To Night City 36 Booster + Rebecca Promo PRM001 Sealed",
+          "preis": "400.0",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366757051797",
+          "titel": "4 x Chakra Promo Naruto Bandai TCG EN",
+          "preis": "310.0",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366757031469",
+          "titel": "Cyberpunk Welcome To Night City - 36 Booster + 2 Beta Starter Decks",
+          "preis": "320.0",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366754709064",
+          "titel": "Cyberpunk Welcome To Night City Display 36 Booster",
+          "preis": "250.0",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366752326758",
+          "titel": "Naruto Chakra Promo",
+          "preis": "110.0",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366725353485",
+          "titel": "Yugioh Sammelauflösung Über 500 Karten | Glitzernd",
+          "preis": "10.0",
+          "menge": "1",
+          "verfuegbar": ""
+        },
+        {
+          "item_id": "366725340081",
+          "titel": "~350 Riftbound TCG Vendetta Bulk Sammlung | Inkl. Bonus | Viel glitzernde Karten",
+          "preis": "15.0",
+          "menge": "1",
+          "verfuegbar": ""
+        }
+      ]
+    },
+    "UnsoldList": {
+      "ack": "Success",
+      "fehler": [],
+      "items": [
+        {
+          "item_id": "366837423940",
+          "titel": "Riftbound League of Legends TCG Secret Garden Bundle Set Englisch Sealed",
+          "preis": "160.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366840773285",
+          "titel": "Pokémon 30th Celebration Booster Display Box Chinesisch Simplified Neu OVP",
+          "preis": "80.0",
+          "menge": "6",
+          "verfuegbar": "6"
+        },
+        {
+          "item_id": "366762787406",
+          "titel": "Magic The Gathering Reality Fracture Secret Lair Bundle Bundle Foil Edt PREORDER",
+          "preis": "319.9",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366821475257",
+          "titel": "Pokémon TCG S-Chinese CSV9.5C Terastal Gathering Display OVP Sealed",
+          "preis": "70.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366841826677",
+          "titel": "Pokémon Mewtu ex SAR 128/103 30th Celebration Chinesisch Simplified Near Mint",
+          "preis": "15.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366841989160",
+          "titel": "Pokémon Rayquaza EX 154/103 Secret 30th Celebration Chinesisch Near Mint",
+          "preis": "15.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366842988189",
+          "titel": "Pokémon Solgaleo GX 158/103 Secret 30th Celebration Chinesisch Near Mint",
+          "preis": "5.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366766152202",
+          "titel": "30 Jahre Pokemon TTB + Poster Kollektion + Gratis Pokemonbeutel",
+          "preis": "160.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366804040732",
+          "titel": "Pokemon - 30th Anniversary Celebration Display Box (20 Booster) - Chinese 30thC",
+          "preis": "89.9",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366768981984",
+          "titel": "Riftbound TCG Secret Garden Box Sealed, English Edition",
+          "preis": "230.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366798190421",
+          "titel": "Pre Order! Pokémon CBB7C Gem Pack Vol. 7 Display - Chinese OVP Sealed",
+          "preis": "44.9",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366790212701",
+          "titel": "2 X Pokémon CBB7C Gem Pack Vol. 7 Display - Chinese OVP Sealed",
+          "preis": "95.9",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366760343675",
+          "titel": "Riftbound League of Legends Kartenspiel Secret Garden Bundle ENGLISCH VERSIEGELT",
+          "preis": "290.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366760932081",
+          "titel": "NARUTO TCG Card Game Chakra CP-001 Promo Card 2026 Bandai",
+          "preis": "90.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366762121516",
+          "titel": "5 Naruto Card Game - Promo CP -001 - Ready For Play",
+          "preis": "450.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366752631308",
+          "titel": "MTG Benjamin Sisko, Besieged P 0007 Promo Card Star Trek Day(60th) Exclusive",
+          "preis": "10.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366752042450",
+          "titel": "Bandai Namco Naruto Card Game Chakra Card CP-001 Promo Card",
+          "preis": "120.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366757060240",
+          "titel": "Pokemon 30 Jahre Jubiläum Quajutsu Set",
+          "preis": "80.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366757046794",
+          "titel": "Naruto Bandai Chakra Promo Card",
+          "preis": "85.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366711975793",
+          "titel": "MTG Secret Lair Odds and Ends Commander Deck / SEALED DECK | Vorbestellung |",
+          "preis": "200.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366731433576",
+          "titel": "Magic The Gathering: Secret Lair Odds & Ends | English | Original",
+          "preis": "205.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366755428661",
+          "titel": "Welcome to Night City - Beta Display Welcome to Night City - Beta Booster Box -",
+          "preis": "249.9",
+          "menge": "1",
+          "verfuegbar": "1"
+        },
+        {
+          "item_id": "366753213856",
+          "titel": "Rebecca Having a Moment - Sealed - 2026 Cyberpunk TCG PRM01 - SET1 PROMOS #005",
+          "preis": "150.0",
+          "menge": "1",
+          "verfuegbar": "1"
+        }
+      ]
+    }
+  }
+}
