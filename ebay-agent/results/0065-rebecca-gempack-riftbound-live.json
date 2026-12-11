@@ -1,0 +1,96 @@
+{
+  "batch": "0065-rebecca-gempack-riftbound-live",
+  "mode": "live",
+  "time": "2026-12-11T09:46:49+00:00",
+  "listings": [
+    {
+      "sku": "CP-REBECCA-HAM-LEGEND-005-5",
+      "title": "Cyberpunk TCG Rebecca Having a Moment Legend Promo 005 Foil versiegelt OVP",
+      "price": 170,
+      "pictures": [
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/3a52be606f3bd6644867d7dbd12cb9cc378cdd83/ebay-agent/done/0019-cp-rebecca-promo/1.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        }
+      ],
+      "ack": "Warning",
+      "errors": [
+        {
+          "severity": "Warning",
+          "code": "21920376",
+          "message": "Verkaufsprovision erlassen."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920377",
+          "message": "Internationale Gebühren fallen ggf. an."
+        }
+      ],
+      "fees": {},
+      "item_id": "366874534884",
+      "url": "https://www.ebay.de/itm/366874534884"
+    },
+    {
+      "sku": "PKM-CBB7C-GEM-PACK-7-DISPLAY",
+      "title": "Pokémon CBB7C Gem Pack Vol. 7 Display - Chinese OVP Sealed",
+      "price": 38,
+      "pictures": [
+        {
+          "url": "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/fV4AAeSwMAFq8poV/$_1.JPG?set_id=8800005007",
+          "weg": "bestehendes eBay-Bild"
+        },
+        {
+          "url": "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/ftwAAeSweCBq8poV/$_1.JPG?set_id=8800005007",
+          "weg": "bestehendes eBay-Bild"
+        }
+      ],
+      "ack": "Warning",
+      "errors": [
+        {
+          "severity": "Warning",
+          "code": "21920376",
+          "message": "Verkaufsprovision erlassen."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920377",
+          "message": "Internationale Gebühren fallen ggf. an."
+        }
+      ],
+      "fees": {},
+      "item_id": "366874534968",
+      "url": "https://www.ebay.de/itm/366874534968"
+    },
+    {
+      "sku": "RB-SECRET-GARDEN-BUNDLE-EN",
+      "title": "Riftbound League of Legends TCG Secret Garden Bundle Set Englisch Sealed",
+      "price": 150,
+      "pictures": [
+        {
+          "url": "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/ldsAAeSwyttq~YS5/$_1.JPG?set_id=8800005007",
+          "weg": "bestehendes eBay-Bild"
+        },
+        {
+          "url": "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/mjYAAeSwFjFq~YS5/$_1.JPG?set_id=8800005007",
+          "weg": "bestehendes eBay-Bild"
+        }
+      ],
+      "ack": "Warning",
+      "errors": [
+        {
+          "severity": "Warning",
+          "code": "21920376",
+          "message": "Verkaufsprovision erlassen."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920377",
+          "message": "Internationale Gebühren fallen ggf. an."
+        }
+      ],
+      "fees": {},
+      "item_id": "366874535031",
+      "url": "https://www.ebay.de/itm/366874535031"
+    }
+  ]
+}
