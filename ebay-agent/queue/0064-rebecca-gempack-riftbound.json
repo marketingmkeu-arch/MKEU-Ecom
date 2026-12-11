@@ -1,0 +1,94 @@
+{
+  "mode": "verify",
+  "listings": [
+    {
+      "sku": "CP-REBECCA-HAM-LEGEND-005-5",
+      "type": "single",
+      "title": "Cyberpunk TCG Rebecca Having a Moment Legend Promo 005 Foil versiegelt OVP",
+      "price": 170,
+      "quantity": 1,
+      "condition": "NM",
+      "specifics": {
+        "Spiel": "Cyberpunk TCG",
+        "Edition": "Promo",
+        "Hersteller": "CD PROJEKT",
+        "Sprache": "Englisch",
+        "Kartenname": "Rebecca - Having a Moment",
+        "Kartennummer": "005",
+        "Seltenheit": "Legend",
+        "Charakter": "Rebecca",
+        "Herstellungsjahr": "2026",
+        "Besonderheiten": "Foil, Promo"
+      },
+      "intro": "Verkauft wird die Promokarte Rebecca – Having a Moment (Legend, Nr. 005) aus dem Cyberpunk Trading Card Game, noch versiegelt in der Original-Promohülle.",
+      "bullets": [
+        "Zustand: neu, ungeöffnet in der Original-Promohülle",
+        "Seltenheit: Legend, Foil",
+        "Sprache: Englisch",
+        "Versand geschützt in Toploader per Einschreiben"
+      ],
+      "images": [
+        "ebay-agent/done/0019-cp-rebecca-promo/1.jpg"
+      ]
+    },
+    {
+      "sku": "PKM-CBB7C-GEM-PACK-7-DISPLAY",
+      "type": "sealed",
+      "category": "261035",
+      "title": "Pokémon CBB7C Gem Pack Vol. 7 Display - Chinese OVP Sealed",
+      "price": 38,
+      "quantity": 1,
+      "specifics": {
+        "Spiel": "Pokémon TCG",
+        "Set": "Gem Pack Vol. 7",
+        "Edition": "Gem Pack Vol. 7",
+        "Hersteller": "The Pokémon Company",
+        "Sprache": "Chinesisch",
+        "Konfiguration": "Display",
+        "Anzahl der Displays": "1",
+        "Produktart": "Booster-Display",
+        "Franchise": "Pokémon",
+        "Game": "Pokémon TCG",
+        "Language": "Chinese",
+        "Number of Boxes": "1",
+        "Configuration": "Box"
+      },
+      "intro": "Verkauft wird ein originalverschweißtes Pokémon Gem Pack Vol. 7 Display (CBB7C) in vereinfachtem Chinesisch.",
+      "bullets": [
+        "Zustand: neu, originalverschweißt (OVP)",
+        "Sprache: vereinfachtes Chinesisch (Festland-China-Version)",
+        "1 Display"
+      ],
+      "images": [
+        "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/fV4AAeSwMAFq8poV/$_1.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/ftwAAeSweCBq8poV/$_1.JPG?set_id=8800005007"
+      ]
+    },
+    {
+      "sku": "RB-SECRET-GARDEN-BUNDLE-EN",
+      "type": "sealed",
+      "category": "261044",
+      "title": "Riftbound League of Legends TCG Secret Garden Bundle Set Englisch Sealed",
+      "price": 150,
+      "quantity": 1,
+      "specifics": {
+        "Spiel": "Riftbound: League of Legends TCG",
+        "Edition": "Secret Garden",
+        "Hersteller": "Riot Games",
+        "Sprache": "Englisch",
+        "Konfiguration": "Bundle",
+        "Herstellungsjahr": "2026"
+      },
+      "intro": "Verkauft wird das Riftbound: League of Legends TCG Secret Garden Bundle in englischer Sprache, originalverschweißt.",
+      "bullets": [
+        "Zustand: neu, originalverschweißt (OVP)",
+        "Sprache: Englisch",
+        "Limitiertes Secret-Garden-Bundle"
+      ],
+      "images": [
+        "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/ldsAAeSwyttq~YS5/$_1.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/mjYAAeSwFjFq~YS5/$_1.JPG?set_id=8800005007"
+      ]
+    }
+  ]
+}
