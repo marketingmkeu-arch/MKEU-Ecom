@@ -474,7 +474,7 @@ def run_revise(R):
 def run_listing(L, mode):
     res = {"sku": L.get("sku"), "title": L.get("title"), "price": L.get("price")}
     try:
-        up = [upload_picture(p) for p in L.get("images", [])]
+        up = [(p, "bestehendes eBay-Bild") if p.startswith("https://") else upload_picture(p) for p in L.get("images", [])]
         pics = [u for u, _ in up]
         res["pictures"] = [{"url": u, "weg": w} for u, w in up]
         callname = "AddFixedPriceItem" if mode == "live" else "VerifyAddFixedPriceItem"
