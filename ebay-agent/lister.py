@@ -315,6 +315,8 @@ def run_item_lookup(item_ids):
             "menge": it.findtext("e:Quantity", "", NS),
             "preis": it.findtext("e:SellingStatus/e:CurrentPrice", "", NS),
             "zustand": it.findtext("e:ConditionDisplayName", "", NS),
+            "bilder": [u.text for u in it.findall("e:PictureDetails/e:PictureURL", NS)],
+            "beschreibung": (it.findtext("e:Description", "", NS) or "")[:3000],
             "merkmale": {n.findtext("e:Name", "", NS): [v.text for v in n.findall("e:Value", NS)]
                          for n in it.findall("e:ItemSpecifics/e:NameValueList", NS)},
         }
@@ -386,6 +388,34 @@ def run_orders(date_from, date_to):
         ferr = str(e)
     return {"trading_fenster": windows, "fulfillment_fehler": ferr,
             "bestellungen": sorted({**trading, **fulfill}.values(), key=lambda o: o["datum"])}
+
+
+def run_my_listings(days=60):
+    """Eigene Inserate: aktiv, verkauft und unverkauft (letzte `days` Tage, max. 60)."""
+    lists = {}
+    for name, extra in (("ActiveList", ""), ("SoldList", f"<DurationInDays>{days}</DurationInDays>"),
+                        ("UnsoldList", f"<DurationInDays>{days}</DurationInDays>")):
+        root, ack, errors = call("GetMyeBaySelling",
+            f"<{name}><Include>true</Include>{extra}<Pagination><EntriesPerPage>200</EntriesPerPage><PageNumber>1</PageNumber></Pagination></{name}>")
+        items, seen = [], set()
+        for it in root.iter("{urn:ebay:apis:eBLBaseComponents}Item"):
+            iid = it.findtext("e:ItemID", "", NS)
+            if not iid or iid in seen:
+                continue
+            seen.add(iid)
+            items.append({"item_id": iid, "titel": it.findtext("e:Title", "", NS),
+                          "preis": it.findtext("e:SellingStatus/e:CurrentPrice", "", NS) or it.findtext("e:BuyItNowPrice", "", NS),
+                          "menge": it.findtext("e:Quantity", "", NS), "verfuegbar": it.findtext("e:QuantityAvailable", "", NS)})
+        lists[name] = {"ack": ack, "fehler": [e["message"] for e in errors if e["severity"] == "Error"], "items": items}
+    return lists
+
+
+def run_end(item_ids):
+    out = {}
+    for iid in item_ids:
+        root, ack, errors = call("EndFixedPriceItem", f"<ItemID>{x(iid)}</ItemID><EndingReason>NotAvailable</EndingReason>")
+        out[iid] = {"ack": ack, "beendet": root.findtext("e:EndTime", "", NS), "errors": errors}
+    return out
 
 
 def run_shipping_list():
@@ -474,7 +504,16 @@ def main():
         mode = data.get("mode", "verify")
         print(f"== {b.name} ({mode})")
         out = {"batch": b.stem, "mode": mode, "time": datetime.now(timezone.utc).isoformat(timespec="seconds")}
-        if mode == "orders":
+        if mode == "my_listings":
+            try:
+                out["listings_overview"] = run_my_listings(int(data.get("days", 60)))
+            except Exception as e:  # noqa: BLE001
+                out["listings_overview"] = {"fehler": str(e)}; failed = True
+            print("my_listings ok")
+        elif mode == "end":
+            out["end"] = run_end(data.get("item_ids", []))
+            print(json.dumps(out["end"], ensure_ascii=False)[:2000])
+        elif mode == "orders":
             try:
                 out["orders"] = run_orders(data.get("from", "2026-01-01"), data.get("to"))
             except Exception as e:  # noqa: BLE001
