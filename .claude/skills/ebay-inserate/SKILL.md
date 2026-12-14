@@ -92,4 +92,7 @@ Resell-Buch: https://claude.ai/artifact/T6S4sUjkYxG44iHjXWLTzF (Collection `item
    `soldDate`, `ebayOrderId`, Notiz um „eBay-Bestellung <Nr>“ ergänzen. Kein passender Einkauf: neues Dokument mit `buy` = null
    und Notiz „Einkauf nicht im Resell-Buch gefunden“. Mehrere Schreibvorgänge in einem `batch`.
 5. Bei Zweifel (welches Produkt, Bundle aus mehreren Einkäufen) nicht raten, sondern dem Nutzer die Bestellung nennen.
+   Einzelkarten aus selbst geöffneten Displays: Das Display ist im Resell-Buch als „selbst geöffnet (Verlust)“ verbucht
+   (`sell` = `payout` = 0), die Karte bekommt `buy` = 0 und einen Hinweis auf das Display. Stand 14.12.: ein 30er Display CN
+   (360 RMB, 09.11.) ist als geöffnet verbucht; Rayquaza, Mewtu, Mew, Pikachu, Solgaleo und das Konvolut stammen aus geöffneten Displays.
 6. `resell-sync.json` aktualisieren und committen. Dem Nutzer kurz melden: neue Verkäufe, Umsatz, Gewinn, offene Fragen.
