@@ -79,3 +79,17 @@ Antworte auf Deutsch, kurz und ohne Fachjargon.
 - Zugang testen: Batch `{ "mode": "check" }`. Versandarten nachschlagen: `{ "mode": "shipping" }`.
 - Die Action pusht Ergebnisse mit `[skip ci]` zurück. Vor jedem eigenen Push `git pull --no-rebase`.
 - `ebay-agent/queue/.gitkeep` muss bleiben, sonst verschwindet der Ordner.
+
+## Abgleich mit dem Resell-Buch
+
+Resell-Buch: https://claude.ai/artifact/T6S4sUjkYxG44iHjXWLTzF (Collection `items`, Zugriff über das ArtifactData-Tool).
+
+1. Bestellungen holen: `{ "mode": "orders", "from": "<abgeglichen_bis aus ebay-agent/resell-sync.json minus 3 Tage>" }`.
+2. Nur Bestellungen, die nicht storniert sind und deren Bestellnummer noch nicht in `resell-sync.json` steht.
+3. `items` lesen. Zu jedem Verkauf den **ältesten offenen** Einkauf (`sell` und `payout` leer) mit passendem Produkt nehmen
+   (Namen sind kurz, z. B. „30er Jahre Display Box Simplified Chinese“, „Terestal Gathering CN“, „Gempack V7“).
+4. Per `update` mit `if_version` setzen: `sell` = `payout` = Verkaufspreis (Privatkonto, keine Provision), `platform` = "eBay",
+   `soldDate`, `ebayOrderId`, Notiz um „eBay-Bestellung <Nr>“ ergänzen. Kein passender Einkauf: neues Dokument mit `buy` = null
+   und Notiz „Einkauf nicht im Resell-Buch gefunden“. Mehrere Schreibvorgänge in einem `batch`.
+5. Bei Zweifel (welches Produkt, Bundle aus mehreren Einkäufen) nicht raten, sondern dem Nutzer die Bestellung nennen.
+6. `resell-sync.json` aktualisieren und committen. Dem Nutzer kurz melden: neue Verkäufe, Umsatz, Gewinn, offene Fragen.
