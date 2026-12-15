@@ -1,0 +1,56 @@
+{
+  "batch": "0072-abgleich-2026-12-15",
+  "mode": "orders",
+  "time": "2026-12-15T19:45:30+00:00",
+  "orders": {
+    "trading_fenster": [
+      {
+        "von": "2026-12-12",
+        "bis": "2026-12-15",
+        "seite": 1,
+        "ack": "Success",
+        "bestellungen": 3,
+        "fehler": []
+      }
+    ],
+    "fulfillment_fehler": "HTTP 500 {\n  \"errors\": [\n    {\n      \"errorId\": 1004,\n      \"domain\": \"OAuth\",\n      \"category\": \"REQUEST\",\n      \"message\": \"Internal error\",\n      \"longMessage\": \"Error processing the access token.\"\n    }\n  ]\n}",
+    "bestellungen": [
+      {
+        "order_id": "22-15541-80882",
+        "datum": "2026-12-14",
+        "status": "Completed",
+        "artikel": "Pokemon - 30th Anniversary Celebration Display Box (20 Booster) - Chinese 30thC",
+        "menge": 1,
+        "zwischensumme": "70.0",
+        "versand": "6.19",
+        "versandart": "DE_DHLPaket",
+        "gesamt": "76.19",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "03-15579-96452",
+        "datum": "2026-12-14",
+        "status": "Completed",
+        "artikel": "Cyberpunk TCG Rebecca Having a Moment Legend Promo 005 Foil versiegelt OVP",
+        "menge": 1,
+        "zwischensumme": "163.0",
+        "versand": "20.0",
+        "versandart": "DE_DeutschePostBriefInternational",
+        "gesamt": "183.0",
+        "quelle": "trading"
+      },
+      {
+        "order_id": "04-15582-32793",
+        "datum": "2026-12-15",
+        "status": "Completed",
+        "artikel": "Riftbound League of Legends TCG Secret Garden Bundle Set Englisch Sealed",
+        "menge": 1,
+        "zwischensumme": "150.0",
+        "versand": "20.0",
+        "versandart": "DE_DHLPaketInternational",
+        "gesamt": "170.0",
+        "quelle": "trading"
+      }
+    ]
+  }
+}
