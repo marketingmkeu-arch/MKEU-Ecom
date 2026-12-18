@@ -1,0 +1,32 @@
+{
+  "batch": "0075-abgleich-2026-12-18",
+  "mode": "orders",
+  "time": "2026-12-18T19:47:33+00:00",
+  "orders": {
+    "trading_fenster": [
+      {
+        "von": "2026-12-15",
+        "bis": "2026-12-18",
+        "seite": 1,
+        "ack": "Success",
+        "bestellungen": 1,
+        "fehler": []
+      }
+    ],
+    "fulfillment_fehler": "HTTP 500 {\n  \"errors\": [\n    {\n      \"errorId\": 1004,\n      \"domain\": \"OAuth\",\n      \"category\": \"REQUEST\",\n      \"message\": \"Internal error\",\n      \"longMessage\": \"Error processing the access token.\"\n    }\n  ]\n}",
+    "bestellungen": [
+      {
+        "order_id": "04-15582-32793",
+        "datum": "2026-12-15",
+        "status": "Completed",
+        "artikel": "Riftbound League of Legends TCG Secret Garden Bundle Set Englisch Sealed",
+        "menge": 1,
+        "zwischensumme": "150.0",
+        "versand": "20.0",
+        "versandart": "DE_DHLPaketInternational",
+        "gesamt": "170.0",
+        "quelle": "trading"
+      }
+    ]
+  }
+}
