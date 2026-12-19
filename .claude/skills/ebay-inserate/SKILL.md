@@ -65,7 +65,7 @@ Antworte auf Deutsch, kurz und ohne Fachjargon.
   Trading-Aufrufe GetSuggestedCategories, GetCategories und UploadSiteHostedPictures sind abgeschaltet (HTTP 410/404).
 - **Kategorie für neue Produkttypen**: Artikelnummer eines Vergleichsangebots nehmen (vom Nutzer oder aus seinem Screenshot)
   und `{ "mode": "item_lookup", "item_ids": ["…"] }` ausführen. Das liefert Kategorie-ID, Zustand und Merkmale.
-  Bekannt: Sammelkarten einzeln 183454, Sealed TCG 261044, HeroQuest/Tabletop Fantasy 166566.
+  Bekannt: Sammelkarten einzeln 183454, Sealed TCG 261044, HeroQuest/Tabletop Fantasy 166566, Gem-Pack-Display 261035, LEGO-Minifiguren 258041 (`type` = `other`, `condition_id` z. B. 3000 = gebraucht).
   Andere Kategorie im Inserat über das Feld `category` setzen.
 
 - Fotos gehen als öffentlicher GitHub-Link an eBay (das Repo ist öffentlich). eBays Media API verweigert dem Token den Zugriff, das ist normal.
