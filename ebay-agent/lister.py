@@ -151,7 +151,7 @@ def description(L):
 
 
 def item_xml(L, picture_urls):
-    kind = "single" if L.get("type") == "single" else "sealed"
+    kind = "single" if L.get("type") in ("single", "other") else "sealed"
     ship = CFG["shipping"][L.get("ship_profile") or kind]  # z. B. Konvolut als "sealed" (Paket) versenden
     title = L["title"].strip()
     if len(title) > 80:
@@ -165,12 +165,12 @@ def item_xml(L, picture_urls):
         "<ListingDuration>GTC</ListingDuration><ListingType>FixedPriceItem</ListingType>",
         f"<Country>{CFG['country']}</Country><Currency>EUR</Currency>",
         f"<Location>{x(CFG['location'])}</Location><PostalCode>{x(CFG['postal_code'])}</PostalCode>",
-        f"<ConditionID>{CFG['condition_ids'][kind]}</ConditionID>",
+        f"<ConditionID>{L.get('condition_id') or CFG['condition_ids'][kind]}</ConditionID>",
         f"<DispatchTimeMax>{CFG['dispatch_days']}</DispatchTimeMax>",
     ]
     if L.get("sku"):
         parts.append(f"<SKU>{x(L['sku'])}</SKU>")
-    if kind == "single":
+    if L.get("type") == "single":
         cc = CFG["card_condition"].get(L.get("condition") or "NM", CFG["card_condition"]["NM"])
         parts.append(f"<ConditionDescriptors><ConditionDescriptor><Name>40001</Name><Value>{cc}</Value></ConditionDescriptor></ConditionDescriptors>")
     specs = "".join(
