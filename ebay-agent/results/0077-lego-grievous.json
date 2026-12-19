@@ -1,0 +1,35 @@
+{
+  "batch": "0077-lego-grievous",
+  "mode": "verify",
+  "time": "2026-12-19T12:54:17+00:00",
+  "listings": [
+    {
+      "sku": "LEGO-SW0134A-GRIEVOUS",
+      "title": "LEGO Star Wars Minifigur General Grievous sw0134a weiß 2007 gebraucht",
+      "price": 22,
+      "pictures": [
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/4a553eaaeba1860deb8f32ad3084498e0767402e/ebay-agent/queue/0077-lego-grievous/1.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        }
+      ],
+      "ack": "Warning",
+      "errors": [
+        {
+          "severity": "Warning",
+          "code": "21920376",
+          "message": "Verkaufsprovision erlassen."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920377",
+          "message": "Internationale Gebühren fallen ggf. an."
+        }
+      ],
+      "fees": {
+        "InsertionFee": 0.5,
+        "ListingFee": 0.5
+      }
+    }
+  ]
+}
