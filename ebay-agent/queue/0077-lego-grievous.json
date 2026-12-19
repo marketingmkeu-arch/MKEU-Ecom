@@ -1,0 +1,33 @@
+{
+  "mode": "verify",
+  "listings": [
+    {
+      "sku": "LEGO-SW0134A-GRIEVOUS",
+      "type": "other",
+      "condition_id": "3000",
+      "category": "258041",
+      "title": "LEGO Star Wars Minifigur General Grievous sw0134a weiß 2007 gebraucht",
+      "price": 22,
+      "quantity": 1,
+      "specifics": {
+        "Marke": "LEGO",
+        "Thema": "Star Wars",
+        "Produktart": "Minifigur",
+        "Charakter": "General Grievous",
+        "Herstellernummer": "sw0134a",
+        "Herstellungsjahr": "2007",
+        "Franchise": "Star Wars"
+      },
+      "intro": "Verkauft wird die LEGO Star Wars Minifigur General Grievous (sw0134a) in der weißen Version von 2007.",
+      "bullets": [
+        "Zustand: gebraucht",
+        "Minifigur-Nummer sw0134a",
+        "Das Bild ist ein Beispielbild der Figur. Echte Fotos schicke ich gern auf Anfrage.",
+        "Versand gut geschützt per Einschreiben"
+      ],
+      "images": [
+        "ebay-agent/queue/0077-lego-grievous/1.jpg"
+      ]
+    }
+  ]
+}
