@@ -1,0 +1,43 @@
+{
+  "batch": "0081-mtg-odds-and-ends-195",
+  "mode": "verify",
+  "time": "2026-12-20T18:40:15+00:00",
+  "listings": [
+    {
+      "sku": "MTG-SLD-CMD-ODDS-AND-ENDS-2",
+      "title": "MTG Secret Lair Commander Deck Odds and Ends Yennett Rainbow Foil Englisch OVP",
+      "price": 195,
+      "pictures": [
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/b3417ce0e8b3d40e7f3c8d2c2922c23ca9cbd5d9/ebay-agent/done/0044-mtg-sld-odds-and-ends/1.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/b3417ce0e8b3d40e7f3c8d2c2922c23ca9cbd5d9/ebay-agent/done/0044-mtg-sld-odds-and-ends/2.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/b3417ce0e8b3d40e7f3c8d2c2922c23ca9cbd5d9/ebay-agent/done/0044-mtg-sld-odds-and-ends/3.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        }
+      ],
+      "ack": "Warning",
+      "errors": [
+        {
+          "severity": "Warning",
+          "code": "21920376",
+          "message": "Verkaufsprovision erlassen."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920377",
+          "message": "Internationale Gebühren fallen ggf. an."
+        }
+      ],
+      "fees": {
+        "InsertionFee": 0.5,
+        "ListingFee": 0.5
+      }
+    }
+  ]
+}
