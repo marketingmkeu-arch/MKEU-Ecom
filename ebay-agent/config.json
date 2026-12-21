@@ -34,7 +34,7 @@
         },
         {
           "service": "DE_PaketInternational",
-          "cost": "40.00",
+          "cost": "32.00",
           "to": [
             "Americas",
             "Asia",
