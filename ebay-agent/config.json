@@ -14,7 +14,19 @@
       "service": "DE_DHLPaket",
       "cost": "6.19",
       "intl_service": "DE_DHLPaketInternational",
-      "intl_cost": "20.00"
+      "intl_cost": "20.00",
+      "intl": [
+        {
+          "service": "DHL_DE_PAKET_EU_BIS_2",
+          "cost": "14.49",
+          "to": "EuropeanUnion"
+        },
+        {
+          "service": "DE_DHLPaketInternational",
+          "cost": "20.00",
+          "to": "Worldwide"
+        }
+      ]
     },
     "single": {
       "service": "DE_Einschreiben",

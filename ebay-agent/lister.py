@@ -150,6 +150,19 @@ def description(L):
             + CFG["footer_html"])
 
 
+def shipping_xml(ship):
+    """Versandblock: Inland + eine oder mehrere Auslandsoptionen (z. B. EU günstiger als weltweit)."""
+    intl = ship.get("intl") or [{"service": ship["intl_service"], "cost": ship["intl_cost"], "to": "Worldwide"}]
+    opts = "".join(
+        f"<InternationalShippingServiceOption><ShippingServicePriority>{i}</ShippingServicePriority><ShippingService>{o['service']}</ShippingService>"
+        f"<ShippingServiceCost currencyID=\"EUR\">{o['cost']}</ShippingServiceCost><ShipToLocation>{o['to']}</ShipToLocation></InternationalShippingServiceOption>"
+        for i, o in enumerate(intl, 1))
+    return ("<ShippingDetails><ShippingType>Flat</ShippingType>"
+            f"<ShippingServiceOptions><ShippingServicePriority>1</ShippingServicePriority><ShippingService>{ship['service']}</ShippingService>"
+            f"<ShippingServiceCost currencyID=\"EUR\">{ship['cost']}</ShippingServiceCost></ShippingServiceOptions>"
+            + opts + "</ShippingDetails><ShipToLocations>Worldwide</ShipToLocations>")
+
+
 def item_xml(L, picture_urls):
     kind = "single" if L.get("type") in ("single", "other") else "sealed"
     ship = CFG["shipping"][L.get("ship_profile") or kind]  # z. B. Konvolut als "sealed" (Paket) versenden
@@ -180,13 +193,7 @@ def item_xml(L, picture_urls):
         parts.append(f"<ItemSpecifics>{specs}</ItemSpecifics>")
     if picture_urls:
         parts.append("<PictureDetails>" + "".join(f"<PictureURL>{x(u)}</PictureURL>" for u in picture_urls) + "</PictureDetails>")
-    parts.append(
-        "<ShippingDetails><ShippingType>Flat</ShippingType>"
-        f"<ShippingServiceOptions><ShippingServicePriority>1</ShippingServicePriority><ShippingService>{ship['service']}</ShippingService>"
-        f"<ShippingServiceCost currencyID=\"EUR\">{ship['cost']}</ShippingServiceCost></ShippingServiceOptions>"
-        f"<InternationalShippingServiceOption><ShippingServicePriority>1</ShippingServicePriority><ShippingService>{ship['intl_service']}</ShippingService>"
-        f"<ShippingServiceCost currencyID=\"EUR\">{ship['intl_cost']}</ShippingServiceCost><ShipToLocation>Worldwide</ShipToLocation></InternationalShippingServiceOption>"
-        "</ShippingDetails><ShipToLocations>Worldwide</ShipToLocations>")
+    parts.append(shipping_xml(ship))
     rp = CFG["returns"]
     parts.append(
         "<ReturnPolicy><ReturnsAcceptedOption>ReturnsAccepted</ReturnsAcceptedOption>"
@@ -451,7 +458,7 @@ def log_listing(L, res):
 
 def run_revise(R):
     """Ändert ein bestehendes Inserat. R: {"item_id", optional "images", "price", "quantity", "title"}."""
-    res = {"item_id": R.get("item_id"), "aenderung": [k for k in ("images", "price", "quantity", "title") if k in R]}
+    res = {"item_id": R.get("item_id"), "aenderung": [k for k in ("images", "price", "quantity", "title", "ship_profile") if k in R]}
     try:
         parts = [f"<ItemID>{x(R['item_id'])}</ItemID>"]
         if "title" in R:
@@ -464,11 +471,30 @@ def run_revise(R):
             up = [upload_picture(p) for p in R["images"]]
             res["pictures"] = [{"url": u, "weg": w} for u, w in up]
             parts.append("<PictureDetails>" + "".join(f"<PictureURL>{x(u)}</PictureURL>" for u, _ in up) + "</PictureDetails>")
+        if "ship_profile" in R:
+            parts.append(shipping_xml(CFG["shipping"][R["ship_profile"]]))
         root, ack, errors = call("ReviseFixedPriceItem", "<Item>" + "".join(parts) + "</Item>")
         res.update({"ack": ack, "errors": errors, "url": f"https://www.ebay.de/itm/{R['item_id']}"})
     except Exception as e:  # noqa: BLE001
         res.update({"ack": "Failure", "errors": [{"severity": "Error", "code": "local", "message": str(e)}]})
     return res
+
+
+def run_update_shipping(profile="sealed"):
+    """Setzt bei allen aktiven Inseraten, deren Inlandsversand zum Profil passt, den Versand neu aus der config."""
+    ship = CFG["shipping"][profile]
+    active = run_my_listings()["ActiveList"]["items"]
+    out = []
+    for it in active:
+        root, ack, errors = call("GetItem", f"<ItemID>{x(it['item_id'])}</ItemID><DetailLevel>ReturnAll</DetailLevel>")
+        dom = root.findtext("e:Item/e:ShippingDetails/e:ShippingServiceOptions/e:ShippingService", "", NS)
+        if dom != ship["service"]:
+            out.append({"item_id": it["item_id"], "titel": it["titel"], "uebersprungen": dom})
+            continue
+        r = run_revise({"item_id": it["item_id"], "ship_profile": profile})
+        out.append({"item_id": it["item_id"], "titel": it["titel"], "ack": r["ack"],
+                    "fehler": [e["message"] for e in r.get("errors", []) if e["severity"] == "Error"]})
+    return out
 
 
 def run_listing(L, mode):
@@ -578,6 +604,11 @@ def main():
                 out["categories"] = {"fehler": str(e)}
                 failed = True
             print(json.dumps(out["categories"], ensure_ascii=False, indent=1))
+        elif mode == "update_shipping":
+            out["ergebnis"] = run_update_shipping(data.get("profile", "sealed"))
+            for r in out["ergebnis"]:
+                print(f"- {r.get('ack', 'skip'):8} {r['item_id']} {r['titel'][:50]}")
+                failed |= r.get("ack", "Success") not in ("Success", "Warning")
         elif mode == "revise":
             out["revisions"] = []
             for R in data.get("revisions", []):
