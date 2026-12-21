@@ -65,7 +65,7 @@ Antworte auf Deutsch, kurz und ohne Fachjargon.
   Trading-Aufrufe GetSuggestedCategories, GetCategories und UploadSiteHostedPictures sind abgeschaltet (HTTP 410/404).
 - **Kategorie für neue Produkttypen**: Artikelnummer eines Vergleichsangebots nehmen (vom Nutzer oder aus seinem Screenshot)
   und `{ "mode": "item_lookup", "item_ids": ["…"] }` ausführen. Das liefert Kategorie-ID, Zustand und Merkmale.
-  Bekannt: Sammelkarten einzeln 183454, Sealed TCG 261044, HeroQuest/Tabletop Fantasy 166566, Gem-Pack-Display 261035, LEGO-Minifiguren 258041 (`type` = `other`, `condition_id` z. B. 3000 = gebraucht).
+  Bekannt: Sammelkarten einzeln 183454, Sealed TCG 261044, HeroQuest/Tabletop Fantasy 166566, Gem-Pack-Display 261035, LEGO-Minifiguren 258041 (`type` = `other`, `condition_id` z. B. 3000 = gebraucht). Minifiguren immer mit `"ship_profile": "minifig"`: Mini-Luftpolsterumschlag, DE Einschreiben 4 €, weltweit 20 € als DHL Päckchen XS (USA kostet 15,99 €, ohne Tracking). USA ist der Hauptmarkt für Minifiguren.
   Andere Kategorie im Inserat über das Feld `category` setzen.
 
 - Fotos gehen als öffentlicher GitHub-Link an eBay (das Repo ist öffentlich). eBays Media API verweigert dem Token den Zugriff, das ist normal.

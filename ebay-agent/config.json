@@ -50,6 +50,17 @@
       "cost": "4.00",
       "intl_service": "DE_DeutschePostBriefInternational",
       "intl_cost": "20.00"
+    },
+    "minifig": {
+      "service": "DE_Einschreiben",
+      "cost": "4.00",
+      "intl": [
+        {
+          "service": "DE_DHLPackchenInternational",
+          "cost": "20.00",
+          "to": "Worldwide"
+        }
+      ]
     }
   },
   "categories": {
