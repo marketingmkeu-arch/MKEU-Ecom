@@ -1,5 +1,5 @@
 {
-  "abgeglichen_bis": "2026-12-20",
+  "abgeglichen_bis": "2026-12-21",
   "bestellungen": [
     "12-15407-72134",
     "25-15391-27343",
@@ -16,7 +16,8 @@
     "26-15376-65307",
     "23-15382-43268",
     "03-15579-96452",
-    "04-15582-32793"
+    "04-15582-32793",
+    "16-15583-65626"
   ],
   "hinweis": "eBay-Bestellnummern, die schon im Resell-Buch stehen (Feld ebayOrderId bzw. vor dem 10.11. von Hand)."
 }
