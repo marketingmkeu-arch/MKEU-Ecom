@@ -16,7 +16,7 @@ Antworte auf Deutsch, kurz und ohne Fachjargon.
 ## Feste Regeln des Verkäufers
 
 - Konto `dala_9976`, eBay.de, **Privatverkäufer**. Kein Kleinunternehmer-Satz, **keine Rücknahme** im Inserat.
-- **Sealed** (Displays, Booster, ETB, Boxen …): DHL Paket 6,19 €, EU 14,49 € (DHL Paket EU, `DHL_DE_PAKET_EU_BIS_2`), Rest der Welt 20 €. Zustand Neu (1000). Bei Preisänderungen der DHL: config.json anpassen und `{"mode":"update_shipping","profile":"sealed"}` in die Queue legen, dann werden alle aktiven Sealed-Inserate angepasst (Inserate mit offenem Preisvorschlag lassen sich nicht ändern, später nochmal versuchen).
+- **Sealed** (Displays, Booster, ETB, Boxen …): DHL Paket 6,19 €, EU 20 € (DHL Paket EU, deckt Porto 14,49 € + Verpackung), UK/CH/NO 25 € (DHL-Preis UK 19,49 €), Rest der Welt 40 € vorläufig bis die DHL-Preise für USA/Japan da sind. Zustand Neu (1000). Bei Preisänderungen der DHL: config.json anpassen und `{"mode":"update_shipping","profile":"sealed"}` in die Queue legen, dann werden alle aktiven Sealed-Inserate angepasst (Inserate mit offenem Preisvorschlag lassen sich nicht ändern, später nochmal versuchen).
 - **Einzelkarten**: Einschreiben 4,00 €, weltweit 20 €. Zustand „Near Mint oder besser“, außer der Nutzer sagt etwas anderes. Einzelkarten laufen über einen privaten DHL-Preis des Nutzers, den Versand dort nicht anpassen.
 - Versand weltweit, nicht nur EU. Preisvorschlag immer an.
 - Mehrere Stück: Jeder weitere Artikel kostet die vollen Versandkosten (so gewollt). Käufer sollen sich für Kombiversand melden, das steht im Fußtext.

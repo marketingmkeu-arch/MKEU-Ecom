@@ -155,7 +155,9 @@ def shipping_xml(ship):
     intl = ship.get("intl") or [{"service": ship["intl_service"], "cost": ship["intl_cost"], "to": "Worldwide"}]
     opts = "".join(
         f"<InternationalShippingServiceOption><ShippingServicePriority>{i}</ShippingServicePriority><ShippingService>{o['service']}</ShippingService>"
-        f"<ShippingServiceCost currencyID=\"EUR\">{o['cost']}</ShippingServiceCost><ShipToLocation>{o['to']}</ShipToLocation></InternationalShippingServiceOption>"
+        f"<ShippingServiceCost currencyID=\"EUR\">{o['cost']}</ShippingServiceCost>"
+        + "".join(f"<ShipToLocation>{t}</ShipToLocation>" for t in ([o['to']] if isinstance(o['to'], str) else o['to']))
+        + "</InternationalShippingServiceOption>"
         for i, o in enumerate(intl, 1))
     return ("<ShippingDetails><ShippingType>Flat</ShippingType>"
             f"<ShippingServiceOptions><ShippingServicePriority>1</ShippingServicePriority><ShippingService>{ship['service']}</ShippingService>"

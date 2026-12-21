@@ -18,13 +18,30 @@
       "intl": [
         {
           "service": "DHL_DE_PAKET_EU_BIS_2",
-          "cost": "14.49",
-          "to": "EuropeanUnion"
+          "cost": "20.00",
+          "to": [
+            "EuropeanUnion"
+          ]
         },
         {
           "service": "DE_DHLPaketInternational",
-          "cost": "20.00",
-          "to": "Worldwide"
+          "cost": "25.00",
+          "to": [
+            "GB",
+            "CH",
+            "NO"
+          ]
+        },
+        {
+          "service": "DE_PaketInternational",
+          "cost": "40.00",
+          "to": [
+            "Americas",
+            "Asia",
+            "Oceania",
+            "Africa",
+            "MiddleEast"
+          ]
         }
       ]
     },
