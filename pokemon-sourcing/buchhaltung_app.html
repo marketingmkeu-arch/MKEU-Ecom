@@ -1,0 +1,344 @@
+<title>Buchhaltung 2026</title>
+<meta name="claude:search" content="Eine Buchhaltungs-App für Reselling: Verkäufe, Ausgaben, Lager, Kapital und Portotabelle. Man trägt Verkäufe ein, korrigiert Einkaufspreise und Porto und sieht Umsatz und Gewinn getrennt nach Gewerbe und Privat. Grüne Kopfzeile mit großen Kennzahlen, darunter Monatsbalken und Listen. Ähnlich einem Kassenbuch oder einer Einnahmen-Überschuss-Rechnung.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--g:#00463c;--lime:#e6f5c8;--co:#ff6f59;--bg:light-dark(#ffffff,#0e1513);--card:light-dark(#f4f7f5,#17211e);--ink:light-dark(#10201c,#e8efec);--mut:light-dark(#5a6b66,#9fb1ab);--line:light-dark(#dfe6e3,#26332f);--pos:light-dark(#0a6b4f,#8fe0b8);--neg:light-dark(#c2412d,#ff8f7d);--acc:light-dark(#00463c,#bfe89a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;margin:0;line-height:1.1}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--g);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px);padding-bottom:0}
+header h1{font-size:clamp(32px,5vw,48px)}
+.sub{color:var(--lime);opacity:.85;margin:6px 0 22px}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px 28px;padding-bottom:22px}
+.hero .k{font-size:13px;color:var(--lime);opacity:.85}
+.hero .v{font:700 clamp(24px,3.4vw,34px)/1.1 "Inter Tight",sans-serif;margin-top:2px}
+.hero .big .v{font-size:clamp(34px,5vw,52px);color:var(--lime)}
+.hero .s{font-size:13px;opacity:.8}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav button{flex:none;background:none;border:0;color:#fff;opacity:.75;font:600 15px Inter,sans-serif;padding:12px 14px;border-radius:10px 10px 0 0;min-height:44px;cursor:pointer}
+nav button[aria-selected=true]{background:var(--bg);color:var(--ink);opacity:1}
+main{padding-block:24px 64px}
+section[hidden]{display:none}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px}
+.bar h2{font-size:24px;margin-right:auto}
+select,input,textarea{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.bar select,.bar input{width:auto}
+.bar input[type=search]{flex:1 1 200px}
+button.b{font:600 15px Inter,sans-serif;border-radius:10px;min-height:44px;padding:0 16px;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+button.p{background:var(--g);color:#fff;border-color:var(--g)}
+button.d{background:none;color:var(--neg);border-color:var(--neg)}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,.row:focus-visible{outline:3px solid var(--co);outline-offset:2px}
+.chips{display:flex;gap:6px}
+.chips button{font:500 14px Inter,sans-serif;border:1px solid var(--line);background:none;color:var(--ink);border-radius:99px;padding:0 14px;min-height:40px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.list{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:86px minmax(0,1fr) auto;gap:4px 14px;padding:12px 6px;border-bottom:1px solid var(--line);cursor:pointer;align-items:center}
+.row:hover{background:var(--card)}
+.row .dt{font-size:13px;color:var(--mut)}
+.row .t{font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row .m{font-size:13px;color:var(--mut);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row .n{text-align:right;font-variant-numeric:tabular-nums}
+.row .n b{display:block}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:99px;margin-right:6px;vertical-align:1px}
+.tag.G{background:light-dark(#dcefe7,#1f3a31);color:var(--pos)}.tag.P{background:light-dark(#e7e9fb,#262b4a);color:light-dark(#3b44a8,#aab2ff)}
+.flag{color:var(--co);font-weight:600}
+.pos{color:var(--pos)}.neg{color:var(--neg)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+.card{background:var(--card);border-radius:16px;padding:20px}
+.card h3{font-size:18px;margin-bottom:14px}
+.mrow{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:10px;align-items:center;margin:8px 0;font-size:14px}
+.track{height:22px;background:light-dark(#e6ece9,#22302b);border-radius:6px;position:relative;overflow:hidden}
+.track i{position:absolute;inset:0 auto 0 0;background:light-dark(#9cc9b6,#2f6b57)}
+.track u{position:absolute;inset:6px auto 6px 0;background:var(--g);border-radius:3px}
+:root[data-theme=dark] .track u{background:#bfe89a}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .track u{background:#bfe89a}}
+.legend{font-size:13px;color:var(--mut);display:flex;gap:16px;margin-top:10px}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:light-dark(#9cc9b6,#2f6b57)}
+.legend span+span::before{background:var(--acc)}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:600;color:var(--mut);font-size:13px}
+tfoot td{font-weight:700;border-top:2px solid var(--ink)}
+.kv{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.kv b{font-variant-numeric:tabular-nums}
+.note{font-size:14px;color:var(--mut)}
+.empty{padding:40px 10px;text-align:center;color:var(--mut)}
+.callout{border-left:4px solid var(--co);padding:12px 16px;background:var(--card);border-radius:0 12px 12px 0;margin-bottom:20px}
+.status{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:99px;font-size:14px;z-index:20}
+dialog{border:0;border-radius:18px;padding:0;width:min(640px,calc(100vw - 24px));max-height:calc(100vh - 32px);background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:#0008}
+dialog form{padding:20px}
+dialog h3{font-size:22px;margin-bottom:14px}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.f label{font-size:13px;color:var(--mut);display:grid;gap:4px}
+.f .w{grid-column:1/-1}
+.f .y input{background:light-dark(#fffbe6,#2a2614)}
+.sum{display:flex;gap:18px;flex-wrap:wrap;margin:16px 0;padding:12px 14px;background:var(--card);border-radius:12px;font-size:14px}
+.sum b{font-size:18px}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.acts .sp{margin-right:auto}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr) auto}.row .dt{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<header class="pad">
+ <div class="wrap">
+  <h1>Buchhaltung 2026</h1>
+  <p class="sub" id="sub">Reselling · Gewerbe (Karten/TCG) und Privat getrennt</p>
+  <div class="hero" id="hero"></div>
+  <nav role="tablist" id="tabs"></nav>
+ </div>
+</header>
+
+<main class="pad"><div class="wrap">
+ <div id="offline" class="callout" hidden>Die Daten werden geladen. Wenn das länger dauert, bitte die Seite neu öffnen (Anmeldung nötig).</div>
+
+ <section id="v-uebersicht">
+  <div class="grid2">
+   <div class="card"><h3>Umsatz und Gewinn je Monat</h3><div id="bars"></div><div class="legend"><span>Umsatz</span><span>Gewinn</span></div></div>
+   <div class="card"><h3>Gewerbe und Privat</h3><div id="split"></div></div>
+  </div>
+  <h2 style="font-size:22px;margin:32px 0 12px">Monate im Detail</h2>
+  <div class="tw"><table id="mtab"></table></div>
+  <h2 style="font-size:22px;margin:32px 0 6px">Noch zu prüfen</h2>
+  <p class="note">Einträge mit offenem Prüfen-Feld. Antippen zum Korrigieren, dann das Feld leeren.</p>
+  <div class="list" id="checks"></div>
+ </section>
+
+ <section id="v-verkaeufe" hidden>
+  <div class="bar">
+   <h2>Verkäufe</h2>
+   <button class="b p" id="addSale" type="button">+ Verkauf</button>
+  </div>
+  <div class="bar">
+   <select id="fMonth" aria-label="Monat"></select>
+   <div class="chips" id="fArea"></div>
+   <input type="search" id="fq" placeholder="Suchen: Artikel, Spiel, Land …" aria-label="Suchen">
+  </div>
+  <div class="sum" id="saleSum"></div>
+  <div class="list" id="sales"></div>
+ </section>
+
+ <section id="v-ausgaben" hidden>
+  <div class="bar"><h2>Sonstige Ausgaben</h2><button class="b p" id="addExp" type="button">+ Ausgabe</button></div>
+  <p class="note">Kosten, die zu keinem einzelnen Verkauf gehören: Messe, Tickets, Material, geöffnete Ware.</p>
+  <div class="list" id="exps"></div>
+ </section>
+
+ <section id="v-lager" hidden>
+  <div class="bar"><h2>Langfristig eingelagert</h2><button class="b p" id="addHold" type="button">+ Position</button></div>
+  <p class="note">Ware, die bewusst gehalten wird. Sie läuft nicht durch den normalen Gewinn, solange sie nicht verkauft ist.</p>
+  <div class="sum" id="holdSum"></div>
+  <div class="list" id="holds"></div>
+ </section>
+
+ <section id="v-kapital" hidden>
+  <div class="bar"><h2>Kapital</h2><button class="b p" id="addCap" type="button">+ Kontostand</button></div>
+  <div class="grid2">
+   <div class="card"><h3>Aktueller Stand</h3><div id="capNow"></div></div>
+   <div class="card"><h3>Auszahlung</h3><div id="payout"></div></div>
+  </div>
+  <h2 style="font-size:20px;margin:28px 0 10px">Verlauf</h2>
+  <div class="list" id="caps"></div>
+ </section>
+
+ <section id="v-porto" hidden>
+  <div class="bar"><h2>Porto-Tabelle</h2><button class="b p" id="addPorto" type="button">+ Preis</button></div>
+  <p class="note">DHL-Preise als Pauschale. Einzelkarten laufen über deinen eigenen DHL-Preis.</p>
+  <div class="tw"><table id="ptab"></table></div>
+ </section>
+
+ <div class="acts" style="margin-top:40px"><button class="b" id="xlsx" type="button">Als Excel herunterladen</button></div>
+</div></main>
+
+<dialog id="dlg"><form id="frm" method="dialog"></form></dialog>
+<div class="status" id="toast" hidden></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const eur=n=>(Number(n)||0).toLocaleString('de-DE',{style:'currency',currency:'EUR'});
+const num=v=>{const n=parseFloat(String(v??'').replace(',','.'));return isNaN(n)?0:n};
+const MN=['Jan','Feb','Mär','Apr','Mai','Jun','Jul','Aug','Sep','Okt','Nov','Dez'];
+const mKey=d=>String(d||'').slice(0,7);
+const mLabel=k=>{const[y,m]=k.split('-');return MN[+m-1]+' '+y};
+const dDE=d=>{if(!d)return'';const[y,m,t]=d.split('-');return `${t}.${m}.${y}`};
+const today=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+const toast=t=>{const e=$('#toast');e.textContent=t;e.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(()=>e.hidden=true,2600)};
+
+const S={sales:[],expenses:[],holds:[],capital:[],porto:[]};
+const ui={tab:'uebersicht',month:'alle',area:'alle',q:''};
+try{Object.assign(ui,JSON.parse(localStorage.getItem('bh-ui')||'{}'))}catch(e){}
+const saveUi=()=>{try{localStorage.setItem('bh-ui',JSON.stringify(ui))}catch(e){}};
+let db=null;
+
+// Berechnung je Verkauf
+const inc=s=>num(s.price)+num(s.shipIn);
+const cost=s=>num(s.buy)+num(s.porto)+num(s.pack)+num(s.fees)+num(s.other);
+const prof=s=>inc(s)-cost(s);
+
+function months(){
+  const ks=new Set([...S.sales.map(s=>mKey(s.date)),...S.expenses.map(e=>mKey(e.date))].filter(Boolean));
+  return [...ks].sort();
+}
+function monthStats(k){
+  const ss=S.sales.filter(s=>mKey(s.date)===k), ex=S.expenses.filter(e=>mKey(e.date)===k);
+  const r={k,n:ss.length,uG:0,uP:0,buy:0,porto:0,pack:0,fees:0,other:0,gG:0,gP:0,chk:0};
+  for(const s of ss){const G=s.area!=='Privat';r[G?'uG':'uP']+=inc(s);r.buy+=num(s.buy);r.porto+=num(s.porto);r.pack+=num(s.pack);r.fees+=num(s.fees);r.other+=num(s.other);r[G?'gG':'gP']+=prof(s);if(s.check)r.chk++}
+  for(const e of ex){r.other+=num(e.amount);r[e.area==='Privat'?'gP':'gG']-=num(e.amount);if(e.check)r.chk++}
+  r.u=r.uG+r.uP;r.cost=r.buy+r.porto+r.pack+r.fees+r.other;r.g=r.gG+r.gP;return r;
+}
+function totals(){
+  const t={uG:0,uP:0,u:0,cost:0,g:0,gG:0,gP:0,buy:0,porto:0,pack:0,fees:0,other:0,n:0,chk:0};
+  for(const k of months()){const r=monthStats(k);for(const f in t)t[f]+=r[f]}
+  return t;
+}
+
+const TABS=[['uebersicht','Übersicht'],['verkaeufe','Verkäufe'],['ausgaben','Ausgaben'],['lager','Lager'],['kapital','Kapital'],['porto','Porto']];
+$('#tabs').innerHTML=TABS.map(([k,l])=>`<button role="tab" id="tab-${k}" data-k="${k}" type="button">${l}</button>`).join('');
+$('#tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;ui.tab=b.dataset.k;saveUi();render()};
+
+function renderHero(){
+  const t=totals(), lw=S.holds.reduce((a,h)=>a+num(h.qty)*num(h.unit),0);
+  const m=t.u?Math.round(t.g/t.u*100):0;
+  $('#hero').innerHTML=`
+   <div class="big"><div class="k">Gewinn 2026</div><div class="v">${eur(t.g)}</div><div class="s">${m} % Marge · ${t.n} Verkäufe</div></div>
+   <div><div class="k">Umsatz</div><div class="v">${eur(t.u)}</div><div class="s">Gewerbe ${eur(t.uG)} · Privat ${eur(t.uP)}</div></div>
+   <div><div class="k">Ausgaben</div><div class="v">${eur(t.cost)}</div><div class="s">davon Ware ${eur(t.buy)}</div></div>
+   <div><div class="k">Eingelagert</div><div class="v">${eur(lw)}</div><div class="s">${t.chk?`<span style="color:#ffb3a6">${t.chk} Einträge prüfen</span>`:'alles geprüft'}</div></div>`;
+}
+
+function renderOverview(){
+  const ms=months().map(monthStats), max=Math.max(1,...ms.map(r=>r.u));
+  $('#bars').innerHTML=ms.length?ms.map(r=>`<div class="mrow"><span>${mLabel(r.k)}</span><div class="track" title="Umsatz ${eur(r.u)}, Gewinn ${eur(r.g)}"><i style="width:${r.u/max*100}%"></i><u style="width:${Math.max(0,r.g)/max*100}%"></u></div><span style="text-align:right" class="${r.g<0?'neg':''}">${eur(r.g)}</span></div>`).join(''):'<p class="empty">Noch keine Verkäufe.</p>';
+  const t=totals();
+  $('#split').innerHTML=[['Umsatz Gewerbe',t.uG],['Gewinn Gewerbe',t.gG],['Umsatz Privat',t.uP],['Gewinn Privat (Free Cash)',t.gP],['Wareneinsatz',t.buy],['Porto',t.porto],['Verpackung',t.pack],['Gebühren',t.fees],['Sonstige Ausgaben',t.other]].map(([k,v])=>`<div class="kv"><span>${k}</span><b>${eur(v)}</b></div>`).join('');
+  const H=['Monat','Umsatz','Ware','Porto','Verp.','Gebühren','Sonstige','Gewinn G.','Gewinn P.','Gewinn'];
+  $('#mtab').innerHTML=`<thead><tr>${H.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${ms.map(r=>`<tr><td>${mLabel(r.k)}</td><td>${eur(r.u)}</td><td>${eur(r.buy)}</td><td>${eur(r.porto)}</td><td>${eur(r.pack)}</td><td>${eur(r.fees)}</td><td>${eur(r.other)}</td><td>${eur(r.gG)}</td><td>${eur(r.gP)}</td><td class="${r.g<0?'neg':'pos'}">${eur(r.g)}</td></tr>`).join('')}</tbody><tfoot><tr><td>2026</td><td>${eur(t.u)}</td><td>${eur(t.buy)}</td><td>${eur(t.porto)}</td><td>${eur(t.pack)}</td><td>${eur(t.fees)}</td><td>${eur(t.other)}</td><td>${eur(t.gG)}</td><td>${eur(t.gP)}</td><td>${eur(t.g)}</td></tr></tfoot>`;
+  const ch=[...S.sales.filter(s=>s.check).map(s=>({...s,_c:'sales'})),...S.expenses.filter(e=>e.check).map(e=>({...e,_c:'expenses'}))].sort((a,b)=>a.date<b.date?1:-1);
+  $('#checks').innerHTML=ch.length?ch.map(s=>`<div class="row" tabindex="0" data-c="${s._c}" data-id="${esc(s.id)}"><span class="dt">${dDE(s.date)}</span><div><div class="t">${esc(s.item||s.desc)}</div><div class="m flag">${esc(s.check)}</div></div><div class="n">${eur(s._c==='sales'?prof(s):-num(s.amount))}</div></div>`).join(''):'<p class="empty">Nichts offen.</p>';
+}
+
+function filteredSales(){
+  const q=ui.q.trim().toLowerCase();
+  return S.sales.filter(s=>(ui.month==='alle'||mKey(s.date)===ui.month)&&(ui.area==='alle'||s.area===ui.area)&&(!q||[s.item,s.game,s.country,s.platform,s.note,s.check].join(' ').toLowerCase().includes(q))).sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:0);
+}
+function renderSales(){
+  const ms=months();
+  $('#fMonth').innerHTML=`<option value="alle">Alle Monate</option>`+ms.slice().reverse().map(k=>`<option value="${k}">${mLabel(k)}</option>`).join('');
+  $('#fMonth').value=ms.includes(ui.month)?ui.month:'alle';
+  $('#fArea').innerHTML=['alle','Gewerbe','Privat'].map(a=>`<button type="button" data-a="${a}" aria-pressed="${ui.area===a}">${a==='alle'?'Alle':a}</button>`).join('');
+  if($('#fq').value!==ui.q)$('#fq').value=ui.q;
+  const L=filteredSales(), u=L.reduce((a,s)=>a+inc(s),0), g=L.reduce((a,s)=>a+prof(s),0);
+  $('#saleSum').innerHTML=`<span>${L.length} Verkäufe</span><span>Umsatz <b>${eur(u)}</b></span><span>Gewinn <b class="${g<0?'neg':'pos'}">${eur(g)}</b></span>`;
+  $('#sales').innerHTML=L.length?L.map(s=>`<div class="row" tabindex="0" data-c="sales" data-id="${esc(s.id)}"><span class="dt">${dDE(s.date)}</span><div><div class="t">${esc(s.item)}</div><div class="m"><span class="tag ${s.area==='Privat'?'P':'G'}">${esc(s.area)}</span>${esc([s.platform,s.game,s.country].filter(Boolean).join(' · '))}${s.check?` · <span class="flag">prüfen</span>`:''}</div></div><div class="n"><b>${eur(inc(s))}</b><span class="${prof(s)<0?'neg':'pos'}">${prof(s)>=0?'+':''}${eur(prof(s))}</span></div></div>`).join(''):'<p class="empty">Keine Verkäufe für diesen Filter.</p>';
+}
+function renderExp(){
+  const L=S.expenses.slice().sort((a,b)=>a.date<b.date?1:-1);
+  $('#exps').innerHTML=L.length?L.map(e=>`<div class="row" tabindex="0" data-c="expenses" data-id="${esc(e.id)}"><span class="dt">${dDE(e.date)}</span><div><div class="t">${esc(e.desc)}</div><div class="m"><span class="tag ${e.area==='Privat'?'P':'G'}">${esc(e.area)}</span>${esc(e.cat)}${e.check?` · <span class="flag">${esc(e.check)}</span>`:''}</div></div><div class="n"><b class="neg">−${eur(e.amount)}</b></div></div>`).join(''):'<p class="empty">Noch keine Ausgaben.</p>';
+}
+function renderHolds(){
+  const L=S.holds.slice().sort((a,b)=>a.date<b.date?1:-1), tot=L.reduce((a,h)=>a+num(h.qty)*num(h.unit),0), n=L.reduce((a,h)=>a+num(h.qty),0);
+  $('#holdSum').innerHTML=`<span>${n} Stück</span><span>Einkaufswert <b>${eur(tot)}</b></span>`;
+  $('#holds').innerHTML=L.length?L.map(h=>`<div class="row" tabindex="0" data-c="holds" data-id="${esc(h.id)}"><span class="dt">${dDE(h.date)}</span><div><div class="t">${esc(h.item)}</div><div class="m">${esc(h.qty)} × ${eur(h.unit)}${h.note?' · '+esc(h.note):''}</div></div><div class="n"><b>${eur(num(h.qty)*num(h.unit))}</b></div></div>`).join(''):'<p class="empty">Nichts eingelagert.</p>';
+}
+const ACC=['Reselling-Konto','N26 Kreditkarte','Bar','Sonstiges'];
+function renderCap(){
+  const L=S.capital.slice().sort((a,b)=>a.date<b.date?1:-1), latest={};
+  for(const c of L)if(!(c.account in latest))latest[c.account]=c;
+  const ks=Object.keys(latest), sum=ks.reduce((a,k)=>a+num(latest[k].balance),0);
+  $('#capNow').innerHTML=ks.length?ks.map(k=>`<div class="kv"><span>${esc(k)}<br><span class="note">Stand ${dDE(latest[k].date)}</span></span><b class="${num(latest[k].balance)<0?'neg':''}">${eur(latest[k].balance)}</b></div>`).join('')+`<div class="kv"><span><b>Gesamt</b></span><b>${eur(sum)}</b></div>`:'<p class="note">Noch kein Kontostand eingetragen. Trag oben dein Reselling-Konto und die N26-Kreditkarte ein (Kreditkarten-Schulden als Minusbetrag).</p>';
+  const g=totals().g, goal=2000, pct=Math.min(100,g/goal*100);
+  $('#payout').innerHTML=`<p style="margin-top:0">Regel: Ab etwa <b>2.000 €</b> Gewinn ist eine Auszahlung von rund <b>500 €</b> drin. Lagerware zählt nicht mit.</p><div class="track" style="height:26px"><u style="inset:0 auto 0 0;border-radius:6px;width:${Math.max(0,pct)}%"></u></div><p class="note">${eur(g)} von ${eur(goal)} · ${g>=goal?'<b class="pos">Auszahlung möglich, wenn das Konto die nächsten Einkäufe trotzdem deckt.</b>':'noch '+eur(goal-g)}</p>`;
+  $('#caps').innerHTML=L.length?L.map(c=>`<div class="row" tabindex="0" data-c="capital" data-id="${esc(c.id)}"><span class="dt">${dDE(c.date)}</span><div><div class="t">${esc(c.account)}</div><div class="m">${esc(c.note||'')}</div></div><div class="n"><b>${eur(c.balance)}</b></div></div>`).join(''):'<p class="empty">Kein Verlauf.</p>';
+}
+function renderPorto(){
+  const L=S.porto.slice().sort((a,b)=>(a.land+a.weight).localeCompare(b.land+b.weight,'de',{numeric:true}));
+  $('#ptab').innerHTML=`<thead><tr><th>Land</th><th style="text-align:left">Versandart</th><th>bis</th><th>Preis</th></tr></thead><tbody>${L.map(p=>`<tr class="prow" data-c="porto" data-id="${esc(p.id)}" style="cursor:pointer"><td>${esc(p.land)}</td><td style="text-align:left;white-space:normal">${esc(p.art)}</td><td>${esc(p.weight)}</td><td>${p.price===''||p.price==null?'<span class="flag">fehlt</span>':eur(p.price)}</td></tr>`).join('')}</tbody>`;
+}
+
+function render(){
+  for(const[k]of TABS){$('#v-'+k).hidden=k!==ui.tab;$('#tab-'+k).setAttribute('aria-selected',k===ui.tab)}
+  renderHero();
+  ({uebersicht:renderOverview,verkaeufe:renderSales,ausgaben:renderExp,lager:renderHolds,kapital:renderCap,porto:renderPorto})[ui.tab]();
+}
+
+$('#fMonth').onchange=e=>{ui.month=e.target.value;saveUi();renderSales()};
+$('#fArea').onclick=e=>{const b=e.target.closest('button');if(!b)return;ui.area=b.dataset.a;saveUi();renderSales()};
+$('#fq').oninput=e=>{ui.q=e.target.value;renderSales()};
+
+// Formulare
+const FORMS={
+ sales:{t:'Verkauf',nw:'Neuer Verkauf',f:[['date','Datum','date'],['area','Bereich',['Gewerbe','Privat']],['platform','Plattform',['eBay','Cardmarket','Kleinanzeigen','Privat','Event','–','?']],['game','Spiel / Marke'],['item','Artikel','text','w'],['country','Land'],['price','Verkaufspreis €','n'],['shipIn','Versand vom Käufer €','n'],['buy','Einkaufspreis €','n','y'],['porto','Porto €','n','y'],['pack','Verpackung €','n','y'],['fees','Gebühren €','n','y'],['other','Sonstige €','n','y'],['check','Prüfen','text','w y'],['note','Notiz','text','w y']],def:()=>({date:today(),area:'Gewerbe',platform:'eBay',price:'',shipIn:'',buy:'',porto:'',pack:1,fees:0,other:0})},
+ expenses:{t:'Ausgabe',nw:'Neue Ausgabe',f:[['date','Datum','date'],['area','Bereich',['Gewerbe','Privat']],['cat','Kategorie',['Verpackung','Porto','Reise','Messe/Eintritt','Wareneinsatz','Gebühren','Sonstiges']],['amount','Betrag €','n'],['desc','Beschreibung','text','w'],['check','Prüfen','text','w y'],['note','Notiz','text','w']],def:()=>({date:today(),area:'Gewerbe',cat:'Verpackung',amount:''})},
+ holds:{t:'Lagerposition',nw:'Neue Lagerposition',f:[['date','Kaufdatum','date'],['game','Spiel / Marke'],['item','Artikel','text','w'],['qty','Stück','n'],['unit','Einkaufspreis je Stück €','n'],['note','Notiz','text','w']],def:()=>({date:today(),qty:1,unit:''})},
+ capital:{t:'Kontostand',nw:'Neuer Kontostand',f:[['date','Datum','date'],['account','Konto',ACC],['balance','Stand € (Schulden negativ)','n'],['note','Notiz','text','w']],def:()=>({date:today(),account:'Reselling-Konto',balance:''})},
+ porto:{t:'Portopreis',nw:'Neuer Portopreis',f:[['land','Land'],['art','Versandart','text','w'],['weight','Gewicht bis'],['price','Preis €','n']],def:()=>({land:'',art:'Paket (Tracking)',weight:'2 kg',price:''})}
+};
+let cur=null;
+function openForm(c,id){
+  const F=FORMS[c], rec=id?S[c].find(r=>r.id===id):F.def(); if(!rec)return;
+  cur={c,id};
+  const field=([k,l,t='text',cls=''])=>{const v=rec[k]??'';const inp=Array.isArray(t)?`<select id="f-${k}" name="${k}">${t.map(o=>`<option${o===v?' selected':''}>${esc(o)}</option>`).join('')}${v&&!t.includes(v)?`<option selected>${esc(v)}</option>`:''}</select>`:`<input id="f-${k}" name="${k}" ${t==='date'?'type="date"':t==='n'?'inputmode="decimal"':'type="text"'} value="${esc(t==='n'&&v!==''?String(v).replace('.',','):v)}">`;return `<label class="${cls}">${l}${inp}</label>`};
+  $('#frm').innerHTML=`<h3>${id?F.t+' bearbeiten':F.nw}</h3><div class="f">${F.f.map(field).join('')}</div>${c==='sales'?'<div class="sum" id="live"></div>':''}<div class="acts">${id?'<button class="b d sp" type="button" id="del">Löschen</button>':'<span class="sp"></span>'}<button class="b" type="button" id="cancel">Abbrechen</button><button class="b p" type="submit" id="save">Speichern</button></div>`;
+  if(c==='sales'){const upd=()=>{const r=read();$('#live').innerHTML=`<span>Einnahmen <b>${eur(inc(r))}</b></span><span>Ausgaben <b>${eur(cost(r))}</b></span><span>Gewinn <b class="${prof(r)<0?'neg':'pos'}">${eur(prof(r))}</b></span>`};$('#frm').oninput=upd;upd()}else $('#frm').oninput=null;
+  $('#cancel').onclick=()=>$('#dlg').close();
+  if(id)$('#del').onclick=()=>{const b=$('#del');if(b.dataset.sure){remove(c,id);$('#dlg').close()}else{b.dataset.sure=1;b.textContent='Wirklich löschen?'}};
+  $('#dlg').showModal();
+}
+function read(){
+  const F=FORMS[cur.c], o={};
+  for(const[k,,t='text']of F.f){const v=$('#f-'+k).value.trim();o[k]=t==='n'?(v===''?'':num(v)):v}
+  return o;
+}
+$('#frm').onsubmit=async e=>{e.preventDefault();const o=read();const{c,id}=cur;$('#dlg').close();await save(c,id,o)};
+document.addEventListener('click',e=>{const r=e.target.closest('[data-c][data-id]');if(r&&!e.target.closest('dialog'))openForm(r.dataset.c,r.dataset.id)});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('.row'))openForm(e.target.dataset.c,e.target.dataset.id)});
+$('#addSale').onclick=()=>openForm('sales');$('#addExp').onclick=()=>openForm('expenses');$('#addHold').onclick=()=>openForm('holds');$('#addCap').onclick=()=>openForm('capital');$('#addPorto').onclick=()=>openForm('porto');
+
+async function save(c,id,o){
+  if(!db){toast('Nicht verbunden, nichts gespeichert');return}
+  o.updated=new Date().toISOString();
+  try{if(id)await db.collection(c).doc(id).set(o);else await db.collection(c).add(o);toast('Gespeichert')}
+  catch(err){toast(err?.code==='not_granted'?'Keine Schreibrechte':'Speichern fehlgeschlagen')}
+}
+async function remove(c,id){
+  if(!db)return;
+  try{await db.collection(c).doc(id).delete();toast('Gelöscht')}catch(err){toast('Löschen fehlgeschlagen')}
+}
+
+// Excel-Export
+$('#xlsx').onclick=async()=>{
+  if(!window.XLSX){toast('Excel-Modul nicht geladen');return}
+  const wb=XLSX.utils.book_new(), add=(n,rows)=>XLSX.utils.book_append_sheet(wb,XLSX.utils.json_to_sheet(rows),n);
+  add('Übersicht',months().map(monthStats).map(r=>({Monat:mLabel(r.k),'Umsatz Gewerbe':r.uG,'Umsatz Privat':r.uP,Umsatz:r.u,Wareneinsatz:r.buy,Porto:r.porto,Verpackung:r.pack,Gebühren:r.fees,Sonstige:r.other,'Gewinn Gewerbe':r.gG,'Gewinn Privat':r.gP,Gewinn:r.g})));
+  for(const k of months()){const ss=S.sales.filter(s=>mKey(s.date)===k).sort((a,b)=>a.date<b.date?-1:1);if(ss.length)add(mLabel(k),ss.map(s=>({Datum:dDE(s.date),Bereich:s.area,Plattform:s.platform,Spiel:s.game,Artikel:s.item,Land:s.country,Verkaufspreis:num(s.price),'Versand Käufer':num(s.shipIn),Einnahmen:inc(s),Einkauf:num(s.buy),Porto:num(s.porto),Verpackung:num(s.pack),Gebühren:num(s.fees),Sonstige:num(s.other),Ausgaben:cost(s),Gewinn:prof(s),Prüfen:s.check||'',Notiz:s.note||''})))}
+  add('Sonstige Ausgaben',S.expenses.map(e=>({Datum:dDE(e.date),Bereich:e.area,Kategorie:e.cat,Beschreibung:e.desc,Betrag:num(e.amount),Prüfen:e.check||'',Notiz:e.note||''})));
+  add('Langfristig',S.holds.map(h=>({Kaufdatum:dDE(h.date),Artikel:h.item,Stück:num(h.qty),'EK je Stück':num(h.unit),Gesamt:num(h.qty)*num(h.unit),Notiz:h.note||''})));
+  add('Kapital',S.capital.map(c=>({Datum:dDE(c.date),Konto:c.account,Stand:num(c.balance),Notiz:c.note||''})));
+  add('Porto',S.porto.map(p=>({Land:p.land,Versandart:p.art,'Gewicht bis':p.weight,Preis:p.price===''?'':num(p.price)})));
+  const data=XLSX.write(wb,{bookType:'xlsx',type:'array'});
+  const dl=await window.claude?.use?.('downloads');
+  if(!dl){toast('Download hier nicht verfügbar');return}
+  try{await dl.save({filename:'Buchhaltung_2026.xlsx',data:new Uint8Array(data)})}catch(e){toast(e?.code==='declined'?'Abgebrochen':'Download fehlgeschlagen')}
+};
+
+render();
+const slow=setTimeout(()=>{if(!db)$('#offline').hidden=false},6000);
+(async()=>{
+  db=(await window.claude?.use?.('db'))||null;
+  if(!db){$('#offline').hidden=false;$('#offline').textContent='Keine Verbindung zur Datenbank. Bitte angemeldet öffnen.';return}
+  clearTimeout(slow);$('#offline').hidden=true;
+  for(const c of Object.keys(S))db.collection(c).onSnapshot(snap=>{S[c]=snap.docs.map(d=>({id:d.id,...d.data()}));render()},()=>toast('Daten konnten nicht geladen werden'));
+})();
+}
+</script>
