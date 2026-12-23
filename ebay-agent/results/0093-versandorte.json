@@ -1,0 +1,83 @@
+{
+  "batch": "0093-versandorte",
+  "mode": "ship_locations",
+  "time": "2026-12-23T05:29:57+00:00",
+  "orte": [
+    {
+      "code": "BE",
+      "name": "Belgien"
+    },
+    {
+      "code": "PL",
+      "name": "Polen"
+    },
+    {
+      "code": "RU",
+      "name": "Russische Föderation"
+    },
+    {
+      "code": "CA",
+      "name": "Kanada"
+    },
+    {
+      "code": "EuropeanUnion",
+      "name": "Europäische Union"
+    },
+    {
+      "code": "FR",
+      "name": "Frankreich"
+    },
+    {
+      "code": "Europe",
+      "name": "Europa"
+    },
+    {
+      "code": "IT",
+      "name": "Italien"
+    },
+    {
+      "code": "GB",
+      "name": "Großbritannien"
+    },
+    {
+      "code": "Americas",
+      "name": "Nord- und Südamerika"
+    },
+    {
+      "code": "Asia",
+      "name": "Asien"
+    },
+    {
+      "code": "AU",
+      "name": "Australien"
+    },
+    {
+      "code": "CH",
+      "name": "Schweiz"
+    },
+    {
+      "code": "AT",
+      "name": "Österreich"
+    },
+    {
+      "code": "ES",
+      "name": "Spanien"
+    },
+    {
+      "code": "Worldwide",
+      "name": "Weltweit"
+    },
+    {
+      "code": "US",
+      "name": "Vereinigte Staaten von Amerika"
+    },
+    {
+      "code": "JP",
+      "name": "Japan"
+    },
+    {
+      "code": "None",
+      "name": "Kein Land"
+    }
+  ]
+}
