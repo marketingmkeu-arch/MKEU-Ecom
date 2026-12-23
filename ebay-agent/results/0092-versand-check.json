@@ -1,0 +1,70 @@
+{
+  "batch": "0092-versand-check",
+  "mode": "item_lookup",
+  "time": "2026-12-23T05:28:17+00:00",
+  "items": {
+    "366868591209": {
+      "titel": "Pokémon 30th Celebration Booster Display Box Chinesisch Simplified Neu OVP",
+      "kategorie_id": "261044",
+      "kategorie": "Sammeln & Seltenes:Sammelkartenspiele/TCGs:TCG OVP Displays",
+      "zustand_id": "1000",
+      "status": "Active",
+      "verkauft": "0",
+      "menge": "1",
+      "preis": "70.0",
+      "zustand": "Neu/Fabrikversiegelt",
+      "bilder": [
+        "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/nr0AAeSwusRrGEWC/$_1.JPG?set_id=8800005007"
+      ],
+      "beschreibung": "",
+      "merkmale": {
+        "Spiel": [
+          "Pokémon TCG"
+        ],
+        "Edition": [
+          "30th Celebration"
+        ],
+        "Hersteller": [
+          "The Pokémon Company"
+        ],
+        "Sprache": [
+          "Chinesisch"
+        ],
+        "Produktart": [
+          "Booster-Display"
+        ],
+        "Herstellungsjahr": [
+          "2026"
+        ]
+      },
+      "versand_ausland": [
+        {
+          "dienst": "DHL_DE_PAKET_EU_BIS_2",
+          "kosten": "20.0",
+          "ziele": [
+            "EuropeanUnion"
+          ]
+        },
+        {
+          "dienst": "DE_DHLPaketInternational",
+          "kosten": "25.0",
+          "ziele": [
+            "GB",
+            "CH"
+          ]
+        },
+        {
+          "dienst": "DE_PaketInternational",
+          "kosten": "32.0",
+          "ziele": [
+            "Americas",
+            "Asia"
+          ]
+        }
+      ],
+      "versand_ziele": [
+        "Worldwide"
+      ]
+    }
+  }
+}
