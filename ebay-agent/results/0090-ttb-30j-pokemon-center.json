@@ -1,0 +1,74 @@
+{
+  "batch": "0090-ttb-30j-pokemon-center",
+  "mode": "verify",
+  "time": "2026-12-23T05:26:27+00:00",
+  "listings": [
+    {
+      "sku": "PKM-30J-TTB-PC-DE",
+      "title": "Pokémon 30 Jahre Top-Trainer-Box Pokémon Center Edition Deutsch Neu OVP",
+      "price": 140,
+      "pictures": [
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/338edccc390dbe88c4f05b436eeb3910559702ac/ebay-agent/queue/0090-ttb-30j-pokemon-center/1.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/338edccc390dbe88c4f05b436eeb3910559702ac/ebay-agent/queue/0090-ttb-30j-pokemon-center/2.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        }
+      ],
+      "ack": "Warning",
+      "errors": [
+        {
+          "severity": "Warning",
+          "code": "17520",
+          "message": "Einige der eingegebenen Lieferort sind auf dieser Website nicht gültig. Sie wurden daher aus Ihrem Angebot entfernt."
+        },
+        {
+          "severity": "Warning",
+          "code": "17520",
+          "message": "Einige der eingegebenen Lieferort sind auf dieser Website nicht gültig. Sie wurden daher aus Ihrem Angebot entfernt."
+        },
+        {
+          "severity": "Warning",
+          "code": "17520",
+          "message": "Einige der eingegebenen Lieferort sind auf dieser Website nicht gültig. Sie wurden daher aus Ihrem Angebot entfernt."
+        },
+        {
+          "severity": "Warning",
+          "code": "219026",
+          "message": "Sie haben für die zusätzlichen Versandkosten keinen Wert eingegeben.  Der Wert, den Sie für die Versandkosten angegeben haben, wurde in das Feld für zusätzliche Versandkosten kopiert."
+        },
+        {
+          "severity": "Warning",
+          "code": "219026",
+          "message": "Sie haben für die zusätzlichen Versandkosten keinen Wert eingegeben.  Der Wert, den Sie für die Versandkosten angegeben haben, wurde in das Feld für zusätzliche Versandkosten kopiert."
+        },
+        {
+          "severity": "Warning",
+          "code": "219026",
+          "message": "Sie haben für die zusätzlichen Versandkosten keinen Wert eingegeben.  Der Wert, den Sie für die Versandkosten angegeben haben, wurde in das Feld für zusätzliche Versandkosten kopiert."
+        },
+        {
+          "severity": "Warning",
+          "code": "219026",
+          "message": "Sie haben für die zusätzlichen Versandkosten keinen Wert eingegeben.  Der Wert, den Sie für die Versandkosten angegeben haben, wurde in das Feld für zusätzliche Versandkosten kopiert."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920376",
+          "message": "Verkaufsprovision erlassen."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920377",
+          "message": "Internationale Gebühren fallen ggf. an."
+        }
+      ],
+      "fees": {
+        "InsertionFee": 0.5,
+        "ListingFee": 0.5
+      }
+    }
+  ]
+}
