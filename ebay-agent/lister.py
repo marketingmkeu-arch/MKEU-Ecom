@@ -328,6 +328,11 @@ def run_item_lookup(item_ids):
             "beschreibung": (it.findtext("e:Description", "", NS) or "")[:3000],
             "merkmale": {n.findtext("e:Name", "", NS): [v.text for v in n.findall("e:Value", NS)]
                          for n in it.findall("e:ItemSpecifics/e:NameValueList", NS)},
+            "versand_ausland": [{"dienst": o.findtext("e:ShippingService", "", NS),
+                                 "kosten": o.findtext("e:ShippingServiceCost", "", NS),
+                                 "ziele": [t.text for t in o.findall("e:ShipToLocation", NS)]}
+                                for o in it.findall("e:ShippingDetails/e:InternationalShippingServiceOption", NS)],
+            "versand_ziele": [t.text for t in it.findall("e:ShipToLocations", NS)],
         }
     return out
 

@@ -1,0 +1,32 @@
+{
+  "mode": "live",
+  "listings": [
+    {
+      "sku": "PKM-30J-TTB-PC-DE",
+      "type": "sealed",
+      "title": "Pokémon 30 Jahre Top-Trainer-Box Pokémon Center Edition Deutsch Neu OVP",
+      "price": 140,
+      "quantity": 4,
+      "specifics": {
+        "Spiel": "Pokémon TCG",
+        "Edition": "30 Jahre",
+        "Hersteller": "The Pokémon Company",
+        "Sprache": "Deutsch",
+        "Produktart": "Top-Trainer-Box",
+        "Herstellungsjahr": "2026"
+      },
+      "intro": "Verkauft wird die Top-Trainer-Box zum 30. Jubiläum von Pokémon in der exklusiven Pokémon-Center-Edition, deutsche Version.",
+      "bullets": [
+        "Zustand: neu, originalverschweißt (OVP), direkt vom Pokémon Center",
+        "Pokémon-Center-Edition, nicht die normale Handelsversion",
+        "Inhalt laut Herstellerbild: Booster, Promokarten, Energiekarten, Kartenhüllen, Würfel, Münze und Aufbewahrungsbox",
+        "4 Stück verfügbar. Ab 3 Boxen ist der Versand innerhalb Deutschlands kostenlos: bitte vor dem Kauf kurz schreiben",
+        "Die Bilder sind Herstellerabbildungen des Produkts"
+      ],
+      "images": [
+        "ebay-agent/done/0090-ttb-30j-pokemon-center/1.jpg",
+        "ebay-agent/done/0090-ttb-30j-pokemon-center/2.jpg"
+      ]
+    }
+  ]
+}
