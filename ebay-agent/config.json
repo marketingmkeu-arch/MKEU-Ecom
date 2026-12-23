@@ -28,19 +28,14 @@
           "cost": "25.00",
           "to": [
             "GB",
-            "CH",
-            "NO"
+            "CH"
           ]
         },
         {
           "service": "DE_PaketInternational",
           "cost": "32.00",
           "to": [
-            "Americas",
-            "Asia",
-            "Oceania",
-            "Africa",
-            "MiddleEast"
+            "Worldwide"
           ]
         }
       ]
