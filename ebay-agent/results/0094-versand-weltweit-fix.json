@@ -1,0 +1,109 @@
+{
+  "batch": "0094-versand-weltweit-fix",
+  "mode": "update_shipping",
+  "time": "2026-12-23T05:31:46+00:00",
+  "ergebnis": [
+    {
+      "item_id": "366757086273",
+      "titel": "MTG Benjamin Sisko, Besieged P 0007 Promo Card Star Trek Day(60th) Exclusive",
+      "ack": "Warning",
+      "fehler": []
+    },
+    {
+      "item_id": "366837003308",
+      "titel": "Pokémon TCG Mew EX FUR 135/103 Chinesisch 30th Anniversary Edition Pokemon Karte",
+      "uebersprungen": "DE_Einschreiben"
+    },
+    {
+      "item_id": "366762340456",
+      "titel": "MTG Benjamin Sisko, Besieged P 0007 Promo Card Star Trek Day(60th) Exclusive",
+      "uebersprungen": "DE_SonstigeDomestic"
+    },
+    {
+      "item_id": "366841989101",
+      "titel": "Pokémon Mew ex FUR 135/103 30th Celebration Chinesisch Simplified Near Mint",
+      "uebersprungen": "DE_Einschreiben"
+    },
+    {
+      "item_id": "366842988275",
+      "titel": "Pokémon Solgaleo GX 158/103 Secret 30th Celebration Chinesisch Near Mint",
+      "uebersprungen": "DE_Einschreiben"
+    },
+    {
+      "item_id": "366844861382",
+      "titel": "Pokémon Karten Konvolut 300 Stück Sammlung Chinesisch Deutsch mit ex Holo Rare",
+      "ack": "Warning",
+      "fehler": []
+    },
+    {
+      "item_id": "366847638211",
+      "titel": "HeroQuest First Light Promo Box Hasbro Avalon Hill Neu OVP",
+      "ack": "Warning",
+      "fehler": []
+    },
+    {
+      "item_id": "364980303642",
+      "titel": "National 2023 WCQ Protectcode Talker Spielmatte/Playmat OVP/Sealed NEU",
+      "ack": "Warning",
+      "fehler": []
+    },
+    {
+      "item_id": "366851813077",
+      "titel": "Pokémon Mewtu ex SAR 128/103 30th Celebration Chinesisch Simplified Near Mint",
+      "uebersprungen": "DE_Einschreiben"
+    },
+    {
+      "item_id": "366865284942",
+      "titel": "Pokémon Terastal Festival 太晶盛聚 Display csv9.5C Chinesisch Simplified Neu OVP",
+      "ack": "Warning",
+      "fehler": []
+    },
+    {
+      "item_id": "366868591209",
+      "titel": "Pokémon 30th Celebration Booster Display Box Chinesisch Simplified Neu OVP",
+      "ack": "Warning",
+      "fehler": []
+    },
+    {
+      "item_id": "366874533623",
+      "titel": "HeroQuest First Light Promo Box Hasbro Avalon Hill Neu OVP",
+      "ack": "Warning",
+      "fehler": []
+    },
+    {
+      "item_id": "366874534968",
+      "titel": "Pokémon CBB7C Gem Pack Vol. 7 Display - Chinese OVP Sealed",
+      "ack": "Warning",
+      "fehler": []
+    },
+    {
+      "item_id": "366875438445",
+      "titel": "Pokémon 30th Celebration Booster Display Box Chinesisch Simplified Neu OVP",
+      "ack": "Warning",
+      "fehler": []
+    },
+    {
+      "item_id": "364951183721",
+      "titel": "YuGiOhxHello Kitty Sanrio McDonalds Collab Slifer Sky Dragon &Dark Magician Girl",
+      "ack": "Warning",
+      "fehler": []
+    },
+    {
+      "item_id": "366892768321",
+      "titel": "LEGO Star Wars Minifigur General Grievous sw0134a weiß 2007 gebraucht",
+      "uebersprungen": "DE_Einschreiben"
+    },
+    {
+      "item_id": "366895187650",
+      "titel": "MTG Secret Lair Commander Deck Odds and Ends Yennett Rainbow Foil Englisch OVP",
+      "ack": "Warning",
+      "fehler": []
+    },
+    {
+      "item_id": "366900066640",
+      "titel": "Pokémon 30 Jahre Top-Trainer-Box Pokémon Center Edition Deutsch Neu OVP",
+      "ack": "Warning",
+      "fehler": []
+    }
+  ]
+}
