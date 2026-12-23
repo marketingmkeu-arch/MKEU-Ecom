@@ -611,6 +611,11 @@ def main():
                 out["categories"] = {"fehler": str(e)}
                 failed = True
             print(json.dumps(out["categories"], ensure_ascii=False, indent=1))
+        elif mode == "ship_locations":
+            root, ack, errors = call("GeteBayDetails", "<DetailName>ShippingLocationDetails</DetailName>")
+            out["orte"] = [{"code": d.findtext("e:ShippingLocation", "", NS), "name": d.findtext("e:Description", "", NS)}
+                           for d in root.findall("e:ShippingLocationDetails", NS)]
+            print(json.dumps(out["orte"], ensure_ascii=False))
         elif mode == "update_shipping":
             out["ergebnis"] = run_update_shipping(data.get("profile", "sealed"))
             for r in out["ergebnis"]:
