@@ -1,0 +1,69 @@
+{
+  "batch": "0102-heroquest-check",
+  "mode": "item_lookup",
+  "time": "2026-12-25T20:47:02+00:00",
+  "items": {
+    "366847638211": {
+      "titel": "HeroQuest First Light Promo Box Hasbro Avalon Hill Neu OVP",
+      "kategorie_id": "166566",
+      "kategorie": "Spielzeug:Spiele:Rollenspiele & Tabletops:Fantasy",
+      "zustand_id": "1000",
+      "status": "Completed",
+      "verkauft": "0",
+      "menge": "1",
+      "preis": "39.99",
+      "zustand": "Neu",
+      "bilder": [
+        "https://i.ebayimg.com/00/s/OTcyWDEyMzA=/z/IhkAAeSwk6RrDEdF/$_1.JPG?set_id=8800005007"
+      ],
+      "beschreibung": "",
+      "merkmale": {
+        "Marke": [
+          "Hasbro"
+        ],
+        "Hersteller": [
+          "Avalon Hill"
+        ],
+        "Spielname": [
+          "HeroQuest"
+        ],
+        "Produktart": [
+          "Promo-Box"
+        ],
+        "Spieleranzahl": [
+          "Ab 2"
+        ],
+        "Spiel des Jahres": [
+          "Nein"
+        ]
+      },
+      "versand_ausland": [
+        {
+          "dienst": "DHL_DE_PAKET_EU_BIS_2",
+          "kosten": "20.0",
+          "ziele": [
+            "EuropeanUnion"
+          ]
+        },
+        {
+          "dienst": "DE_DHLPaketInternational",
+          "kosten": "25.0",
+          "ziele": [
+            "CH",
+            "GB"
+          ]
+        },
+        {
+          "dienst": "DE_PaketInternational",
+          "kosten": "32.0",
+          "ziele": [
+            "Worldwide"
+          ]
+        }
+      ],
+      "versand_ziele": [
+        "Worldwide"
+      ]
+    }
+  }
+}
