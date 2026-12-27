@@ -56,6 +56,34 @@
           "to": "Worldwide"
         }
       ]
+    },
+    "case5kg": {
+      "service": "DE_DHLPaket",
+      "cost": "7.69",
+      "intl": [
+        {
+          "service": "DE_DHLPaketInternational",
+          "cost": "22.00",
+          "to": [
+            "EuropeanUnion"
+          ]
+        },
+        {
+          "service": "DE_DHLPaketInternational",
+          "cost": "30.00",
+          "to": [
+            "GB",
+            "CH"
+          ]
+        },
+        {
+          "service": "DE_PaketInternational",
+          "cost": "52.00",
+          "to": [
+            "Worldwide"
+          ]
+        }
+      ]
     }
   },
   "categories": {

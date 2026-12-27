@@ -1,0 +1,33 @@
+{
+  "mode": "verify",
+  "listings": [
+    {
+      "sku": "PKM-30J-TTB-PC-CASE4",
+      "type": "sealed",
+      "ship_profile": "case5kg",
+      "title": "Pokémon 30 Jahre Top-Trainer-Box Pokémon Center Case 4x Sealed Deutsch OVP",
+      "price": 499.9,
+      "quantity": 1,
+      "specifics": {
+        "Spiel": "Pokémon TCG",
+        "Edition": "30 Jahre",
+        "Hersteller": "The Pokémon Company",
+        "Sprache": "Deutsch",
+        "Produktart": "Top-Trainer-Box",
+        "Herstellungsjahr": "2026"
+      },
+      "intro": "Verkauft wird ein originalverschlossenes Case mit 4 Top-Trainer-Boxen zum 30. Jubiläum von Pokémon in der exklusiven Pokémon-Center-Edition, deutsche Version.",
+      "bullets": [
+        "Zustand: neu, Case ungeöffnet mit Original-Sicherheitsklebeband (siehe erstes Foto)",
+        "Inhalt: 4× Top-Trainer-Box 30 Jahre, Pokémon-Center-Edition, nicht die normale Handelsversion",
+        "Versand gut gepolstert im Umkarton, versichert mit DHL",
+        "Das erste Foto zeigt genau das Case, das du bekommst. Die Produktbilder sind Herstellerabbildungen"
+      ],
+      "images": [
+        "ebay-agent/queue/0105-ttb-30j-pc-case/1.jpg",
+        "ebay-agent/queue/0105-ttb-30j-pc-case/2.jpg",
+        "ebay-agent/queue/0105-ttb-30j-pc-case/3.jpg"
+      ]
+    }
+  ]
+}
