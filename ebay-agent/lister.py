@@ -543,8 +543,22 @@ def run_watch():
                 continue
             state[iid] = {"status": it.findtext("e:SellingStatus/e:ListingStatus", "", NS),
                           "verkauft": int(it.findtext("e:SellingStatus/e:QuantitySold", "0", NS) or 0)}
-        sold = sum(v["verkauft"] for v in state.values())
+        units = g.get("einheiten", {})  # z. B. Case = 4 Boxen, Einzelbox = 1
+        sold = sum(v["verkauft"] * int(units.get(iid, 1)) for iid, v in state.items())
+        rest = g["bestand"] - sold
         print(f"Gruppe {g['name']}: {sold}/{g['bestand']} verkauft, {state}")
+        if 0 < rest and units:
+            # Inserate beenden, die mehr Einheiten pro Kauf brauchen, als noch da sind (z. B. Case nach Einzelverkauf)
+            ended = []
+            for iid, v in state.items():
+                if v["status"] == "Active" and int(units.get(iid, 1)) > rest:
+                    r = run_end([iid])[iid]
+                    ended.append({"item_id": iid, "ack": r["ack"],
+                                  "fehler": [e["message"] for e in r["errors"] if e["severity"] == "Error"]})
+            if ended:
+                log.append({"zeit": datetime.now(timezone.utc).isoformat(timespec="seconds"), "gruppe": g["name"],
+                            "verkauft": sold, "rest": rest, "beendet": ended})
+                changed = True
         if sold >= g["bestand"]:
             ended = []
             for iid, v in state.items():
@@ -583,6 +597,9 @@ def main():
             except Exception as e:  # noqa: BLE001
                 out["listings_overview"] = {"fehler": str(e)}; failed = True
             print("my_listings ok")
+        elif mode == "watch":
+            run_watch()
+            out["watch"] = "ok"
         elif mode == "end":
             out["end"] = run_end(data.get("item_ids", []))
             print(json.dumps(out["end"], ensure_ascii=False)[:2000])

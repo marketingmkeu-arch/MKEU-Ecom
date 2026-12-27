@@ -5,5 +5,17 @@
     "item_ids": [
       "366904777809"
     ]
+  },
+  {
+    "name": "TTB 30 Jahre Pokémon Center (1 Case = 4 Boxen)",
+    "bestand": 4,
+    "item_ids": [
+      "366900066640",
+      "366908105487"
+    ],
+    "einheiten": {
+      "366900066640": 1,
+      "366908105487": 4
+    }
   }
 ]
