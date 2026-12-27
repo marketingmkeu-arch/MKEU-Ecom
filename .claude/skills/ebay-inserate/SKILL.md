@@ -73,6 +73,10 @@ Antworte auf Deutsch, kurz und ohne Fachjargon.
 - Eigene Inserate (aktiv, verkauft, unverkauft der letzten 60 Tage): `{ "mode": "my_listings" }`. Vor jedem Neu-Einstellen prüfen, ob dasselbe Produkt schon aktiv ist, und Doppelangebote ansprechen.
 - **Überwachung (täglich 07:17 Uhr)**: `ebay-agent/gruppen.json` listet Inserate derselben Ware mit `bestand`. Ist so viel verkauft,
   beendet die Action die übrigen aktiven Inserate der Gruppe und schreibt `ebay-agent/ueberwachung.json`. Neue Doppelangebote dort eintragen.
+  Varianten derselben Ware (z. B. Einzelbox und Case mit 4 Boxen): `"einheiten": {"<item_id>": 4, …}` setzen, `bestand` in Einheiten.
+  Dann wird jedes Inserat beendet, das mehr Einheiten braucht, als noch da sind (Case nach Einzelverkauf, Einzelboxen nach Case-Verkauf).
+  Die geplante 07:17-Überwachung läuft auf dem Haupt-Branch; auf dem Arbeits-Branch läuft sie bei jedem Queue-Push mit (auch `{"mode":"watch"}`).
+  Großes Paket bis 5 kg (z. B. Case): `"ship_profile": "case5kg"` (DE 7,69 €, EU 22 €, UK/CH 30 €, Welt 52 €).
 - Inserat beenden (nur wenn der Nutzer es ausdrücklich will): `{ "mode": "end", "item_ids": ["…"] }`.
 - Neu einstellen nach Vorlage: `item_lookup` auf das alte Inserat liefert `bilder` (eBay-URLs, direkt in `images` nutzbar), Kategorie und Merkmale.
   Kategorie 261035 (z. B. Gem Pack Display) verlangt das Merkmal `Franchise`.
