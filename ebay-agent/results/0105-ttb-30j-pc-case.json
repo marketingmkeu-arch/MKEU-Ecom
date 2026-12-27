@@ -1,0 +1,43 @@
+{
+  "batch": "0105-ttb-30j-pc-case",
+  "mode": "verify",
+  "time": "2026-12-27T23:13:29+00:00",
+  "listings": [
+    {
+      "sku": "PKM-30J-TTB-PC-CASE4",
+      "title": "Pokémon 30 Jahre Top-Trainer-Box Pokémon Center Case 4x Sealed Deutsch OVP",
+      "price": 499.9,
+      "pictures": [
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/57e9ed9775cbc7561864bdf33956e13e83f14e70/ebay-agent/queue/0105-ttb-30j-pc-case/1.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/57e9ed9775cbc7561864bdf33956e13e83f14e70/ebay-agent/queue/0105-ttb-30j-pc-case/2.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/57e9ed9775cbc7561864bdf33956e13e83f14e70/ebay-agent/queue/0105-ttb-30j-pc-case/3.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        }
+      ],
+      "ack": "Warning",
+      "errors": [
+        {
+          "severity": "Warning",
+          "code": "21920376",
+          "message": "Verkaufsprovision erlassen."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920377",
+          "message": "Internationale Gebühren fallen ggf. an."
+        }
+      ],
+      "fees": {
+        "InsertionFee": 0.5,
+        "ListingFee": 0.5
+      }
+    }
+  ]
+}
