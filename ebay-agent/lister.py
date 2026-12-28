@@ -597,6 +597,15 @@ def main():
             except Exception as e:  # noqa: BLE001
                 out["listings_overview"] = {"fehler": str(e)}; failed = True
             print("my_listings ok")
+        elif mode == "suggest":
+            out["vorschlaege"] = {}
+            for q in data.get("queries", []):
+                root, ack, errors = call("GetSuggestedCategories", f"<Query>{x(q)}</Query>")
+                out["vorschlaege"][q] = [{"id": c.findtext("e:Category/e:CategoryID", "", NS),
+                                          "pfad": " > ".join(n.text for n in c.findall("e:Category/e:CategoryParentName", NS)) + " > " + c.findtext("e:Category/e:CategoryName", "", NS),
+                                          "prozent": c.findtext("e:PercentItemFound", "", NS)}
+                                         for c in root.findall("e:SuggestedCategoryArray/e:SuggestedCategory", NS)][:5]
+            print(json.dumps(out["vorschlaege"], ensure_ascii=False)[:3000])
         elif mode == "watch":
             run_watch()
             out["watch"] = "ok"
