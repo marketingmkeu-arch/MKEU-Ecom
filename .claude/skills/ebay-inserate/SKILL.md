@@ -58,6 +58,7 @@ Antworte auf Deutsch, kurz und ohne Fachjargon.
 
 ## Technische Hinweise
 
+- **Fußball-Sammelkarten (Match Attax usw.)**: `category` = `261328`, `type` = `single`, Merkmal `Sportart` = `Fußball` ist Pflicht. Lorcana läuft in der normalen Einzelkarten-Kategorie. Kategoriesuche über die API geht nicht mehr (HTTP 410/401): Kategorie per `item_lookup` von einem ähnlichen fremden Inserat übernehmen.
 - **Konvolute/Lots**: `type` = `single`, `ship_profile` = `sealed` (DHL Paket statt Einschreiben), `condition` = `EX`,
   in der Beschreibung sagen, dass nicht jede Karte einzeln geprüft ist. Foto nicht freistellen.
 - Kartenzustand-Codes (eBay 40001): NM 400010, EX 400015, VG 400016, PO 400017 (stehen in `config.json`).
