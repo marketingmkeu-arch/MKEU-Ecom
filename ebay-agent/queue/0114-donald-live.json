@@ -1,0 +1,33 @@
+{
+  "mode": "live",
+  "listings": [
+    {
+      "type": "single",
+      "quantity": 1,
+      "condition": "NM",
+      "sku": "LOR-DONALD-MUSKETEER-P1-13-EN",
+      "title": "Disney Lorcana Donald Duck Musketeer Promo 13/P1 Englisch Near Mint",
+      "price": 30,
+      "specifics": {
+        "Spiel": "Disney Lorcana",
+        "Edition": "Promo P1",
+        "Hersteller": "Ravensburger",
+        "Sprache": "Englisch",
+        "Kartenname": "Donald Duck - Musketeer",
+        "Kartennummer": "13/P1",
+        "Seltenheit": "Promo",
+        "Charakter": "Donald Duck"
+      },
+      "intro": "Verkauft wird die Disney-Lorcana-Promokarte Donald Duck – Musketeer, Nummer 13/P1, englische Version.",
+      "bullets": [
+        "Zustand: Near Mint",
+        "Promokarte 13/P1, Englisch",
+        "Versand geschützt in Sleeve und Toploader per Einschreiben",
+        "Das Foto zeigt genau die Karte, die du bekommst"
+      ],
+      "images": [
+        "ebay-agent/done/0112-karten-donald/1.jpg"
+      ]
+    }
+  ]
+}
