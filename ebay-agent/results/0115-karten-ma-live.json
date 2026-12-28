@@ -1,0 +1,61 @@
+{
+  "batch": "0115-karten-ma-live",
+  "mode": "live",
+  "time": "2026-12-28T11:12:29+00:00",
+  "listings": [
+    {
+      "sku": "MA-0910-GOMEZ-CLUB100",
+      "title": "Match Attax 2009/10 Mario Gomez Club Einhundert 100 FC Bayern München Topps",
+      "price": 10,
+      "pictures": [
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/6715b35953863096146332d14559b7c5546547e4/ebay-agent/done/0112-karten-gomez/1.jpg",
+          "weg": "GitHub-Link (Media API: [Errno 2] No such file or directory: '/home/runner/work/MKEU-Ecom/MKEU-Ecom/ebay-agent/done/0112-karten-gomez/1.jpg')"
+        }
+      ],
+      "ack": "Warning",
+      "errors": [
+        {
+          "severity": "Warning",
+          "code": "21920376",
+          "message": "Verkaufsprovision erlassen."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920377",
+          "message": "Internationale Gebühren fallen ggf. an."
+        }
+      ],
+      "fees": {},
+      "item_id": "366908937113",
+      "url": "https://www.ebay.de/itm/366908937113"
+    },
+    {
+      "sku": "MA-0809-RIBERY-MATCHWINNER",
+      "title": "Match Attax 2008/09 Franck Ribery Matchwinner FC Bayern München Topps Karte",
+      "price": 20,
+      "pictures": [
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/6715b35953863096146332d14559b7c5546547e4/ebay-agent/done/0112-karten-ribery/1.jpg",
+          "weg": "GitHub-Link (Media API: [Errno 2] No such file or directory: '/home/runner/work/MKEU-Ecom/MKEU-Ecom/ebay-agent/done/0112-karten-ribery/1.jpg')"
+        }
+      ],
+      "ack": "Warning",
+      "errors": [
+        {
+          "severity": "Warning",
+          "code": "21920376",
+          "message": "Verkaufsprovision erlassen."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920377",
+          "message": "Internationale Gebühren fallen ggf. an."
+        }
+      ],
+      "fees": {},
+      "item_id": "366908937191",
+      "url": "https://www.ebay.de/itm/366908937191"
+    }
+  ]
+}
