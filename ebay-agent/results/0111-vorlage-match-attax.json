@@ -1,0 +1,71 @@
+{
+  "batch": "0111-vorlage-match-attax",
+  "mode": "item_lookup",
+  "time": "2026-12-28T11:07:32+00:00",
+  "items": {
+    "196628126275": {
+      "titel": "Topps Match Attax 2009/10 - Man of the Match , Limited Edition , Hundred Club",
+      "kategorie_id": "261328",
+      "kategorie": "Sports Memorabilia:Sports Trading Cards:Trading Card Singles",
+      "zustand_id": "4000",
+      "status": "Active",
+      "verkauft": "63",
+      "menge": "104",
+      "preis": "2.1",
+      "zustand": "Ungraded",
+      "bilder": [
+        "https://i.ebayimg.com/00/s/MTYwMFgxMjA0/z/j~QAAOSwvilm4feF/$_57.JPG?set_id=880000500F",
+        "https://i.ebayimg.com/00/s/MTYwMFgxMjA0/z/acsAAOSw8IRm4feF/$_57.JPG?set_id=880000500F",
+        "https://i.ebayimg.com/00/s/MTYwMFgxMjA0/z/Ip8AAOSwN8pm4feE/$_57.JPG?set_id=880000500F",
+        "https://i.ebayimg.com/00/s/MTYwMFgxMjA0/z/fxAAAOSwc8xm4feF/$_57.JPG?set_id=880000500F",
+        "https://i.ebayimg.com/00/s/MTYwMFgxMjA0/z/CPUAAOSwrZxm4feF/$_57.JPG?set_id=880000500F",
+        "https://i.ebayimg.com/00/s/MTYwMFgxMjA0/z/9c4AAOSwL3Vm4fgP/$_57.JPG?set_id=880000500F",
+        "https://i.ebayimg.com/00/s/MTYwMFgxMjA0/z/2ycAAOSwCcZm4fgP/$_57.JPG?set_id=880000500F",
+        "https://i.ebayimg.com/00/s/MTYwMFgxMjA0/z/c4EAAOSwICZm4fgP/$_57.JPG?set_id=880000500F",
+        "https://i.ebayimg.com/00/s/MTYwMFgxMjA0/z/PXgAAOSweYRm4fgP/$_57.JPG?set_id=880000500F",
+        "https://i.ebayimg.com/00/s/MTYwMFgxMjA0/z/QB0AAOSwKOdm4fgO/$_57.JPG?set_id=880000500F"
+      ],
+      "beschreibung": "",
+      "merkmale": {
+        "Type": [
+          "Sports Trading Card"
+        ],
+        "Sport": [
+          "Football"
+        ],
+        "Set": [
+          "2009 Topps Attax"
+        ],
+        "Year Manufactured": [
+          "2009"
+        ],
+        "Season": [
+          "2009-10"
+        ],
+        "Country of Origin": [
+          "United Kingdom"
+        ]
+      },
+      "versand_ausland": [],
+      "versand_ziele": [
+        "GB"
+      ]
+    },
+    "157046688805": {
+      "titel": "",
+      "kategorie_id": "",
+      "kategorie": "",
+      "zustand_id": "",
+      "status": "",
+      "verkauft": "",
+      "menge": "",
+      "preis": "",
+      "zustand": "",
+      "bilder": [],
+      "beschreibung": "",
+      "merkmale": {},
+      "versand_ausland": [],
+      "versand_ziele": []
+    }
+  }
+}
