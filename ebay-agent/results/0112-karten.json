@@ -1,0 +1,75 @@
+{
+  "batch": "0112-karten",
+  "mode": "verify",
+  "time": "2026-12-28T11:09:37+00:00",
+  "listings": [
+    {
+      "sku": "MA-0910-GOMEZ-CLUB100",
+      "title": "Match Attax 2009/10 Mario Gomez Club Einhundert 100 FC Bayern München Topps",
+      "price": 10,
+      "pictures": [
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/98fd4acd0202b3dac8bcb9ac63aac12d144e29c8/ebay-agent/queue/0112-karten-gomez/1.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        }
+      ],
+      "ack": "Failure",
+      "errors": [
+        {
+          "severity": "Error",
+          "code": "21919303",
+          "message": "Das Artikelmerkmal Sportart fehlt. Fügen Sie Sportart zu diesem Angebot hinzu, geben Sie einen gültigen Wert ein und versuchen Sie es dann noch einmal."
+        }
+      ],
+      "fees": {}
+    },
+    {
+      "sku": "MA-0809-RIBERY-MATCHWINNER",
+      "title": "Match Attax 2008/09 Franck Ribery Matchwinner FC Bayern München Topps Karte",
+      "price": 20,
+      "pictures": [
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/98fd4acd0202b3dac8bcb9ac63aac12d144e29c8/ebay-agent/queue/0112-karten-ribery/1.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        }
+      ],
+      "ack": "Failure",
+      "errors": [
+        {
+          "severity": "Error",
+          "code": "21919303",
+          "message": "Das Artikelmerkmal Sportart fehlt. Fügen Sie Sportart zu diesem Angebot hinzu, geben Sie einen gültigen Wert ein und versuchen Sie es dann noch einmal."
+        }
+      ],
+      "fees": {}
+    },
+    {
+      "sku": "LOR-DONALD-MUSKETEER-P1-13-EN",
+      "title": "Disney Lorcana Donald Duck Musketeer Promo 13/P1 Englisch Near Mint",
+      "price": 30,
+      "pictures": [
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/98fd4acd0202b3dac8bcb9ac63aac12d144e29c8/ebay-agent/queue/0112-karten-donald/1.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        }
+      ],
+      "ack": "Warning",
+      "errors": [
+        {
+          "severity": "Warning",
+          "code": "21920376",
+          "message": "Verkaufsprovision erlassen."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920377",
+          "message": "Internationale Gebühren fallen ggf. an."
+        }
+      ],
+      "fees": {
+        "InsertionFee": 0.5,
+        "ListingFee": 0.5
+      }
+    }
+  ]
+}
