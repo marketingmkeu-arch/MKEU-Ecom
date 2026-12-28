@@ -1,0 +1,32 @@
+{
+  "batch": "0116-bericht-2026-12-28",
+  "mode": "orders",
+  "time": "2026-12-28T18:36:00+00:00",
+  "orders": {
+    "trading_fenster": [
+      {
+        "von": "2026-12-24",
+        "bis": "2026-12-28",
+        "seite": 1,
+        "ack": "Success",
+        "bestellungen": 1,
+        "fehler": []
+      }
+    ],
+    "fulfillment_fehler": "HTTP 500 {\n  \"errors\": [\n    {\n      \"errorId\": 1004,\n      \"domain\": \"OAuth\",\n      \"category\": \"REQUEST\",\n      \"message\": \"Internal error\",\n      \"longMessage\": \"Error processing the access token.\"\n    }\n  ]\n}",
+    "bestellungen": [
+      {
+        "order_id": "24-15604-38262",
+        "datum": "2026-12-27",
+        "status": "Completed",
+        "artikel": "MTG Secret Lair Commander Deck Odds and Ends Yennett Rainbow Foil Englisch OVP",
+        "menge": 1,
+        "zwischensumme": "195.0",
+        "versand": "6.19",
+        "versandart": "DE_DHLPaket",
+        "gesamt": "201.19",
+        "quelle": "trading"
+      }
+    ]
+  }
+}
