@@ -1,0 +1,65 @@
+{
+  "mode": "live",
+  "listings": [
+    {
+      "category": "261328",
+      "type": "single",
+      "quantity": 1,
+      "condition": "NM",
+      "sku": "MA-0910-GOMEZ-CLUB100",
+      "title": "Match Attax 2009/10 Mario Gomez Club Einhundert 100 FC Bayern München Topps",
+      "price": 10,
+      "specifics": {
+        "Sportart": "Fußball",
+        "Hersteller": "Topps",
+        "Set": "Match Attax Bundesliga 2009/10",
+        "Spieler/Sportler": "Mario Gomez",
+        "Mannschaft": "FC Bayern München",
+        "Saison": "2009/10",
+        "Liga": "Bundesliga",
+        "Merkmale": "Club 100",
+        "Herstellungsjahr": "2009"
+      },
+      "intro": "Verkauft wird die Karte Mario Gomez „Club Einhundert“ (101/101) von Topps Match Attax Bundesliga 2009/10, FC Bayern München.",
+      "bullets": [
+        "Zustand: Near Mint, glitzernde Club-100-Karte",
+        "Spieler: Mario Gomez, FC Bayern München, Angriff",
+        "Versand geschützt in Sleeve und Toploader per Einschreiben",
+        "Das Foto zeigt genau die Karte, die du bekommst"
+      ],
+      "images": [
+        "ebay-agent/done/0112-karten-gomez/1.jpg"
+      ]
+    },
+    {
+      "category": "261328",
+      "type": "single",
+      "quantity": 1,
+      "condition": "NM",
+      "sku": "MA-0809-RIBERY-MATCHWINNER",
+      "title": "Match Attax 2008/09 Franck Ribery Matchwinner FC Bayern München Topps Karte",
+      "price": 20,
+      "specifics": {
+        "Sportart": "Fußball",
+        "Hersteller": "Topps",
+        "Set": "Match Attax Bundesliga 2008/09",
+        "Spieler/Sportler": "Franck Ribéry",
+        "Mannschaft": "FC Bayern München",
+        "Saison": "2008/09",
+        "Liga": "Bundesliga",
+        "Merkmale": "Matchwinner",
+        "Herstellungsjahr": "2008"
+      },
+      "intro": "Verkauft wird die Karte Franck Ribéry „Matchwinner“ (101/101) von Topps Match Attax Bundesliga, FC Bayern München.",
+      "bullets": [
+        "Zustand: Near Mint, holografische Matchwinner-Karte",
+        "Spieler: Franck Ribéry, FC Bayern München, Mittelfeld",
+        "Versand geschützt in Sleeve und Toploader per Einschreiben",
+        "Das Foto zeigt genau die Karte, die du bekommst"
+      ],
+      "images": [
+        "ebay-agent/done/0112-karten-ribery/1.jpg"
+      ]
+    }
+  ]
+}
