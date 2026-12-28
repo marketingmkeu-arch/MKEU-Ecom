@@ -1,0 +1,8 @@
+{
+  "batch": "0108-kategorie-karten",
+  "mode": "categories",
+  "time": "2026-12-28T10:55:43+00:00",
+  "categories": {
+    "fehler": "App-Token: HTTP 401 {\"error\":\"unauthorized_client\",\"error_description\":\"client is not authorized to use this authorization grant type\"}"
+  }
+}
