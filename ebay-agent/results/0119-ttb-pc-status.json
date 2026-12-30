@@ -1,0 +1,140 @@
+{
+  "batch": "0119-ttb-pc-status",
+  "mode": "item_lookup",
+  "time": "2026-12-30T09:24:49+00:00",
+  "items": {
+    "366900066640": {
+      "titel": "Pokémon 30 Jahre Top-Trainer-Box Pokémon Center Edition Deutsch Neu OVP",
+      "kategorie_id": "261044",
+      "kategorie": "Sammeln & Seltenes:Sammelkartenspiele/TCGs:TCG OVP Displays",
+      "zustand_id": "1000",
+      "status": "Active",
+      "verkauft": "0",
+      "menge": "4",
+      "preis": "140.0",
+      "zustand": "Neu/Fabrikversiegelt",
+      "bilder": [
+        "https://i.ebayimg.com/00/s/MTEzNFgxMTQy/z/cEgAAeSwGvRrK1vy/$_1.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1NVgxMTc5/z/XJ0AAeSwPRVrK1vy/$_1.JPG?set_id=8800005007"
+      ],
+      "beschreibung": "",
+      "merkmale": {
+        "Spiel": [
+          "Pokémon TCG"
+        ],
+        "Edition": [
+          "30 Jahre"
+        ],
+        "Hersteller": [
+          "The Pokémon Company"
+        ],
+        "Sprache": [
+          "Deutsch"
+        ],
+        "Produktart": [
+          "Top-Trainer-Box"
+        ],
+        "Herstellungsjahr": [
+          "2026"
+        ]
+      },
+      "versand_ausland": [
+        {
+          "dienst": "DHL_DE_PAKET_EU_BIS_2",
+          "kosten": "20.0",
+          "ziele": [
+            "EuropeanUnion"
+          ]
+        },
+        {
+          "dienst": "DE_DHLPaketInternational",
+          "kosten": "25.0",
+          "ziele": [
+            "CH",
+            "GB"
+          ]
+        },
+        {
+          "dienst": "DE_PaketInternational",
+          "kosten": "32.0",
+          "ziele": [
+            "Worldwide"
+          ]
+        }
+      ],
+      "versand_ziele": [
+        "Worldwide"
+      ]
+    },
+    "366908105487": {
+      "titel": "Pokémon 30 Jahre Top-Trainer-Box Pokémon Center Case 4x Sealed Deutsch OVP",
+      "kategorie_id": "261044",
+      "kategorie": "Sammeln & Seltenes:Sammelkartenspiele/TCGs:TCG OVP Displays",
+      "zustand_id": "1000",
+      "status": "Active",
+      "verkauft": "0",
+      "menge": "1",
+      "preis": "499.9",
+      "zustand": "Neu/Fabrikversiegelt",
+      "bilder": [
+        "https://i.ebayimg.com/00/s/MTU1OFgxMTc5/z/3LgAAeSwNChrMZv4/$_1.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1NlgxMTc5/z/4wsAAeSwrLlrMZv4/$_1.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1NVgxMTc5/z/wFUAAeSwzWlrMZv4/$_1.JPG?set_id=8800005007"
+      ],
+      "beschreibung": "",
+      "merkmale": {
+        "Charakter": [
+          "Box"
+        ],
+        "Konfiguration": [
+          "Display"
+        ],
+        "Hersteller": [
+          "The Pokémon Company"
+        ],
+        "Produktart": [
+          "Top-Trainer-Box"
+        ],
+        "Spiel": [
+          "Pokémon TCG"
+        ],
+        "Sprache": [
+          "Deutsch"
+        ],
+        "Edition": [
+          "30 Jahre"
+        ],
+        "Herstellungsjahr": [
+          "2026"
+        ]
+      },
+      "versand_ausland": [
+        {
+          "dienst": "DE_DHLPaketInternational",
+          "kosten": "22.0",
+          "ziele": [
+            "EuropeanUnion"
+          ]
+        },
+        {
+          "dienst": "DE_DHLPaketInternational",
+          "kosten": "30.0",
+          "ziele": [
+            "GB",
+            "CH"
+          ]
+        },
+        {
+          "dienst": "DE_PaketInternational",
+          "kosten": "52.0",
+          "ziele": [
+            "Worldwide"
+          ]
+        }
+      ],
+      "versand_ziele": [
+        "Worldwide"
+      ]
+    }
+  }
+}
