@@ -1,0 +1,12 @@
+{
+  "batch": "0122-ttb-pc-alt-beenden",
+  "mode": "end",
+  "time": "2026-12-30T09:55:03+00:00",
+  "end": {
+    "366900066640": {
+      "ack": "Success",
+      "beendet": "2026-12-30T09:55:03.000Z",
+      "errors": []
+    }
+  }
+}

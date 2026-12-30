@@ -1,0 +1,63 @@
+{
+  "batch": "0121-ttb-pc-neu-live",
+  "mode": "live",
+  "time": "2026-12-30T09:55:01+00:00",
+  "listings": [
+    {
+      "sku": "PKM-30J-TTB-PC-DE-2",
+      "title": "Pokémon 30 Jahre Top-Trainer-Box Pokémon Center Edition Deutsch Neu OVP",
+      "price": 130,
+      "pictures": [
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/c51bc6a9365eaa423a7d53ac8911bc99d51d1265/ebay-agent/done/0090-ttb-30j-pokemon-center/1.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/c51bc6a9365eaa423a7d53ac8911bc99d51d1265/ebay-agent/done/0090-ttb-30j-pokemon-center/2.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        }
+      ],
+      "ack": "Warning",
+      "errors": [
+        {
+          "severity": "Warning",
+          "code": "219026",
+          "message": "Sie haben für die zusätzlichen Versandkosten keinen Wert eingegeben.  Der Wert, den Sie für die Versandkosten angegeben haben, wurde in das Feld für zusätzliche Versandkosten kopiert."
+        },
+        {
+          "severity": "Warning",
+          "code": "219026",
+          "message": "Sie haben für die zusätzlichen Versandkosten keinen Wert eingegeben.  Der Wert, den Sie für die Versandkosten angegeben haben, wurde in das Feld für zusätzliche Versandkosten kopiert."
+        },
+        {
+          "severity": "Warning",
+          "code": "219026",
+          "message": "Sie haben für die zusätzlichen Versandkosten keinen Wert eingegeben.  Der Wert, den Sie für die Versandkosten angegeben haben, wurde in das Feld für zusätzliche Versandkosten kopiert."
+        },
+        {
+          "severity": "Warning",
+          "code": "219026",
+          "message": "Sie haben für die zusätzlichen Versandkosten keinen Wert eingegeben.  Der Wert, den Sie für die Versandkosten angegeben haben, wurde in das Feld für zusätzliche Versandkosten kopiert."
+        },
+        {
+          "severity": "Warning",
+          "code": "21918013",
+          "message": "Dieses Angebot scheint identisch mit dem folgenden Angebot zu sein: Pokémon 30 Jahre Top-Trainer-Box Pokémon Center Edition Deutsch Neu OVP (366900066640). Sie können dieses Angebot bearbeiten oder identische Artikel im Rahmen von Festpreisangeboten mit mehreren Artikeln einstellen."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920376",
+          "message": "Verkaufsprovision erlassen."
+        },
+        {
+          "severity": "Warning",
+          "code": "21920377",
+          "message": "Internationale Gebühren fallen ggf. an."
+        }
+      ],
+      "fees": {},
+      "item_id": "366912651634",
+      "url": "https://www.ebay.de/itm/366912651634"
+    }
+  ]
+}
