@@ -1,0 +1,34 @@
+{
+  "batch": "0127-ttb-pc-case-auktion-live",
+  "mode": "live",
+  "time": "2027-01-01T13:24:54+00:00",
+  "listings": [
+    {
+      "sku": "PKM-30J-TTB-PC-CASE4-AUKTION",
+      "title": "Pokémon 30 Jahre Top-Trainer-Box Pokémon Center Case 4x Sealed Deutsch OVP",
+      "price": 400,
+      "pictures": [
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/c618ca6fc63679262b9bfa6aa90beb05df71b905/ebay-agent/done/0105-ttb-30j-pc-case/1.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/c618ca6fc63679262b9bfa6aa90beb05df71b905/ebay-agent/done/0105-ttb-30j-pc-case/2.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/marketingmkeu-arch/MKEU-Ecom/c618ca6fc63679262b9bfa6aa90beb05df71b905/ebay-agent/done/0105-ttb-30j-pc-case/3.jpg",
+          "weg": "GitHub-Link (Media API: HTTP 403 '{\"errors\":[{\"errorId\":1100,\"domain\":\"ACCESS\",\"category\":\"REQUEST\",\"message\":\"Access denied\",\"longMessage\":\"Insufficient permissions to fulfill the request.\"}]}')"
+        }
+      ],
+      "ack": "Failure",
+      "errors": [
+        {
+          "severity": "Error",
+          "code": "local",
+          "message": "eBay-Antwort nicht lesbar: HTTP 403, Header {'Content-Type': 'text/html'}, Inhalt '<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"robots\" content=\"noindex,nofollow\"><title>Error Page | eBay</title></head><body><p><strong>SORRY</strong></p><p>Something went wrong on our end</p><p><code>0.55deda17.1798809896.1ea0de41</code></p><p>Please go back and try again or go to eBay Homepage.</p><p><a '"
+        }
+      ]
+    }
+  ]
+}
