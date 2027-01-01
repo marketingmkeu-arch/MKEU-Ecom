@@ -1,0 +1,19 @@
+{
+  "batch": "0130-abgleich-2027-01-01",
+  "mode": "orders",
+  "time": "2027-01-01T19:45:32+00:00",
+  "orders": {
+    "trading_fenster": [
+      {
+        "von": "2026-12-29",
+        "bis": "2027-01-01",
+        "seite": 1,
+        "ack": "Success",
+        "bestellungen": 0,
+        "fehler": []
+      }
+    ],
+    "fulfillment_fehler": "HTTP 500 {\n  \"errors\": [\n    {\n      \"errorId\": 1004,\n      \"domain\": \"OAuth\",\n      \"category\": \"REQUEST\",\n      \"message\": \"Internal error\",\n      \"longMessage\": \"Error processing the access token.\"\n    }\n  ]\n}",
+    "bestellungen": []
+  }
+}
