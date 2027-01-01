@@ -58,6 +58,7 @@ Antworte auf Deutsch, kurz und ohne Fachjargon.
 
 ## Technische Hinweise
 
+- **Auktion**: im Listing `"format": "auction"`, `"price"` = Startpreis, `"buy_now"` = Sofortkauf (mind. 40 % über Start), `"days"` = Laufzeit (1, 3, 5, 7, 10). Kein Preisvorschlag. Ein HTTP 403 mit HTML-Seite beim Einstellen ist meist vorübergehend: erst mit `my_listings` prüfen, ob es angelegt wurde, dann einmal wiederholen.
 - **Fußball-Sammelkarten (Match Attax usw.)**: `category` = `261328`, `type` = `single`, Merkmal `Sportart` = `Fußball` ist Pflicht. Lorcana läuft in der normalen Einzelkarten-Kategorie. Kategoriesuche über die API geht nicht mehr (HTTP 410/401): Kategorie per `item_lookup` von einem ähnlichen fremden Inserat übernehmen.
 - **Konvolute/Lots**: `type` = `single`, `ship_profile` = `sealed` (DHL Paket statt Einschreiben), `condition` = `EX`,
   in der Beschreibung sagen, dass nicht jede Karte einzeln geprüft ist. Foto nicht freistellen.
