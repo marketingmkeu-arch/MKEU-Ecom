@@ -177,7 +177,9 @@ def item_xml(L, picture_urls):
         f"<PrimaryCategory><CategoryID>{x(L.get('category') or CFG['categories'][kind])}</CategoryID></PrimaryCategory>",
         f"<StartPrice currencyID=\"EUR\">{float(L['price']):.2f}</StartPrice>",
         f"<Quantity>{int(L.get('quantity', 1))}</Quantity>",
-        "<ListingDuration>GTC</ListingDuration><ListingType>FixedPriceItem</ListingType>",
+        ("<ListingDuration>Days_{}</ListingDuration><ListingType>Chinese</ListingType>".format(int(L.get("days", 7)))
+         + (f"<BuyItNowPrice currencyID=\"EUR\">{float(L['buy_now']):.2f}</BuyItNowPrice>" if L.get("buy_now") else "")
+         if L.get("format") == "auction" else "<ListingDuration>GTC</ListingDuration><ListingType>FixedPriceItem</ListingType>"),
         f"<Country>{CFG['country']}</Country><Currency>EUR</Currency>",
         f"<Location>{x(CFG['location'])}</Location><PostalCode>{x(CFG['postal_code'])}</PostalCode>",
         f"<ConditionID>{L.get('condition_id') or CFG['condition_ids'][kind]}</ConditionID>",
@@ -203,6 +205,8 @@ def item_xml(L, picture_urls):
         f"<ShippingCostPaidByOption>{rp['paid_by']}</ShippingCostPaidByOption></ReturnPolicy>"
         if rp.get("accepted") else "<ReturnPolicy><ReturnsAcceptedOption>ReturnsNotAccepted</ReturnsAcceptedOption></ReturnPolicy>")
     bo = L.get("best_offer")
+    if L.get("format") == "auction":
+        bo = False  # Auktionen: kein Preisvorschlag
     if bo is None and CFG.get("best_offer_default"):
         bo = {}
     if bo is not None and bo is not False:
@@ -511,6 +515,8 @@ def run_listing(L, mode):
         pics = [u for u, _ in up]
         res["pictures"] = [{"url": u, "weg": w} for u, w in up]
         callname = "AddFixedPriceItem" if mode == "live" else "VerifyAddFixedPriceItem"
+        if L.get("format") == "auction":
+            callname = "AddItem" if mode == "live" else "VerifyAddItem"
         root, ack, errors = call(callname, item_xml(L, pics))
         res.update({"ack": ack, "errors": errors, "fees": fees(root)})
         item_id = root.findtext("e:ItemID", "", NS)
